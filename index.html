@@ -6,6 +6,15 @@
 <meta name="description" content="PitSense: overlays, engenheiro virtual com voz, engenheiro real pelo pit wall, estratégia, histórico e análise de corrida. Feito só para Assetto Corsa Competizione.">
 <meta name="theme-color" content="#0B0E13">
 <link rel="icon" type="image/png" href="favicon.png">
+<link rel="alternate" hreflang="pt-BR" href="https://eduardofelipevicente.github.io/pitsense/">
+<link rel="alternate" hreflang="en" href="https://eduardofelipevicente.github.io/pitsense/en/">
+<link rel="alternate" hreflang="es" href="https://eduardofelipevicente.github.io/pitsense/es/">
+<link rel="alternate" hreflang="x-default" href="https://eduardofelipevicente.github.io/pitsense/">
+<script>/* Primeira visita na página em português: se o navegador não tem português, abre em espanhol ou inglês
+   (o primeiro dos dois na lista do navegador; nenhum dos dois: inglês). Quem clica em PT, EN ou ES fica com a escolha guardada. */
+(()=>{try{if(document.documentElement.lang!=="pt-BR")return;let w=localStorage.getItem("pitsense-lang");
+ if(!w){const ls=(navigator.languages||[navigator.language]).map(x=>String(x||"").slice(0,2).toLowerCase());w=ls.includes("pt")?"pt":ls.find(x=>x==="en"||x==="es")||"en"}
+ if(w==="en"||w==="es")location.replace(w+"/"+location.hash)}catch(e){}})();</script>
 <title>PitSense — o engenheiro de corrida completo para o ACC</title>
 <style>
 :root{--bg:#0B0E13;--bg2:#10151D;--card:#151B25;--card2:#1A2130;--line:#242D3B;--txt:#F2F4F7;--mut:#98A2B3;--soft:#CDD3DC;--acc:#FF6A1A;--acc2:#FF8A4A;--accbg:rgba(255,106,26,.10)}
@@ -24,10 +33,16 @@ header{position:sticky;top:0;z-index:30;background:rgba(11,14,19,.92);backdrop-f
 .top .sp{flex:1}
 .tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
-.tabs button{background:none;border:0;color:var(--mut);font-size:14px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;padding:14px 14px 13px;border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+.tabs button{background:none;border:0;color:var(--mut);font-size:14px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;padding:14px 12px 13px;border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+@media(max-width:1300px) and (min-width:561px){.tabs button{padding:14px 9px 13px;letter-spacing:.3px}}
 .tabs button:hover{color:var(--txt)}
 .tabs button.on{color:var(--txt);border-bottom-color:var(--acc)}
 .tabs button.cta{color:var(--acc)}
+.langs{display:flex;gap:2px;font:600 12px Bahnschrift,"Segoe UI",system-ui,sans-serif;letter-spacing:.8px}
+.langs a{color:var(--mut);padding:6px 8px;border-radius:6px}
+.langs a:hover{color:var(--txt)}
+.langs a.on{color:var(--txt);background:var(--card2)}
+.btn.dl-top{padding:9px 18px;font-size:13px}
 
 /* ---------- comuns ---------- */
 .btn{display:inline-block;font-weight:600;font-size:15px;text-transform:uppercase;letter-spacing:1px;padding:14px 28px;border-radius:8px;transition:.15s;cursor:pointer;border:0}
@@ -99,7 +114,7 @@ ul.pts b{color:var(--txt)}
 .card ul.pts li{font-size:14px;margin:7px 0}
 .card .price{font-family:Bahnschrift,"Segoe UI",system-ui,sans-serif;font-size:34px;font-weight:700;color:var(--txt);line-height:1.1;margin-top:10px}
 .card.best{border-color:var(--acc)}
-.card.best h3::after{content:"Mais vantajoso";margin-left:10px;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--acc);vertical-align:middle}
+.card.best h3::after{content:attr(data-best);margin-left:10px;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--acc);vertical-align:middle}
 .plans-all{color:var(--mut);font-size:14px;margin-top:16px;text-align:center}
 .testers{margin-top:28px;border-color:var(--acc);background:var(--accbg)}
 .testers p{color:var(--soft)}
@@ -187,6 +202,18 @@ summary::after{content:"+";color:var(--acc);font-size:22px;line-height:1}
 details[open] summary::after{content:"–"}
 details p{color:var(--mut);margin-top:10px;font-size:15px}
 
+/* novidades */
+.vtabs{position:static;margin-top:0}
+.vlist{display:grid;gap:14px;margin-top:10px}
+.ver{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px}
+.ver .vh{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.ver .vh b{font:700 22px Bahnschrift,"Segoe UI",system-ui,sans-serif}
+.ver .vh .d{color:var(--mut);font-size:14px}
+.ver ul.pts{margin-top:8px}
+.ver ul.pts li{font-size:15px;margin:6px 0}
+.vmsg{color:var(--mut);margin-top:20px}
+.vmore{margin-top:26px}
+
 /* próxima aba */
 .next{display:flex;justify-content:space-between;align-items:center;gap:20px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 28px;cursor:pointer}
 .next:hover{border-color:var(--acc)}
@@ -231,7 +258,7 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
   .flow{grid-template-columns:1fr}.links{padding:18px 0}
   .phone.land{width:320px}
 }
-@media(max-width:560px){.facts{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px}}
+@media(max-width:560px){.facts{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px}.top{gap:10px}.logo{font-size:20px}.langs a{padding:6px 5px}.btn.dl-top{padding:8px 12px;font-size:12px;letter-spacing:.5px}}
 </style>
 </head>
 <body>
@@ -240,7 +267,8 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
   <div class="wrap top">
     <a class="logo" data-go="inicio">PIT<b>SENSE</b></a>
     <div class="sp"></div>
-    <a class="btn pri" style="padding:9px 18px;font-size:13px" data-go="baixar">Baixar</a>
+    <nav class="langs" aria-label="Idioma"><a href="./" hreflang="pt-BR" data-lang="pt">PT</a><a href="en/" hreflang="en" data-lang="en">EN</a><a href="es/" hreflang="es" data-lang="es">ES</a></nav>
+    <a class="btn pri dl-top" data-go="baixar">Baixar</a>
   </div>
   <div class="wrap"><nav class="tabs" id="tabs"></nav></div>
 </header>
@@ -779,7 +807,7 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
       <div class="card"><h3>Teste de 14 dias</h3><div class="price">Grátis</div><ul class="pts"><li>Todas as funções liberadas</li><li>Os 14 dias contam a partir da primeira sessão no ACC</li><li>Sem cadastro</li></ul></div>
       <div class="card"><h3>Mensal</h3><div class="price">R$ 14,99</div><p>por mês</p></div>
       <div class="card"><h3>Trimestral</h3><div class="price">R$ 34,99</div><p>a cada 3 meses, cerca de R$ 11,66 por mês</p></div>
-      <div class="card best"><h3>Anual</h3><div class="price">R$ 99,99</div><p>por ano, cerca de R$ 8,33 por mês</p></div>
+      <div class="card best"><h3 data-best="Mais vantajoso">Anual</h3><div class="price">R$ 99,99</div><p>por ano, cerca de R$ 8,33 por mês</p></div>
     </div>
     <p class="plans-all">Em todos os planos: uma licença por PC, todas as funções, pedido e ativação pela nuvem, atualizações incluídas.</p>
     <div class="card testers" id="testadores">
@@ -808,13 +836,28 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
   </div></section>
 </main>
 
+<!-- ======================= NOVIDADES ======================= -->
+<main class="page" id="versoes">
+  <div class="head"><div class="wrap">
+    <span class="tag">Novidades</span>
+    <h1>Sempre <em>atualizado</em></h1>
+    <p class="lead">O PitSense para Windows e o app de celular ganham versões novas o tempo todo. O PitSense se atualiza sozinho e, depois de atualizar, mostra o que mudou. Aqui está tudo o que já saiu, com a data de cada versão.</p>
+    <div class="facts" id="verFacts"></div>
+  </div></div>
+  <section class="alt"><div class="wrap">
+    <div class="filters vtabs" id="verKinds"><button data-k="pc" class="on">PitSense para Windows<span></span></button><button data-k="cel">App de celular<span></span></button></div>
+    <div class="vlist" id="verList"><p class="vmsg">Carregando as versões…</p></div>
+    <div class="center vmore"><button class="btn sec" id="verMore" type="button" hidden></button></div>
+  </div></section>
+</main>
+
 <div class="wrap" style="padding:0 28px 70px" id="nextWrap"></div>
 
 <footer><div class="wrap">
   <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">O engenheiro de corrida completo para o ACC.</p></div>
   <div><h4>Funções</h4><a data-go="overlays">Overlays</a><a data-go="virtual">Engenheiro virtual</a><a data-go="real">Engenheiro real</a><a data-go="pitwall">Pit wall</a><a data-go="inicio" data-to="mais">E mais</a></div>
   <div><h4>Depois da corrida</h4><a data-go="historico">Histórico</a><a data-go="analise">Análise</a><a data-go="estrategia">Estratégia</a></div>
-  <div><h4>Começar</h4><a data-go="baixar">Baixar</a><a data-go="baixar">Licença</a><a data-go="baixar" data-to="faq">Dúvidas</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contato</a></div>
+  <div><h4>Começar</h4><a data-go="baixar">Baixar</a><a data-go="baixar">Licença</a><a data-go="baixar" data-to="faq">Dúvidas</a><a data-go="versoes">Novidades</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contato</a></div>
 </div></footer>
 
 <div class="modal" id="modal"><div class="box">
@@ -832,101 +875,103 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
 
 
 <script>
+/* ---------- textos: _(texto entre aspas) marca o que o installer/site-i18n.mjs traduz nas páginas en/ e es/ ---------- */
+const _=s=>s,f=(s,n)=>s.replace("{n}",n),LANG=document.documentElement.lang.slice(0,2);
 /* ---------- abas ---------- */
 const TABS=[
- ["inicio","Início","O que é o PitSense"],["overlays","Overlays","31 janelas por cima do jogo"],["virtual","Engenheiro virtual","Ele fala, você pilota"],
- ["real","Engenheiro real","Uma pessoa de verdade no rádio"],["pitwall","Pit wall","A equipe vendo a corrida"],["estrategia","Estratégia","Plano e endurance"],
- ["historico","Histórico","Cada corrida guardada"],["analise","Análise","Onde está o seu tempo"],["celular","Celular","Bolso e pulso"],["baixar","Baixar","14 dias grátis e licença"]];
+ ["inicio",_("Início"),_("O que é o PitSense")],["overlays",_("Overlays"),""],["virtual",_("Engenheiro virtual"),_("Ele fala, você pilota")],
+ ["real",_("Engenheiro real"),_("Uma pessoa de verdade no rádio")],["pitwall",_("Pit wall"),_("A equipe vendo a corrida")],["estrategia",_("Estratégia"),_("Plano e endurance")],
+ ["historico",_("Histórico"),_("Cada corrida guardada")],["analise",_("Análise"),_("Onde está o seu tempo")],["celular",_("Celular"),_("Bolso e pulso")],["versoes",_("Novidades"),_("Cada versão, com a data")],["baixar",_("Baixar"),_("14 dias grátis e licença")]];
 
 /* ---------- overlays (nomes e descrições do app) ---------- */
-const OV_CATS=[["pos","Posições"],["tempo","Tempos"],["carro","Carro"],["trafego","Tráfego"],["pista","Pista"],["eng","Engenheiro e piloto"]];
+const OV_CATS=[["pos",_("Posições")],["tempo",_("Tempos")],["carro",_("Carro")],["trafego",_("Tráfego")],["pista",_("Pista")],["eng",_("Engenheiro e piloto")]];
 const OV=[
- ["relative","pos","Relativos","Quem está perto de você na pista, à frente e atrás, independente da posição na corrida.",["Diferença em segundos para cada carro","Cor da classe em corrida multiclasse","Ideal para saber com quem você briga de verdade"]],
- ["relativesimple","pos","Relativos simples","Só posição, nome e distância de quem está perto de você na pista, em letras grandes.",["Leitura rápida, sem tirar o olho da pista","Bom para telas pequenas e VR"],1],
- ["standings","pos","Classificação","Posições da sessão com gaps, tempos e paradas, geral ou por classe.",["Gap para o líder e intervalo","Última e melhor volta, número de paradas","Geral ou só a sua classe"]],
- ["standingssimple","pos","Classificação simples","Só posição, nome e distância: os primeiros e os carros em volta de você na corrida.",["Os primeiros e os seus vizinhos","Letras grandes"],1],
- ["trackbar","pos","Faixa da pista","Todos os carros numa faixa pela posição na volta, na cor da classe, com você e os rivais diretos marcados.",["Veja o grid inteiro de uma vez","Rivais diretos destacados","Carros no box marcados"]],
- ["delta","tempo","Delta","Diferença para a sua melhor volta, com barra e tempos.",["Barra verde ou vermelha ao vivo","Pode comparar com uma volta de referência ou de um amigo"]],
- ["sectors","tempo","Setores","Seus setores contra o carro da frente, o de trás e o melhor da sessão: onde você ganha e perde tempo.",["Comparação com rivais diretos","Melhor setor da sessão"]],
- ["minisectors","tempo","Mini-setores","A volta em 24 pedaços coloridos (roxo, verde, amarelo) e quanto você ganhou ou perdeu na última curva contra a sua melhor volta.",["24 pedaços por volta","Resultado da última curva na hora","Também pintado no mapa da pista"]],
- ["laps","tempo","Voltas","Suas últimas voltas com tempo, diferença para a melhor e combustível gasto.",["Constância volta a volta","Consumo de cada volta"]],
- ["session","tempo","Sessão","Tipo de sessão, tempo ou voltas restantes, volta, posição, hora do dia e stint.",["Tudo da sessão num bloco só","Hora do dia na pista"]],
- ["simpledash","carro","Painel simplificado","Marcha com anel de rotação, luzes de troca, velocidade, posição e três blocos de informação à sua escolha.",["Anel de RPM em volta da marcha","Três blocos que você escolhe"],1],
- ["dashboard","carro","Painel avançado","Luzes de troca, marcha, auxílios, combustível, tempos, avisos do carro e pneus num painel só.",["Painel completo de corrida","Avisos do carro em destaque"]],
- ["inputs","carro","Inputs","Pedais, gráfico dos últimos segundos, volante, marcha e rotação, em blocos que você organiza.",["Acelerador, freio e embreagem","Gráfico dos últimos segundos","Blocos que você reorganiza"]],
- ["gforce","carro","Círculo de G","Força G na freada, na curva e na aceleração, com rastro, máximo e os pneus que escorregam.",["Rastro dos últimos segundos","Máximo de cada direção"]],
- ["brakegrip","carro","Freio e tração","As 4 rodas com a pressão de freio, vermelhas quando travam e amarelas quando patinam, com ABS, TC e a contagem da volta.",["Roda travando em vermelho","Roda patinando em amarelo","Quantas vezes na volta"]],
- ["balance","carro","Equilíbrio do carro","Medidor de sub e sobre-esterço ao vivo, média da volta e equilíbrio em cada curva.",["Medidor ao vivo","Tabela por curva para o acerto"]],
- ["tyres","carro","Pneus e freios","O carrinho: pressão, temperatura dos pneus e dos freios e desgaste de pastilha e disco nas quatro rodas.",["Temperatura interna, meio e externa","Pressão atual e fria sugerida","Desgaste em % e por hora"]],
- ["tyressimple","carro","Pneus e freios simples","Quatro rodas com a temperatura do pneu e do freio: azul frio, verde no ponto, vermelho quente.",["Só cores: frio, no ponto, quente"],1],
- ["fuel","carro","Combustível","Consumo médio, quanto falta e quanto abastecer.",["Voltas que ainda dá","Quanto abastecer na próxima parada"]],
- ["fuelsimple","carro","Combustível simples","Litros no tanque, voltas que ainda dá e quanto falta para terminar a corrida.",["Três números grandes"],1],
- ["pitassist","carro","Assistente de box","No pit lane: limitador, velocidade, o que está no MFD, parada obrigatória, janela e onde você volta à pista.",["Aviso de limitador","O que está marcado no MFD","Onde você volta à pista"]],
- ["radar","trafego","Radar","Carros em volta do seu, vistos de cima e na cor da classe, com o lado aceso quando alguém está ao lado e aviso de quem chega rápido por trás.",["Vista de cima, com número do carro","Seta para quem chega rápido"]],
- ["blindspot","trafego","Ponto cego","Duas barras nas laterais que acendem quando tem carro ao seu lado.",["Discreto, nas bordas da tela","Afastado nas três telas"]],
- ["overtake","trafego","Ultrapassagem","Avisa quando alguém chega rápido por trás, um carro de classe mais rápida se aproxima ou vão te dar uma volta.",["Aviso antes de ser surpreendido"]],
- ["traffic","trafego","Aviso de tráfego","Avisa quem de outra classe chega por trás e quem de outra classe você vai alcançar, com o tempo até isso.",["Feito para corridas multiclasse","Tempo até o encontro"]],
- ["flags","pista","Bandeiras","Bandeira atual em destaque, com o que ela pede, e os setores com amarela.",["O que a bandeira pede","Setores com amarela"]],
- ["weather","pista","Clima","Chuva agora e previsão para 10 e 30 minutos, temperaturas, aderência e vento.",["Previsão em 10 e 30 minutos","Ar, pista e aderência"]],
- ["map","pista","Mapa da pista","Traçado da pista com a posição de todos os carros. O desenho aparece depois da sua primeira volta.",["Pode seguir o seu carro com zoom","Mini-setores pintados no traçado"]],
- ["events","pista","Feed de eventos","Acidentes, penalidades e voltas mais rápidas da sessão, o mais novo em cima, com filtros por classe e por carros perto.",["Filtro por classe","Só os carros perto de você"]],
- ["radio","eng","Rádio do engenheiro","Mensagens que o engenheiro manda pelo pit wall, também faladas com voz de rádio.",["Texto do que o engenheiro falou","Mensagens do engenheiro real"]],
- ["heartrate","eng","Batimentos","Seus batimentos vindos do relógio (PitSense Watch), com média, mínimo, máximo e gráfico dos últimos minutos.",["Gráfico dos últimos minutos","Média, mínimo e máximo"]],
+ ["relative","pos",_("Relativos"),_("Quem está perto de você na pista, à frente e atrás, independente da posição na corrida."),[_("Diferença em segundos para cada carro"),_("Cor da classe em corrida multiclasse"),_("Ideal para saber com quem você briga de verdade")]],
+ ["relativesimple","pos",_("Relativos simples"),_("Só posição, nome e distância de quem está perto de você na pista, em letras grandes."),[_("Leitura rápida, sem tirar o olho da pista"),_("Bom para telas pequenas e VR")],1],
+ ["standings","pos",_("Classificação"),_("Posições da sessão com gaps, tempos e paradas, geral ou por classe."),[_("Gap para o líder e intervalo"),_("Última e melhor volta, número de paradas"),_("Geral ou só a sua classe")]],
+ ["standingssimple","pos",_("Classificação simples"),_("Só posição, nome e distância: os primeiros e os carros em volta de você na corrida."),[_("Os primeiros e os seus vizinhos"),_("Letras grandes")],1],
+ ["trackbar","pos",_("Faixa da pista"),_("Todos os carros numa faixa pela posição na volta, na cor da classe, com você e os rivais diretos marcados."),[_("Veja o grid inteiro de uma vez"),_("Rivais diretos destacados"),_("Carros no box marcados")]],
+ ["delta","tempo",_("Delta"),_("Diferença para a sua melhor volta, com barra e tempos."),[_("Barra verde ou vermelha ao vivo"),_("Pode comparar com uma volta de referência ou de um amigo")]],
+ ["sectors","tempo",_("Setores"),_("Seus setores contra o carro da frente, o de trás e o melhor da sessão: onde você ganha e perde tempo."),[_("Comparação com rivais diretos"),_("Melhor setor da sessão")]],
+ ["minisectors","tempo",_("Mini-setores"),_("A volta em 24 pedaços coloridos (roxo, verde, amarelo) e quanto você ganhou ou perdeu na última curva contra a sua melhor volta."),[_("24 pedaços por volta"),_("Resultado da última curva na hora"),_("Também pintado no mapa da pista")]],
+ ["laps","tempo",_("Voltas"),_("Suas últimas voltas com tempo, diferença para a melhor e combustível gasto."),[_("Constância volta a volta"),_("Consumo de cada volta")]],
+ ["session","tempo",_("Sessão"),_("Tipo de sessão, tempo ou voltas restantes, volta, posição, hora do dia e stint."),[_("Tudo da sessão num bloco só"),_("Hora do dia na pista")]],
+ ["simpledash","carro",_("Painel simplificado"),_("Marcha com anel de rotação, luzes de troca, velocidade, posição e três blocos de informação à sua escolha."),[_("Anel de RPM em volta da marcha"),_("Três blocos que você escolhe")],1],
+ ["dashboard","carro",_("Painel avançado"),_("Luzes de troca, marcha, auxílios, combustível, tempos, avisos do carro e pneus num painel só."),[_("Painel completo de corrida"),_("Avisos do carro em destaque")]],
+ ["inputs","carro",_("Inputs"),_("Pedais, gráfico dos últimos segundos, volante, marcha e rotação, em blocos que você organiza."),[_("Acelerador, freio e embreagem"),_("Gráfico dos últimos segundos"),_("Blocos que você reorganiza")]],
+ ["gforce","carro",_("Círculo de G"),_("Força G na freada, na curva e na aceleração, com rastro, máximo e os pneus que escorregam."),[_("Rastro dos últimos segundos"),_("Máximo de cada direção")]],
+ ["brakegrip","carro",_("Freio e tração"),_("As 4 rodas com a pressão de freio, vermelhas quando travam e amarelas quando patinam, com ABS, TC e a contagem da volta."),[_("Roda travando em vermelho"),_("Roda patinando em amarelo"),_("Quantas vezes na volta")]],
+ ["balance","carro",_("Equilíbrio do carro"),_("Medidor de sub e sobre-esterço ao vivo, média da volta e equilíbrio em cada curva."),[_("Medidor ao vivo"),_("Tabela por curva para o acerto")]],
+ ["tyres","carro",_("Pneus e freios"),_("O carrinho: pressão, temperatura dos pneus e dos freios e desgaste de pastilha e disco nas quatro rodas."),[_("Temperatura interna, meio e externa"),_("Pressão atual e fria sugerida"),_("Desgaste em % e por hora")]],
+ ["tyressimple","carro",_("Pneus e freios simples"),_("Quatro rodas com a temperatura do pneu e do freio: azul frio, verde no ponto, vermelho quente."),[_("Só cores: frio, no ponto, quente")],1],
+ ["fuel","carro",_("Combustível"),_("Consumo médio, quanto falta e quanto abastecer."),[_("Voltas que ainda dá"),_("Quanto abastecer na próxima parada")]],
+ ["fuelsimple","carro",_("Combustível simples"),_("Litros no tanque, voltas que ainda dá e quanto falta para terminar a corrida."),[_("Três números grandes")],1],
+ ["pitassist","carro",_("Assistente de box"),_("No pit lane: limitador, velocidade, o que está no MFD, parada obrigatória, janela e onde você volta à pista."),[_("Aviso de limitador"),_("O que está marcado no MFD"),_("Onde você volta à pista")]],
+ ["radar","trafego",_("Radar"),_("Carros em volta do seu, vistos de cima e na cor da classe, com o lado aceso quando alguém está ao lado e aviso de quem chega rápido por trás."),[_("Vista de cima, com número do carro"),_("Seta para quem chega rápido")]],
+ ["blindspot","trafego",_("Ponto cego"),_("Duas barras nas laterais que acendem quando tem carro ao seu lado."),[_("Discreto, nas bordas da tela"),_("Afastado nas três telas")]],
+ ["overtake","trafego",_("Ultrapassagem"),_("Avisa quando alguém chega rápido por trás, um carro de classe mais rápida se aproxima ou vão te dar uma volta."),[_("Aviso antes de ser surpreendido")]],
+ ["traffic","trafego",_("Aviso de tráfego"),_("Avisa quem de outra classe chega por trás e quem de outra classe você vai alcançar, com o tempo até isso."),[_("Feito para corridas multiclasse"),_("Tempo até o encontro")]],
+ ["flags","pista",_("Bandeiras"),_("Bandeira atual em destaque, com o que ela pede, e os setores com amarela."),[_("O que a bandeira pede"),_("Setores com amarela")]],
+ ["weather","pista",_("Clima"),_("Chuva agora e previsão para 10 e 30 minutos, temperaturas, aderência e vento."),[_("Previsão em 10 e 30 minutos"),_("Ar, pista e aderência")]],
+ ["map","pista",_("Mapa da pista"),_("Traçado da pista com a posição de todos os carros. O desenho aparece depois da sua primeira volta."),[_("Pode seguir o seu carro com zoom"),_("Mini-setores pintados no traçado")]],
+ ["events","pista",_("Feed de eventos"),_("Acidentes, penalidades e voltas mais rápidas da sessão, o mais novo em cima, com filtros por classe e por carros perto."),[_("Filtro por classe"),_("Só os carros perto de você")]],
+ ["radio","eng",_("Rádio do engenheiro"),_("Mensagens que o engenheiro manda pelo pit wall, também faladas com voz de rádio."),[_("Texto do que o engenheiro falou"),_("Mensagens do engenheiro real")]],
+ ["heartrate","eng",_("Batimentos"),_("Seus batimentos vindos do relógio (PitSense Watch), com média, mínimo, máximo e gráfico dos últimos minutos."),[_("Gráfico dos últimos minutos"),_("Média, mínimo e máximo")]],
 ];
 
 /* ---------- cards do pit wall ---------- */
-const PW_CATS=[["corrida","Corrida"],["carro","Carro e pilotagem"],["estr","Estratégia"],["equipe","Equipe e histórico"]];
+const PW_CATS=[["corrida",_("Corrida")],["carro",_("Carro e pilotagem")],["estr",_("Estratégia")],["equipe",_("Equipe e histórico")]];
 const PW=[
- ["standings","corrida","Classificação","Posições com classe, carro, voltas, gap para o líder, intervalo, última e melhor volta, paradas e pneus."],
- ["relative","corrida","Relativo","Carros logo à frente e atrás na pista, com a diferença em segundos."],
- ["timing","corrida","Volta atual","Volta atual, prevista, última, melhor, setor, recorde do histórico, delta e melhores setores."],
- ["sessionbox","corrida","Sessão","Posição, volta, tempo restante, gaps, penalidade, parada obrigatória, stint e janela de pit."],
- ["clockbig","corrida","Relógio","Tempo que resta, hora na pista e volta, em números grandes."],
- ["lane","corrida","Faixa da pista","Todos os carros numa faixa pela posição na volta, com os carros no box."],
- ["map","corrida","Mapa ao vivo","Mapa da pista com a posição dos carros."],
- ["battle","corrida","Batalha","Carro à frente e atrás: diferença, quanto muda por volta e em quantas voltas alcança."],
- ["compare","corrida","Comparar pilotos","Escolha carros e compare última volta, melhor volta, setores, diferença na pista e tendência."],
- ["pace","corrida","Ritmo dos rivais","Média das últimas voltas dos rivais perto de você."],
- ["gaps","corrida","Diferenças volta a volta","Gráfico da diferença para o carro da frente e o de trás."],
- ["traffic","corrida","Tráfego multiclasse","Quem chega por trás, quem você vai alcançar, carros a ±5 s e carros no box."],
- ["feed","corrida","Feed de eventos","Acidentes, penalidades, voltas mais rápidas, bandeira verde e fim da sessão."],
- ["records","corrida","Recordes","Melhor volta, volta ideal, média das 5 melhores, melhores setores e voltas gravadas."],
- ["tyres","carro","Pneus e freios","Temperatura, pressão e desgaste dos 4 pneus e freios."],
- ["brakes","carro","Freio e tração","Pressão por roda, travadas, patinadas, pico e duração da frenagem, ABS e TC."],
- ["balance","carro","Equilíbrio por curva","Medidor ao vivo, média da volta, volta anterior e tabela por curva."],
- ["drive","carro","Pilotagem","Pedais, volante e velocidade da volta em gráfico."],
- ["systems","carro","Eletrônica","TC, ABS, mapa do motor e eletrônica."],
- ["damage","carro","Danos","Danos na carroceria e na suspensão."],
- ["delta","carro","Delta ao vivo","Diferença para a melhor volta ao vivo e os 3 setores coloridos."],
- ["laps","carro","Voltas da sessão","Tempos das voltas da sessão."],
- ["consist","carro","Consistência","Desvio, diferença entre melhor e pior, melhor sequência de 5 e gráfico das voltas."],
- ["heart","carro","Batimentos","Batimentos do piloto vindos do relógio, com média, mínimo, máximo e gráfico de 15 minutos."],
- ["fuel","estr","Combustível","Média, voltas restantes, autonomia, necessário até o fim, quanto abastecer e economia para não parar."],
- ["plan","estr","Plano de parada","Combustível, pneus e pressões da próxima parada."],
- ["timeline","estr","Linha do tempo até o fim","Janela de parada, combustível e fim do stint até o fim da prova."],
- ["tyreplan","estr","Estimativa de desgaste","Estimativa de desgaste dos pneus até o fim."],
- ["rejoin","estr","Se parar agora","Posição em que você volta se parar agora."],
- ["pits","estr","Movimento de pit","Quem está no box agora, onde você volta e o histórico de paradas."],
- ["stint","estr","Stint e piloto","Voltas no stint, ritmo médio, melhor do stint, consistência, tempo de piloto e paradas."],
- ["swap","estr","Troca de piloto","Quando trocar, combustível, pneus, reparo, pista, rivais e a lista do que fazer na parada."],
- ["stints","estr","Plano e pilotos","Próxima parada, pedidos e a tabela do plano por stint."],
- ["stops","estr","Comparar paradas","Para cada volta possível: onde você volta, carro à frente e atrás, tráfego e quanto abastecer."],
- ["radio","equipe","Rádio","Botões e mensagem livre para falar com o piloto, e as respostas dele na mesma lista."],
- ["pitplan","equipe","Plano de box","Manda combustível e pneus da próxima parada. O piloto aceita ou recusa no botão."],
- ["englog","equipe","Log do engenheiro","Tudo o que o engenheiro falou no rádio, com a hora."],
- ["racelog","equipe","Histórico da corrida","Paradas, toques, punições, posições e bandeiras da sua corrida, volta a volta."],
- ["flags","equipe","Bandeiras e incidentes","Bandeira agora, penalidade, volta válida, voltas inválidas e histórico."],
- ["weather","equipe","Clima","Ar, pista, aderência, chuva agora, em 10 e 30 minutos, vento e condição."],
+ ["standings","corrida",_("Classificação"),_("Posições com classe, carro, voltas, gap para o líder, intervalo, última e melhor volta, paradas e pneus.")],
+ ["relative","corrida",_("Relativo"),_("Carros logo à frente e atrás na pista, com a diferença em segundos.")],
+ ["timing","corrida",_("Volta atual"),_("Volta atual, prevista, última, melhor, setor, recorde do histórico, delta e melhores setores.")],
+ ["sessionbox","corrida",_("Sessão"),_("Posição, volta, tempo restante, gaps, penalidade, parada obrigatória, stint e janela de pit.")],
+ ["clockbig","corrida",_("Relógio"),_("Tempo que resta, hora na pista e volta, em números grandes.")],
+ ["lane","corrida",_("Faixa da pista"),_("Todos os carros numa faixa pela posição na volta, com os carros no box.")],
+ ["map","corrida",_("Mapa ao vivo"),_("Mapa da pista com a posição dos carros.")],
+ ["battle","corrida",_("Batalha"),_("Carro à frente e atrás: diferença, quanto muda por volta e em quantas voltas alcança.")],
+ ["compare","corrida",_("Comparar pilotos"),_("Escolha carros e compare última volta, melhor volta, setores, diferença na pista e tendência.")],
+ ["pace","corrida",_("Ritmo dos rivais"),_("Média das últimas voltas dos rivais perto de você.")],
+ ["gaps","corrida",_("Diferenças volta a volta"),_("Gráfico da diferença para o carro da frente e o de trás.")],
+ ["traffic","corrida",_("Tráfego multiclasse"),_("Quem chega por trás, quem você vai alcançar, carros a ±5 s e carros no box.")],
+ ["feed","corrida",_("Feed de eventos"),_("Acidentes, penalidades, voltas mais rápidas, bandeira verde e fim da sessão.")],
+ ["records","corrida",_("Recordes"),_("Melhor volta, volta ideal, média das 5 melhores, melhores setores e voltas gravadas.")],
+ ["tyres","carro",_("Pneus e freios"),_("Temperatura, pressão e desgaste dos 4 pneus e freios.")],
+ ["brakes","carro",_("Freio e tração"),_("Pressão por roda, travadas, patinadas, pico e duração da frenagem, ABS e TC.")],
+ ["balance","carro",_("Equilíbrio por curva"),_("Medidor ao vivo, média da volta, volta anterior e tabela por curva.")],
+ ["drive","carro",_("Pilotagem"),_("Pedais, volante e velocidade da volta em gráfico.")],
+ ["systems","carro",_("Eletrônica"),_("TC, ABS, mapa do motor e eletrônica.")],
+ ["damage","carro",_("Danos"),_("Danos na carroceria e na suspensão.")],
+ ["delta","carro",_("Delta ao vivo"),_("Diferença para a melhor volta ao vivo e os 3 setores coloridos.")],
+ ["laps","carro",_("Voltas da sessão"),_("Tempos das voltas da sessão.")],
+ ["consist","carro",_("Consistência"),_("Desvio, diferença entre melhor e pior, melhor sequência de 5 e gráfico das voltas.")],
+ ["heart","carro",_("Batimentos"),_("Batimentos do piloto vindos do relógio, com média, mínimo, máximo e gráfico de 15 minutos.")],
+ ["fuel","estr",_("Combustível"),_("Média, voltas restantes, autonomia, necessário até o fim, quanto abastecer e economia para não parar.")],
+ ["plan","estr",_("Plano de parada"),_("Combustível, pneus e pressões da próxima parada.")],
+ ["timeline","estr",_("Linha do tempo até o fim"),_("Janela de parada, combustível e fim do stint até o fim da prova.")],
+ ["tyreplan","estr",_("Estimativa de desgaste"),_("Estimativa de desgaste dos pneus até o fim.")],
+ ["rejoin","estr",_("Se parar agora"),_("Posição em que você volta se parar agora.")],
+ ["pits","estr",_("Movimento de pit"),_("Quem está no box agora, onde você volta e o histórico de paradas.")],
+ ["stint","estr",_("Stint e piloto"),_("Voltas no stint, ritmo médio, melhor do stint, consistência, tempo de piloto e paradas.")],
+ ["swap","estr",_("Troca de piloto"),_("Quando trocar, combustível, pneus, reparo, pista, rivais e a lista do que fazer na parada.")],
+ ["stints","estr",_("Plano e pilotos"),_("Próxima parada, pedidos e a tabela do plano por stint.")],
+ ["stops","estr",_("Comparar paradas"),_("Para cada volta possível: onde você volta, carro à frente e atrás, tráfego e quanto abastecer.")],
+ ["radio","equipe",_("Rádio"),_("Botões e mensagem livre para falar com o piloto, e as respostas dele na mesma lista.")],
+ ["pitplan","equipe",_("Plano de box"),_("Manda combustível e pneus da próxima parada. O piloto aceita ou recusa no botão.")],
+ ["englog","equipe",_("Log do engenheiro"),_("Tudo o que o engenheiro falou no rádio, com a hora.")],
+ ["racelog","equipe",_("Histórico da corrida"),_("Paradas, toques, punições, posições e bandeiras da sua corrida, volta a volta.")],
+ ["flags","equipe",_("Bandeiras e incidentes"),_("Bandeira agora, penalidade, volta válida, voltas inválidas e histórico.")],
+ ["weather","equipe",_("Clima"),_("Ar, pista, aderência, chuva agora, em 10 e 30 minutos, vento e condição.")],
 ];
 
 /* ---------- o que o engenheiro virtual fala ---------- */
 const SAYS=[
- ["⛽","Combustível e paradas","Consumo, voltas que dá, quanto abastecer e o que fazer em cada parada.","Mais 12 voltas de combustível. Na parada, 48 litros."],
- ["🛞","Pneus e freios","Desgaste, temperatura, pneus frios, pressões fora do ponto e freio quente ou frio demais.","Dianteiro esquerdo esquentando. Alivie na entrada."],
- ["🏁","Rivais e gaps","Quem você alcança, quem chega em você, ritmo e rival entrando no box.","O 44 entrou no box. Você assume o quarto lugar."],
- ["🚩","Bandeiras, punições e dano","Punição com o motivo, limitador esquecido, carro parado à frente e o custo do dano.","Carro parado na pista, 300 metros à frente."],
- ["🌧️","Clima","Chuva chegando, pista secando e a hora de trocar para chuva ou seco.","Chuva em 10 minutos. Box para pneus de chuva?"],
- ["🏆","Fim e endurance","Aviso antes do fim do stint e um resumo falado no fim da corrida.","Terminamos em terceiro, ganhamos duas posições."],
+ ["⛽",_("Combustível e paradas"),_("Consumo, voltas que dá, quanto abastecer e o que fazer em cada parada."),_("Mais 12 voltas de combustível. Na parada, 48 litros.")],
+ ["🛞",_("Pneus e freios"),_("Desgaste, temperatura, pneus frios, pressões fora do ponto e freio quente ou frio demais."),_("Dianteiro esquerdo esquentando. Alivie na entrada.")],
+ ["🏁",_("Rivais e gaps"),_("Quem você alcança, quem chega em você, ritmo e rival entrando no box."),_("O 44 entrou no box. Você assume o quarto lugar.")],
+ ["🚩",_("Bandeiras, punições e dano"),_("Punição com o motivo, limitador esquecido, carro parado à frente e o custo do dano."),_("Carro parado na pista, 300 metros à frente.")],
+ ["🌧️",_("Clima"),_("Chuva chegando, pista secando e a hora de trocar para chuva ou seco."),_("Chuva em 10 minutos. Box para pneus de chuva?")],
+ ["🏆",_("Fim e endurance"),_("Aviso antes do fim do stint e um resumo falado no fim da corrida."),_("Terminamos em terceiro, ganhamos duas posições.")],
 ];
 
 /* ---------- desenho ---------- */
@@ -965,12 +1010,12 @@ const shotHtml=(file,label,mode)=>`<div data-shot="${file}|${label}${mode?"|"+mo
 function drawShots(root){root.querySelectorAll("[data-shot]:not(.shot)").forEach(shot)}
 
 $("#tabs").innerHTML=TABS.map(t=>`<button data-go="${t[0]}"${t[0]==="baixar"?' class="cta"':""}>${t[1]}</button>`).join("");
-$("#facts").innerHTML=[[OV.length,"overlays"],[PW.length,"cards de pit wall"],["5","vozes"],["3","idiomas"]].map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join("");
+$("#facts").innerHTML=[[OV.length,_("overlays")],[PW.length,_("cards de pit wall")],["5",_("vozes")],["3",_("idiomas")]].map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join("");
 $("#ovCount").textContent=OV.length;$("#pwCount").textContent=PW.length;
-TABS[1][2]=OV.length+" janelas por cima do jogo";
+TABS[1][2]=f(_("{n} janelas por cima do jogo"),OV.length);
 
-const PIL=[["overlays","Overlays",OV.length+" janelas por cima do jogo, cada uma explicada."],["virtual","Engenheiro virtual","Rádio com voz, spotter e treino."],["real","Engenheiro real","Voz, mensagens e plano de box de outra casa."],["pitwall","Pit wall",PW.length+" cards para a equipe, até na TV."],["estrategia","Estratégia","Combustível, pneus e endurance ao vivo."],["historico","Histórico","Cada corrida gravada, volta a volta."],["analise","Análise","Curva por curva, com relatório."],["celular","Celular e relógio","Box pelo celular e batimentos."]];
-$("#pillars").innerHTML=PIL.map(p=>`<div class="card link" data-go="${p[0]}">${shotHtml("inicio-"+p[0],p[1],"fit")}<h3>${p[1]}</h3><p>${p[2]}</p><span class="go">Ver →</span></div>`).join("");
+const PIL=[["overlays",_("Overlays"),f(_("{n} janelas por cima do jogo, cada uma explicada."),OV.length)],["virtual",_("Engenheiro virtual"),_("Rádio com voz, spotter e treino.")],["real",_("Engenheiro real"),_("Voz, mensagens e plano de box de outra casa.")],["pitwall",_("Pit wall"),f(_("{n} cards para a equipe, até na TV."),PW.length)],["estrategia",_("Estratégia"),_("Combustível, pneus e endurance ao vivo.")],["historico",_("Histórico"),_("Cada corrida gravada, volta a volta.")],["analise",_("Análise"),_("Curva por curva, com relatório.")],["celular",_("Celular e relógio"),_("Box pelo celular e batimentos.")]];
+$("#pillars").innerHTML=PIL.map(p=>`<div class="card link" data-go="${p[0]}">${shotHtml("inicio-"+p[0],p[1],"fit")}<h3>${p[1]}</h3><p>${p[2]}</p><span class="go">${_("Ver →")}</span></div>`).join("");
 
 $("#saysList").innerHTML=SAYS.map(s=>`<div class="card"><h3><span class="ico">${s[0]}</span>${s[1]}</h3><p>${s[2]}</p><div class="quote">“${s[3]}”</div></div>`).join("");
 
@@ -979,16 +1024,16 @@ function catalog(list,cats,listEl,filEl,prefix,kind){
   let cur="all";
   const draw=()=>{
     const items=list.filter(o=>cur==="all"||o[1]===cur);
-    listEl.innerHTML=items.map(o=>`<div class="item" data-id="${o[0]}">${shotHtml(prefix+o[0],o[2],"fit")}<div class="tx"><h4>${o[2]}${o[5]?' <span class="badge o">simples</span>':""}</h4><p>${o[3]}</p></div></div>`).join("");
+    listEl.innerHTML=items.map(o=>`<div class="item" data-id="${o[0]}">${shotHtml(prefix+o[0],o[2],"fit")}<div class="tx"><h4>${o[2]}${o[5]?' <span class="badge o">'+_("simples")+'</span>':""}</h4><p>${o[3]}</p></div></div>`).join("");
     drawShots(listEl);
     listEl.querySelectorAll(".item").forEach(el=>el.onclick=()=>openModal(items,items.findIndex(o=>o[0]===el.dataset.id),cats,prefix,kind));
   };
-  filEl.innerHTML=[["all","Todos"],...cats].map(c=>`<button data-c="${c[0]}"${c[0]==="all"?' class="on"':""}>${c[1]}<span>${c[0]==="all"?list.length:list.filter(o=>o[1]===c[0]).length}</span></button>`).join("");
+  filEl.innerHTML=[["all",_("Todos")],...cats].map(c=>`<button data-c="${c[0]}"${c[0]==="all"?' class="on"':""}>${c[1]}<span>${c[0]==="all"?list.length:list.filter(o=>o[1]===c[0]).length}</span></button>`).join("");
   filEl.querySelectorAll("button").forEach(b=>b.onclick=()=>{cur=b.dataset.c;filEl.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));draw()});
   draw();
 }
-catalog(OV,OV_CATS,$("#ovList"),$("#ovFilters"),"overlay-","Overlay");
-catalog(PW,PW_CATS,$("#pwList"),$("#pwFilters"),"card-","Card do pit wall");
+catalog(OV,OV_CATS,$("#ovList"),$("#ovFilters"),"overlay-",_("Overlay"));
+catalog(PW,PW_CATS,$("#pwList"),$("#pwFilters"),"card-",_("Card do pit wall"));
 
 /* janela de detalhe */
 let M={};
@@ -1007,8 +1052,8 @@ $("#modal").onclick=e=>{if(e.target.id==="modal")$("#modal").classList.remove("o
 /* amostra da voz do engenheiro */
 {const A=$("#voz audio"),P=$("#voz .play"),W=$("#voz .wave i");
  P.onclick=()=>{if(A.paused){if(A.ended)A.currentTime=0;A.play().catch(()=>{})}else A.pause()};
- A.onplay=()=>{P.textContent="❚❚";P.setAttribute("aria-label","Pausar")};
- A.onpause=()=>{P.textContent="▶";P.setAttribute("aria-label","Ouvir a mensagem")};
+ A.onplay=()=>{P.textContent="❚❚";P.setAttribute("aria-label",_("Pausar"))};
+ A.onpause=()=>{P.textContent="▶";P.setAttribute("aria-label",_("Ouvir a mensagem"))};
  A.ontimeupdate=()=>{W.style.width=(A.duration?A.currentTime/A.duration*100:0)+"%"};
  A.onended=()=>{W.style.width="0"}}
 /* ampliar uma tela (fora dos cards que abrem outra coisa) */
@@ -1022,6 +1067,34 @@ Z.onclick=()=>Z.classList.remove("on");
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&Z.classList.contains("on")){Z.classList.remove("on");e.stopImmediatePropagation()}},true);
 document.addEventListener("keydown",e=>{if(!$("#modal").classList.contains("on"))return;if(e.key==="Escape")$("#modal").classList.remove("on");if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)});
 
+/* novidades: versoes/LANG.json, feito pelo installer/site-versoes.mjs (só no idioma da página) */
+const VER={data:null,kind:"pc",all:false,asked:false};
+{const fmt=new Intl.DateTimeFormat(document.documentElement.lang,{day:"numeric",month:"short",year:"numeric"});
+ VER.date=s=>{if(!s)return"";const [y,m,d]=s.split("-").map(Number);return fmt.format(new Date(y,m-1,d))};}
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+function drawVersions(){
+  const list=VER.data[VER.kind],shown=VER.all?list:list.slice(0,10);
+  $("#verList").replaceChildren(...shown.map((x,i)=>{const c=el("div","ver"),h=el("div","vh"),ul=el("ul","pts");
+    h.append(el("b",null,x.v),el("span","d",VER.date(x.d)));if(i===0)h.append(el("span","badge o",_("mais nova")));
+    ul.append(...x.n.map(n=>el("li",null,n)));c.append(h,ul);return c}));
+  const more=$("#verMore");more.hidden=VER.all||list.length<=10;more.textContent=f(_("Mostrar todas as {n} versões"),list.length);
+  $("#verKinds").querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.k===VER.kind));
+}
+function loadVersions(){
+  if(VER.asked)return;VER.asked=true;
+  fetch("versoes/"+LANG+".json").then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+    VER.data=d;const all=[...d.pc,...d.cel].map(x=>x.d).filter(Boolean).sort();
+    $("#verFacts").replaceChildren(...[[d.pc.length,_("versões para Windows")],[d.cel.length,_("versões do app de celular")],[VER.date(all[all.length-1]),_("última versão")],[VER.date(all[0]),_("primeira versão")]]
+      .map(([b,s])=>{const x=el("div");x.append(el("b",null,b),el("span",null,s));return x}));
+    $("#verKinds").querySelectorAll("button").forEach(b=>b.querySelector("span").textContent=d[b.dataset.k].length);
+    drawVersions();
+  }).catch(()=>{VER.asked=false;$("#verList").replaceChildren(el("p","vmsg",_("Não foi possível carregar as versões agora. Tente de novo em instantes.")))});
+}
+$("#verKinds").querySelectorAll("button").forEach(b=>b.onclick=()=>{VER.kind=b.dataset.k;VER.all=false;if(VER.data)drawVersions()});
+$("#verMore").onclick=()=>{VER.all=true;drawVersions()};
+/* idioma: marca o atual e guarda a escolha */
+document.querySelectorAll(".langs a").forEach(a=>{a.classList.toggle("on",a.dataset.lang===LANG);a.onclick=()=>{try{localStorage.setItem("pitsense-lang",a.dataset.lang)}catch(e){}}});
+
 /* navegação entre abas */
 function go(id){
   if(!TABS.some(t=>t[0]===id))id="inicio";
@@ -1029,8 +1102,10 @@ function go(id){
   document.querySelectorAll(".page").forEach(p=>p.classList.toggle("on",p.id===id));
   document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.go===id));
   const i=TABS.findIndex(t=>t[0]===id),n=TABS[(i+1)%TABS.length];
-  $("#nextWrap").innerHTML=`<div class="next" data-go="${n[0]}"><div><span>Próxima aba</span><h3>${n[1]} <span style="text-transform:none;letter-spacing:0;font-size:15px">— ${n[2]}</span></h3></div><div class="arr">→</div></div>`;
-  if(location.hash.slice(1)!==id)history.replaceState(null,"","#"+id);
+  $("#nextWrap").innerHTML=`<div class="next" data-go="${n[0]}"><div><span>${_("Próxima aba")}</span><h3>${n[1]} <span style="text-transform:none;letter-spacing:0;font-size:15px">— ${n[2]}</span></h3></div><div class="arr">→</div></div>`;
+  if(location.hash.slice(1)!==id)history.replaceState(null,"",location.pathname+location.search+"#"+id);
+  document.querySelectorAll(".langs a").forEach(a=>a.href=a.getAttribute("href").split("#")[0]+"#"+id);
+  if(id==="versoes")loadVersions();
   window.scrollTo({top:0});
   document.querySelector("#tabs button.on")?.scrollIntoView({inline:"center",block:"nearest"});
   fitShots();

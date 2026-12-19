@@ -1,0 +1,1056 @@
+{
+ "lang": "pt",
+ "pc": [
+  {
+   "v": "0.16.0",
+   "d": "2026-12-19",
+   "n": [
+    "O menu ENGENHEIRO agora se chama COMPARTILHAR, com duas partes: ENVIAR (mandar os seus dados para alguém) e RECEBER (ver os dados de outro piloto).",
+    "Em vez de ID da sessão e senha, agora é um código só (ex.: 7K3M-QF8T2A). COPIAR CÓDIGO, COPIAR LINK e NOVO CÓDIGO ficam em ENVIAR, junto com o que antes ficava em PIT WALL › Compartilhar.",
+    "Convites por pessoa agora têm um código curto, só deles. Convites e senhas antigos continuam valendo.",
+    "Recebendo de outro piloto: no topo, ao lado da licença, aparece uma bolinha (verde conectado, amarela sem sinal, vermelha erro) e o PC do piloto. Clique nela para abrir RECEBER.",
+    "O pit wall de quem recebe mostra só os dados do piloto, nunca os do próprio PC nem a demonstração.",
+    "A página do pit wall pela internet e a entrada pela rede aceitam o código novo.",
+    "Corrigido: convites por pessoa pela internet não abriam desde a 0.15.0."
+   ]
+  },
+  {
+   "v": "0.15.1",
+   "d": "2026-12-19",
+   "n": [
+    "Pedidos de licença agora vão para a nuvem nova do PitSense. Licenças já entregues continuam valendo, e pedidos feitos em versões antigas também são atendidos.",
+    "PitSense Mobile 0.7.0 chegou: instale, pareie de novo pelo QR code e depois desinstale o RacePro antigo do celular."
+   ]
+  },
+  {
+   "v": "0.15.0",
+   "d": "2026-12-19",
+   "n": [
+    "O RacePro agora se chama PitSense. Programa, atalhos, pasta de instalação e início automático com o ACC passam para o nome novo sozinhos, nesta atualização. O ícone continua o mesmo.",
+    "Nada se perde: configurações, licença, gravações, voltas de referência e perfis do pit wall vêm junto (as pastas RacePro viram PitSense na primeira abertura).",
+    "O ID da sessão agora começa com PS- (ex.: PS-7K3M). A parte depois do traço não muda, e links antigos do pit wall pela internet continuam abrindo.",
+    "Celular: o app RacePro antigo continua funcionando com este PC, sem fazer nada. Quando o PitSense Mobile (0.7.0) chegar, instale, pareie de novo pelo QR code e depois desinstale o RacePro antigo do celular.",
+    "Stream Deck: instale o plugin de novo (Configurações › Stream Deck). Ele substitui o antigo e as teclas já montadas continuam funcionando."
+   ]
+  },
+  {
+   "v": "0.14.5",
+   "d": "2026-12-19",
+   "n": [
+    "Fonte maior que 100% no tema: Combustível, Assistente de box, Sessão, Painel avançado, Barra da pista, Inputs e Pneus simples crescem junto com a letra, sem textos cortados ou um por cima do outro.",
+    "Com fonte em 100% ou menor, nada muda no tamanho dos overlays."
+   ]
+  },
+  {
+   "v": "0.14.4",
+   "d": "2026-12-19",
+   "n": [
+    "Pit wall: no card HISTÓRICO DA CORRIDA as linhas não ficam mais espremidas; aparecem legíveis, só as que cabem no bloco.",
+    "Pit wall: LOG DO ENGENHEIRO, BANDEIRAS E INCIDENTES e MOVIMENTO DE PIT mostram só as mensagens inteiras que cabem, sem uma por cima da outra.",
+    "Correção: o mapa ao vivo podia parar todos os gráficos do pit wall quando abria antes de chegar o primeiro dado da corrida."
+   ]
+  },
+  {
+   "v": "0.14.3",
+   "d": "2026-12-18",
+   "n": [
+    "Pedidos de licença (SOLICITADAS, GERADAS e NEGADAS) voltaram a ser cards grandes, com nível, validade e EMITIR/RECUSAR dentro do card.",
+    "Filtro por coluna como no Excel em EMITIDAS, SOLICITADAS, GERADAS e NEGADAS: ordem crescente ou decrescente, pesquisa e lista de valores para marcar."
+   ]
+  },
+  {
+   "v": "0.14.2",
+   "d": "2026-12-18",
+   "n": [
+    "Uma licença por PC: emitir de novo para o mesmo PC renova a licença (mesmo ID) em vez de criar outra. A renovação chega sozinha pela nuvem.",
+    "Só pode haver uma licença MASTER ativa.",
+    "LICENÇAS EMITIDAS virou uma tabela com as colunas EMITIDA e RENOVADA, filtro por qualquer campo e ordenação clicando no título da coluna.",
+    "As abas SOLICITADAS, GERADAS e NEGADAS seguem o visual do HISTÓRICO, com os pedidos em tabela.",
+    "Correção: uma licença de outro ID na nuvem não substitui mais a licença válida do PC; cancelar uma licença também a tira da nuvem."
+   ]
+  },
+  {
+   "v": "0.14.1",
+   "d": "2026-12-18",
+   "n": [
+    "LICENÇAS › PEDIDOS agora tem três abas: SOLICITADAS, GERADAS e NEGADAS, com o histórico de cada pedido.",
+    "Com licença MASTER, um aviso no topo mostra quantos pedidos de licença estão esperando. Clique nele para abrir os pedidos."
+   ]
+  },
+  {
+   "v": "0.14.0",
+   "d": "2026-12-18",
+   "n": [
+    "Licença sem copiar e colar: na tela de licença, escreva seu nome e clique em SOLICITAR LICENÇA. Quando ela for aprovada, o PitSense ativa sozinho.",
+    "Quem emite as licenças vê os pedidos em LICENÇAS › PEDIDOS e aprova com EMITIR (ou RECUSAR).",
+    "O jeito antigo continua em JÁ RECEBI A LICENÇA EM TEXTO."
+   ]
+  },
+  {
+   "v": "0.13.2",
+   "d": "2026-12-17",
+   "n": [
+    "Menus mais simples. ENGENHEIRO VIRTUAL: INÍCIO, AVISOS (em grupos, com ligar e desligar todos), RESUMOS e VOLTA DE REFERÊNCIA.",
+    "RÁDIO E VOZ: FALAR COM A EQUIPE, SOM (todo o som num lugar só, um efeito de rádio para as duas vozes, com força ajustável), VOZ DO ENG. VIRTUAL e BOTÕES DO VOLANTE (falar, confirmar, recusar, resumo e repetir).",
+    "ENGENHEIRO: SOU PILOTO (links por pessoa) e SOU ENGENHEIRO (ID e senha para conectar).",
+    "Planejador de endurance revisado: sugere o combustível de partida, mostra o plano ao lado das configurações, compara opções de paradas e corrige cálculos de combustível e pneus.",
+    "As caixas de marcar viraram chaves de ligar e desligar."
+   ]
+  },
+  {
+   "v": "0.13.1",
+   "d": "2026-12-16",
+   "n": [
+    "Nova aba CONTROLES em ENGENHEIRO VIRTUAL, com os botões do volante juntos: CONFIRMAR, RECUSAR, RESUMO e REPETIR. Eles saíram da aba RESUMOS, e os botões que você já definiu continuam valendo."
+   ]
+  },
+  {
+   "v": "0.13.0",
+   "d": "2026-12-16",
+   "n": [
+    "Novo menu RÁDIO E VOZ: piloto e engenheiro conversam por voz dentro do PitSense, com efeito de rádio, bipes e botão de falar ou fala livre. Usa o microfone e a saída de som padrão do Windows.",
+    "Quem entra pelo link do pit wall também fala pelo navegador, no computador ou no celular, sem instalar nada. No navegador, o microfone precisa do link pela internet.",
+    "Nova página COMANDOS no pit wall: cards para o engenheiro ajustar o carro (TC, ABS, mapa, freio, luzes, limpador, combustível, pressões e pneus), com o rádio na mesma tela. Só funciona para quem você autorizar.",
+    "Links por pessoa com permissões separadas: ver, falar, mandar mensagens e plano, e comandar o carro.",
+    "Novo menu ENGENHEIRO para a pessoa que ajuda você. O engenheiro automático agora se chama ENGENHEIRO VIRTUAL.",
+    "Botões CONFIRMAR e RECUSAR no volante para responder ao plano de box e à mudança de stints, com a resposta falada. Escolha os dois em ENGENHEIRO VIRTUAL › RESUMOS."
+   ]
+  },
+  {
+   "v": "0.12.3",
+   "d": "2026-12-16",
+   "n": [
+    "Novo menu DESEMPENHO em CONFIGURAÇÕES: mostra quanto o PitSense usa de memória, processador, disco e rede, com leitura a cada 10 segundos.",
+    "As leituras ficam guardadas por 7 dias em arquivo, para comparar o uso ao longo do dia.",
+    "Corrigida a troca de layout pelo celular e pelo Stream Deck, e o CARREGAR da página PREPARAR, que falhavam quando um overlay nunca tinha sido posicionado.",
+    "O topo da janela agora mostra PITSENSE DESKTOP."
+   ]
+  },
+  {
+   "v": "0.12.2",
+   "d": "2026-12-15",
+   "n": [
+    "Pit wall: tempos e nomes não aparecem mais cortados nas tabelas, e o seu carro sempre aparece no RELATIVO.",
+    "Pit wall no celular: abas e tabelas se ajustam à tela, em pé e deitado. O perfil \"Celular\" não abre mais com a tela preta.",
+    "Trocar de perfil dentro do app do celular mantém o modo app.",
+    "Editor do pit wall: botões prontos para criar as telas ENDURANCE e RÁDIO E BOX, e o tamanho do card só aparece no card escolhido.",
+    "Janela do PitSense: opções do ENGENHEIRO, título do DASHBOARD MOBILE e último botão do PIT STOP aparecem inteiros.",
+    "O briefing não diz mais \"ainda não sei\" sobre a duração quando o relógio da corrida está em zero.",
+    "O engenheiro deixou de falar comparações sem utilidade sobre a última volta."
+   ]
+  },
+  {
+   "v": "0.12.1",
+   "d": "2026-12-15",
+   "n": [
+    "Endurance com plano vivo: o plano original fica guardado ao lado, e o PitSense refaz o resto da corrida conforme ela anda. Mudança de mais de 5 minutos só vale depois que você aceita.",
+    "O engenheiro chama cada parada do plano em 2 voltas, na próxima e nesta volta, com litros, pneus e próximo piloto.",
+    "Plano mais completo: tempo perdido na parada, voltas de apresentação, chuva, tempo mínimo e máximo por piloto e tempo de volta de cada um.",
+    "Novo card COMPARAR PARADAS no pit wall: parar agora, em 1, 2, 3 ou 5 voltas, com a posição estimada na volta, quem fica à frente e atrás, tráfego e combustível. Um toque manda para o plano de box.",
+    "Novo card PLANO E PILOTOS: a corrida inteira em uma barra, com ritmo e variação de cada stint. O engenheiro arrasta uma parada e você aceita ou recusa. Os seus batimentos só aparecem para a equipe se você ligar.",
+    "Nova tela 6 do pit wall, ENDURANCE, com esses dois cards.",
+    "A janela de parada agora vale para corridas com várias paradas, e o tempo perdido no box é medido na sua parada e guardado por pista."
+   ]
+  },
+  {
+   "v": "0.12.0",
+   "d": "2026-12-15",
+   "n": [
+    "Links por pessoa em PIT WALL › COMPARTILHAR: cada um com nome, prazo e permissão (só ver ou engenheiro). Cancele um sem atrapalhar os outros.",
+    "IMPORTANTE: se o seu celular já estava pareado, escaneie de novo o QR code em DASHBOARD MOBILE › PAREAR para usar os botões do carro. A senha do pit wall agora é do engenheiro: ele fala no rádio e manda o plano de box, mas não aperta botões do carro.",
+    "Nova tela 5 do pit wall, RÁDIO E BOX: o engenheiro manda o plano de box e vê se você recebeu, aceitou ou recusou.",
+    "Respostas do piloto por botão: Entendido, Não dá, Box nesta volta, Problema no carro e Pneu acabando. Toque de novo em até 3 segundos para desfazer.",
+    "O pit wall no navegador usa bem menos internet.",
+    "O link da mesma rede não usa mais o endereço de placas de rede virtuais do Windows."
+   ]
+  },
+  {
+   "v": "0.11.2",
+   "d": "2026-12-15",
+   "n": [
+    "Nova página PREPARAR, a primeira do app: escolha o tipo da corrida e o PitSense confere jogo, gravação, voz, celular, pit wall, combustível, plano e layout. Cada problema diz o que fazer, e um botão resolve vários de uma vez.",
+    "Modelos de corrida: duração, paradas, layout e o que ignorar. Você cria os seus.",
+    "Briefing: o engenheiro resume a corrida em até 45 segundos (paradas, janela, litros, meta, clima e quem vigiar). Pela página, por um botão do celular ou sozinho no grid, se você ligar.",
+    "Conferência da parada: antes do box ele compara os litros, o composto, o jogo de pneus e as pressões com o plano e avisa o que está errado.",
+    "Avisos novos: amarela por setor, carro saindo do box à frente, punição a cumprir, janela obrigatória, tráfego na volta do box, faróis e luz de chuva, pneus e freios frios antes da largada, consumo acima da meta, pista esfriando e volta a mais do líder.",
+    "Novo DIAGNÓSTICO em CONFIGURAÇÕES: testa tudo e diz como resolver. Também monta um pacote para o suporte, sem nomes nem senhas, que você vê inteiro antes de salvar."
+   ]
+  },
+  {
+   "v": "0.11.1",
+   "d": "2026-12-15",
+   "n": [
+    "Curvas de verdade: o PitSense acha as curvas da pista pela sua volta e usa o nome delas no relatório, no mapa, no pit wall e no engenheiro.",
+    "Nova aba ANÁLISE em TELEMETRIA: até 5 voltas no mesmo gráfico, com tempo perdido, velocidade, pedais e volante. Dá para aproximar, marcar um ponto com comentário e abrir o reprodutor nele.",
+    "Tabela e ficha de cada curva: onde você freia, solta o freio, velocidade mínima, volta ao acelerador e quanto perde na entrada, no meio e na saída.",
+    "Nome ou ponto errado? Corrija a curva na própria ficha; vale para todo o PitSense.",
+    "O relatório usa só as voltas normais e diz por que as outras ficaram de fora (box, pneu frio, trânsito, erro...). Você pode incluir ou deixar fora qualquer volta.",
+    "Relatório novo: resumo de 5 linhas e, por curva, o fato, o custo, a hipótese, a sugestão, um treino com meta e quanta confiança há no achado. Ele também diz o que os dados não mostram.",
+    "O relatório e o texto para IA saem no idioma do app.",
+    "Jogo pausado no meio da volta não conta mais como tempo perdido na curva."
+   ]
+  },
+  {
+   "v": "0.11.0",
+   "d": "2026-12-15",
+   "n": [
+    "Gravação à prova de queda: a cada 10 segundos tudo vai de verdade para o disco. Se a luz cair ou o PC travar, o PitSense recupera a corrida ao abrir e diz quanto voltou e quanto pode ter se perdido (no máximo 12 segundos).",
+    "A gravação guarda também as forças G, a posição dos outros carros no mapa e a fase da sessão. As gravações antigas continuam abrindo.",
+    "No REPRODUTOR, o mapa mostra os outros carros com o número, e a tabela mostra as forças G.",
+    "Corrida longa abre mais leve: o reprodutor lê só as voltas que está mostrando.",
+    "Tela de espaço em TELEMETRIA › GRAVAÇÕES: quanto ocupa, quanto está livre, quantas horas ainda cabem e as sobras de gravações interrompidas.",
+    "Em cada gravação: marcar como favorita, anotar, mover para outra pasta ou apagar. O que você apaga vai para a Lixeira.",
+    "Você pode escolher um tamanho para ser avisado. O PitSense nunca apaga uma gravação sozinho.",
+    "Corrida retomada: o PitSense compara os carros antes de unir as duas partes e guarda a parte anterior até você confirmar que é a mesma corrida.",
+    "A lista não depende mais do nome do arquivo: pode mudar o nome à vontade."
+   ]
+  },
+  {
+   "v": "0.10.19",
+   "d": "2026-12-15",
+   "n": [
+    "O engenheiro calcula o tempo até a próxima freada antes de falar. Se a frase não cabe, ele usa uma versão curta ou espera a próxima reta. Vale depois da primeira volta completa, ou desde o começo se você já tem volta de referência.",
+    "Um aviso urgente corta a fala que estiver tocando. Se a fala cortada era importante, ela volta depois.",
+    "Mensagem de uma pessoa no pit wall passa na frente do engenheiro automático.",
+    "O aviso vale enquanto a situação existir: se ela acabou, ele não fala mais.",
+    "Menos falatório: chuva e pista só depois de 1 minuto de mudança firme, carro perto só depois de 3 segundos seguidos.",
+    "Corridas com várias classes: ele fala a sua posição na classe.",
+    "Carro parado à frente: o aviso sai pelo tempo até chegar nele.",
+    "O resumo não diz mais que o combustível chega ao fim e pede parada na mesma frase.",
+    "Dicas por curva: ele diz quanto você perde e trata a causa como possibilidade."
+   ]
+  },
+  {
+   "v": "0.10.18",
+   "d": "2026-12-15",
+   "n": [
+    "Diferenças entre os carros em tempo de verdade: o PitSense mede quando cada carro passou por cada ponto da pista. Classificação, engenheiro e pit wall mostram o mesmo número.",
+    "Posição na classe certa em corridas com várias classes.",
+    "O delta funciona mesmo quando o ACC não informa a melhor volta: o PitSense usa a sua melhor volta gravada. Ele também ficou mais suave.",
+    "Uma volta só conta como válida quando as duas fontes do ACC concordam.",
+    "Combustível com três contas até o fim: econômico, normal e alto. Você escolhe o risco ao lado da margem de segurança, e o ABASTECER, os botões de box e o engenheiro seguem a mesma conta.",
+    "A conta inclui a volta a mais quando o líder cruza a linha antes de o tempo acabar.",
+    "Pneus: o desgaste é uma estimativa, e agora o PitSense diz isso (\"devem durar 8 voltas\") e mostra a confiança. Com pouca confiança, o engenheiro não avisa sozinho.",
+    "Abrir o PitSense no meio da corrida: ele tenta confirmar a duração da prova, para o plano de Endurance ficar certo."
+   ]
+  },
+  {
+   "v": "0.10.17",
+   "d": "2026-12-15",
+   "n": [
+    "Engenheiro: as regras mudaram de lugar por dentro, para serem testadas com corridas gravadas antes de cada versão. Os avisos continuam os mesmos.",
+    "Quer ajudar a melhorar o engenheiro? Ligue Telemetria › Capturas › Capturar os dados brutos do ACC antes de uma corrida. A captura fica só no seu PC."
+   ]
+  },
+  {
+   "v": "0.10.16",
+   "d": "2026-12-15",
+   "n": [
+    "Botões de box: o engenheiro só diz \"Box acertado\" quando deu certo. Se algo falhar, ele avisa para conferir o MFD, e o celular mostra em quanto ficou.",
+    "Se você sair do ACC (Alt+Tab) no meio de um ajuste, o PitSense para de apertar teclas na hora.",
+    "Toques seguidos no celular não se perdem: três em \"+1 L\" viram +3 L. TC, ABS e limitador não esperam o ajuste de box terminar.",
+    "Macros conferem o carro e apertam só o que falta: \"Saída do box\" não liga mais um limitador já desligado.",
+    "Abrir o PitSense com o ACC aberto não apaga mais as teclas do carro. As que faltam são criadas quando o ACC fecha.",
+    "Dashboard Mobile › Parear: um botão, CONECTAR CELULAR, liga o compartilhamento e mostra o QR code.",
+    "Botões novos no celular e no Stream Deck: overlays, próximo layout, silenciar o engenheiro por 2 min (urgentes continuam), quanto ele fala e gravação. Há um painel PITSENSE pronto.",
+    "\"Aceitar o plano de box\" entrou no painel PIT STOP padrão. Painéis que você já montou não mudam.",
+    "Use com o app Android 0.6.2."
+   ]
+  },
+  {
+   "v": "0.10.15",
+   "d": "2026-12-15",
+   "n": [
+    "Posição prevista na parada corrigida quando há carros com volta de diferença: o atraso contava duas vezes. Vale para \"se parar agora\", a coluna VIRT e o engenheiro.",
+    "Treino e classificação: as diferenças da tabela agora são entre as melhores voltas, em milésimos.",
+    "Engenheiro: um aviso só conta como dado depois de falado (combustível, pneus, stint, janela); se o rádio estava ocupado, ele volta.",
+    "Engenheiro: fim da \"melhor volta\" falsa, do \"motor quente\" repetido e de \"2 minuto e 17\". Cada sessão nova começa do zero.",
+    "Luz de troca acende no instante certo e pisca rápido.",
+    "Pit wall: aviso \"DADOS DE HÁ X s\" quando a conexão para, colunas da classificação no lugar certo e menos dados por envio.",
+    "Um overlay com erro não apaga mais os outros.",
+    "As prévias dos overlays param quando o ACC está na frente ou a janela está escondida.",
+    "Importar configurações mantém o ID, o compartilhamento e as pastas deste PC.",
+    "Sem voz instalada, mexer na frequência não desliga mais o engenheiro.",
+    "Histórico: a volta ideal só aparece com um carro e uma condição.",
+    "Copiar para IA: pedido novo, no idioma do app, que separa fato de palpite, com a faixa de variação e o motivo de cada volta fora da análise.",
+    "Medidor interno: o diário registra por minuto quanto pesam os overlays, o pit wall e a gravação."
+   ]
+  },
+  {
+   "v": "0.10.14",
+   "d": "2026-12-15",
+   "n": [
+    "Teste grátis de 14 dias com tudo liberado, num PC que nunca teve licença. A contagem começa na primeira sessão no ACC.",
+    "Gravações cortadas (queda de energia, PitSense fechado à força) voltam a abrir, e o PitSense avisa na hora se o disco encher ou recusar a escrita.",
+    "Corridas por tempo do ACC agora são reconhecidas como tal: o Planejador Endurance, o relatório e a retomada da corrida usam o tempo certo.",
+    "O Planejador Endurance vem desligado até você ligar, e o aviso de troca de piloto não se perde mais quando o rádio está ocupado.",
+    "A licença que vence durante uma corrida não fecha o PitSense: ele espera você sair da sessão. Um PC que ficou com a data errada se corrige sozinho pela internet.",
+    "As configurações têm cópia de segurança: se o arquivo estragar, o PitSense usa a anterior.",
+    "Relatório: a saída do box no começo não conta mais como parada, e o clima ignora a tela de carregamento.",
+    "Pausar o jogo não zera mais a contagem de paradas dos carros.",
+    "Luzes de TC e ABS acompanham a intensidade que o ACC informa."
+   ]
+  },
+  {
+   "v": "0.10.13",
+   "d": "2026-12-15",
+   "n": [
+    "Quatro overlays novos, mais simples: Relativos simples, Classificação simples, Pneus e freios simples e Combustível simples.",
+    "Pit wall e painel do celular, ao personalizar: a prévia por baixo da grade acompanha o que você tira, põe e redimensiona.",
+    "Planejador Endurance com duas abas: Configurações (ligar ou desligar, corrida, pilotos, carro, combustível e pneus, com botões − e +) e Plano Corrida (paradas e stints).",
+    "Dashboard Mobile: ao conectar o celular, a lista de aparelhos passa para ele, e o painel sugere a grade que combina com a tela.",
+    "Engenheiro com três submenus: Geral, Funcionamento e Resumos."
+   ]
+  },
+  {
+   "v": "0.10.12",
+   "d": "2026-12-15",
+   "n": [
+    "Batimentos do relógio (em teste, Amazfit Bip 6 com o PitSense Watch): card BATIMENTOS no pit wall personalizado, com o número e o gráfico dos últimos 15 minutos, e novo overlay Batimentos.",
+    "Os batimentos também podem aparecer no painel simples e ficam gravados na telemetria da sessão.",
+    "Com o PitSense Android 0.6.1 aberto e pareado, o relógio se conecta sozinho, sem digitar endereço nem senha."
+   ]
+  },
+  {
+   "v": "0.10.11",
+   "d": "2026-12-14",
+   "n": [
+    "Instalador bem menor: baixa só a voz do idioma escolhido. As outras vozes podem ser baixadas em Engenheiro › Geral › Vozes, e as que você não usa podem ser excluídas.",
+    "O engenheiro (voz, automático e spotter) só liga quando há ao menos uma voz do idioma do app."
+   ]
+  },
+  {
+   "v": "0.10.10",
+   "d": "2026-12-14",
+   "n": [
+    "Atualização com aviso na tela: mostra o andamento do download, a instalação e a reabertura do PitSense, sem parecer travado."
+   ]
+  },
+  {
+   "v": "0.10.9",
+   "d": "2026-12-14",
+   "n": [
+    "Dashboard Mobile reorganizado: submenus PAREAR, PAINEL, DASHBOARD, BOTÕES e OPÇÕES. BOTÕES tem abas PAINÉIS, BOX e TECLAS DO CARRO; OPÇÕES junta as opções da tela cheia.",
+    "Editores de DASHBOARD e BOTÕES: pré-visualização ao lado das listas e catálogo em cartões, com amostra, tipo e o que cada item faz.",
+    "Endurance ganhou menu próprio com PLANO, CORRIDA e CARRO: cartões de resumo, linha do tempo colorida por piloto, tabela de stints e salvamento automático."
+   ]
+  },
+  {
+   "v": "0.10.8",
+   "d": "2026-12-14",
+   "n": [
+    "Correção: a aba Dashboard Mobile dava erro ao abrir, os editores de BOTÕES e DASHBOARD não apareciam e a página anterior ficava por baixo.",
+    "Editor do celular se ajusta à largura da janela: a pré-visualização desce quando falta espaço."
+   ]
+  },
+  {
+   "v": "0.10.7",
+   "d": "2026-12-14",
+   "n": [
+    "Plugin do Stream Deck: em Configurações › Aplicativo, INSTALAR PLUGIN DO STREAM DECK. Cada tecla faz uma ação dos botões do celular (box, teclas do carro, macros, resumo, repetir e mensagens do rádio)."
+   ]
+  },
+  {
+   "v": "0.10.6",
+   "d": "2026-12-14",
+   "n": [
+    "Engenheiro: botão de repetir a última mensagem (tecla, volante, pit wall e celular), bipe antes dos avisos (dois agudos quando é urgente) com volume próprio e modo foco na última volta.",
+    "Modo simples nas Configurações: esconde Layouts, Histórico e Telemetria.",
+    "Gravações agrupadas por fim de semana (mesma pista e carro)."
+   ]
+  },
+  {
+   "v": "0.10.5",
+   "d": "2026-12-14",
+   "n": [
+    "Dashboard mobile: nova seção NO CELULAR (TELA CHEIA) com luz de bandeira (a tela pisca na cor da bandeira e o celular vibra), toque longo para ações perigosas, modo noturno e texto grande nos botões.",
+    "Os botões de box no celular mostram o que está no MFD (litros e pressões). Precisa do app Android 0.6.0."
+   ]
+  },
+  {
+   "v": "0.10.4",
+   "d": "2026-12-14",
+   "n": [
+    "Overlay de entradas: o gráfico mostra, em linhas tracejadas, o acelerador e o freio da volta de referência no mesmo ponto da pista (vale para voltas gravadas a partir desta versão).",
+    "Overlay de combustível: novo dado NESTA VOLTA, o gasto previsto da volta atual, verde dentro da meta para não parar (ou da média). Novo preset \"Economia\".",
+    "Layouts por situação: em Layouts › Meus layouts, escolha um layout para treino, classificatória, corrida e chuva; o PitSense troca sozinho quando a sessão muda ou começa a chover."
+   ]
+  },
+  {
+   "v": "0.10.3",
+   "d": "2026-12-14",
+   "n": [
+    "Limite de pista na corrida: o engenheiro conta as voltas com corte (\"1 volta com corte na corrida\") e, a partir da terceira, avisa para tomar cuidado com a punição. Desligável em \"Volta invalidada e cortes de pista na corrida\".",
+    "Overlay de sessão: novo dado CORTES (voltas com corte de pista, fica em destaque a partir de 3).",
+    "Pit wall: VOLTAS INVÁLIDAS já conta a volta atual e fica em destaque a partir de 3.",
+    "Overlay de clima: novo bloco com o pneu certo para o tempo (quando colocar pneu de chuva e quando voltar para slick)."
+   ]
+  },
+  {
+   "v": "0.10.2",
+   "d": "2026-12-14",
+   "n": [
+    "Corrida salva no ACC: ao carregar um save (menu › Salvar, no single player), o PitSense continua de onde parou, mesmo se ele tiver sido fechado: a mesma gravação de telemetria, as voltas da corrida e as paradas do planejador de endurance. Se voltar para um save anterior, a parte descartada sai da gravação.",
+    "Pit wall: novo bloco TROCA DE PILOTO com quando trocar, tempo de pilotagem restante, quanto abastecer, desgaste dos pneus, reparo, pista e rivais, e a lista do que fazer na parada. Fica em destaque nos 5 minutos finais do stint.",
+    "Pit wall: o HISTÓRICO DA CORRIDA ganhou a faixa da corrida, com uma marca por parada, toque, punição e bandeira ao longo das voltas.",
+    "Engenheiro: avisa 10 e 5 minutos antes do fim do stint, \"box nesta volta\" quando o tempo de stint está acabando e quando restam 10 minutos do seu tempo total de pilotagem. Desligável em \"Fim do stint e troca de piloto\".",
+    "Overlay de sessão: novo dado PILOTAGEM (tempo total de pilotagem que ainda resta)."
+   ]
+  },
+  {
+   "v": "0.10.1",
+   "d": "2026-12-14",
+   "n": [
+    "Rádio em inglês com voz própria: John, Norman e Bryce vêm com o PitSense (antes o inglês dependia de uma voz instalada no Windows). Mude o idioma do app para English e escolha a voz em Engenheiro.",
+    "Espanhol: a voz Claude agora aparece como MASCULINA."
+   ]
+  },
+  {
+   "v": "0.10.0",
+   "d": "2026-12-14",
+   "n": [
+    "Planejador de endurance refeito: informe a duração, os pilotos, as paradas obrigatórias, as paradas a mais, o stint máximo, o combustível da largada, o tanque, o consumo, o tempo de volta, os jogos de pneus e o desgaste por hora. O PitSense calcula quantas paradas fazer, divide o tempo entre os pilotos, diz quanto abastecer em cada parada e quando trocar pneus.",
+    "\"Usar dados do treino\" preenche consumo, tempo de volta, tanque e desgaste do pneu com o que foi medido na pista.",
+    "Na corrida, o engenheiro avisa 3 minutos antes do fim de cada stint com o que fazer na parada (litros e pneus).",
+    "Pneus: o desgaste agora aparece em % (0 % = novo, 100 % = no limite de 1,5 mm) no overlay e no pit wall, com o gasto médio por hora."
+   ]
+  },
+  {
+   "v": "0.9.9",
+   "d": "2026-12-14",
+   "n": [
+    "Levar para outro PC: em Configurações › Geral, \"Exportar configurações\" gera um arquivo .pitsense (configurações, overlays, pistas aprendidas, voltas de referência e perfis do pit wall). No outro PC, \"Importar configurações\" aplica e reinicia. Senhas e o link do Discord não saem do PC.",
+    "Discord: cole o webhook de um canal e o PitSense avisa quando você entra na pista e manda o resumo no fim da corrida (posição, posições ganhas, melhor volta, paradas). Botão Testar para conferir.",
+    "Planejador de endurance: duração, stint máximo e a ordem dos pilotos geram a tabela de stints; na corrida por tempo aparecem as paradas reais ao lado do plano e o engenheiro avisa 3 minutos antes da troca de piloto."
+   ]
+  },
+  {
+   "v": "0.9.8",
+   "d": "2026-12-14",
+   "n": [
+    "Volta de referência: o PitSense guarda a sua melhor volta válida de cada pista e carro (Documentos\\PitSense\\Voltas). No Delta, a opção \"Comparar com\" mostra a diferença para ela, mesmo em outra sessão.",
+    "Voltas de amigos: mande o arquivo .rplap; quem recebe usa \"Importar volta de amigo\" na aba Engenheiro.",
+    "Bipes de treino: bipe agudo no ponto de freada da volta de referência e bipe grave 1 s antes para o lift and coast.",
+    "Dicas por curva: no treino e na classificação o engenheiro fala até 3 dicas por sessão, a curva onde você mais perde e se a freada está antes ou depois da referência.",
+    "Setups do ACC: nova janela para ver os setups por carro e pista, comparar dois (só o que muda), copiar para outra pista e importar arquivos .json."
+   ]
+  },
+  {
+   "v": "0.9.7",
+   "d": "2026-12-14",
+   "n": [
+    "Overlays com MOMENTOS (aba Quando mostrar): aparecer só com carro a menos de 1 s, só na largada e nas 2 últimas voltas, ou só com bandeira.",
+    "Novo overlay Mini-setores: a volta em 24 pedaços (roxo = melhor da sessão, verde = perto, amarelo = mais lento) e a diferença na última curva contra a sua melhor volta. Em pistas sem curvas cadastradas, o PitSense aprende as freadas na primeira volta limpa.",
+    "Mapa da pista: opção de pintar os mini-setores por cima do traçado.",
+    "Overlays para transmissão: na aba do pit wall, \"Copiar link para o OBS\" gera uma fonte de navegador com fundo transparente (classificação, disputa, delta, pedais e sessão)."
+   ]
+  },
+  {
+   "v": "0.9.6",
+   "d": "2026-12-14",
+   "n": [
+    "Botões do celular: macros que apertam várias teclas de uma vez: Modo chuva (luz de chuva, limpador, faróis), Largada (ignição e partida) e Saída do box (limitador e faróis).",
+    "Planos de box A, B e C: o pit wall guarda litros e pneus nos botões A/B/C do card do rádio, e o piloto aplica no MFD com o botão Plano A, B ou C.",
+    "Novos botões do carro: Trocar câmera, Retrovisor virtual e Replay instantâneo (escolha a tecla em DASHBOARD MOBILE › BOTÕES).",
+    "Painéis do celular podem abrir sozinhos no pit lane ou com chuva e voltam ao anterior depois (app Android 0.5.2)."
+   ]
+  },
+  {
+   "v": "0.9.5",
+   "d": "2026-12-14",
+   "n": [
+    "Pit wall: PLANO DE BOX no card do rádio. O engenheiro escolhe litros e pneus (seco, chuva ou sem troca), o piloto ouve o plano no rádio e aceita no botão \"Aceitar o plano de box do pit wall\" (celular ou button box). Só depois do aceite o PitSense mexe no MFD. O pit wall mostra se está esperando, se entrou ou se falhou, e dá para cancelar.",
+    "Pit wall: coluna VIRT na classificação, com a posição de cada carro se todos já tivessem feito as paradas obrigatórias."
+   ]
+  },
+  {
+   "v": "0.9.4",
+   "d": "2026-12-14",
+   "n": [
+    "Spotter falado: avisa \"carro à esquerda\", \"carro à direita\", \"três lado a lado\" e \"limpo\", com a voz do engenheiro e sem esperar a fila dele. Liga e desliga em Engenheiro.",
+    "Carro parado na pista à frente: o engenheiro avisa e diz a distância.",
+    "Freios: avisa quando as pastilhas não chegam ao fim (e quantas voltas duram) e quando o freio está muito quente ou frio, para abrir ou fechar o duto.",
+    "Dano: depois de uma batida, diz quanto o dano custa por volta, quanto leva o conserto e se compensa consertar.",
+    "Fim de corrida: resumo falado com posição, posições ganhas ou perdidas, melhor volta, constância, paradas e punições."
+   ]
+  },
+  {
+   "v": "0.9.3",
+   "d": "2026-12-14",
+   "n": [
+    "Tour guiado: logo depois de ativar a licença, o PitSense mostra cada parte do app passo a passo. Dá para pular e ver de novo em Configurações › Aplicativo › Geral (VER O TOUR DE NOVO).",
+    "Primeira vez sem licença: um mini tour mostra como conseguir a licença, e a tela de licença agora mostra o e-mail para pedir, com botão de copiar."
+   ]
+  },
+  {
+   "v": "0.9.2",
+   "d": "2026-12-14",
+   "n": [
+    "No modo demonstração o engenheiro não fala sozinho, para não atrapalhar quem está fazendo outra coisa (música, vídeo). A amostra e o TESTAR VOZ continuam falando, e com o ACC aberto ele fala normalmente.",
+    "PitSense focado só no ACC: o layout que carrega ao abrir o jogo agora fica em Layouts › Meus layouts (AO ABRIR O ACC), e Configurações › Iniciar e fechar mostra INICIAR COM O ACC.",
+    "Saíram os avisos de \"funciona ou não neste jogo\" nos overlays."
+   ]
+  },
+  {
+   "v": "0.9.1",
+   "d": "2026-12-13",
+   "n": [
+    "Box pelo celular mais rápido e seguro: confere cada linha do MFD no primeiro aperto, pula o que já está certo e nunca mexe em caixa de reparo por engano. Se não tiver \"Trocar pneus\" marcado, recusa mudar pressão.",
+    "Botões novos: Trocar pneus (mostra ligada/desligada), Pneu de chuva, Pneu seco e Aplicar pneus sugeridos. \"Aplicar tudo\" agora inclui os pneus.",
+    "Engenheiro sugere pneus de chuva quando começa a chover e secos quando a pista seca, e manda trocar pelo desgaste.",
+    "Combustível com margem de 1 volta (ajustável) e dividido entre todas as paradas, inclusive as obrigatórias.",
+    "Depois de mudar o box pelo celular, o engenheiro fala o que mudou e a página do box sai da tela (dá para desligar em PAINÉIS › MFD)."
+   ]
+  },
+  {
+   "v": "0.9.0",
+   "d": "2026-12-13",
+   "n": [
+    "Dados novos do ACC: pressão de freio por roda, rodas travando e patinando, equilíbrio do carro (sub/sobre-esterço, também por curva), tráfego de outras classes e eventos da corrida (acidentes, penalidades, voltas mais rápidas).",
+    "Overlays novos: Faixa da pista, Aviso de tráfego, Freio e tração, Equilíbrio do carro e Feed de eventos. Radar 2.0 com cor por classe, número dos carros, seta de quem chega rápido e modo só barras laterais.",
+    "Overlays acompanham a resolução do monitor (1080p ou triple screen) e mudam de arrumação quando ficam largos, altos ou pequenos. Nova aba TEMA: cor de destaque, cores por classe, cantos e tamanho da fonte.",
+    "Celular: botões de TC, TC2, ABS, mapa, balanço de freio, faróis, limpador, luz de chuva, limitador, ignição, partida, setas e MFD, mostrando o valor atual. As teclas são definidas em TECLAS DO CARRO NO ACC. 10 blocos novos no dashboard, incluindo mini-radar.",
+    "Pit wall: 6 cards novos (feed de eventos, tráfego multiclasse, faixa da pista, freio e tração, equilíbrio por curva, comparar pilotos)."
+   ]
+  },
+  {
+   "v": "0.8.9",
+   "d": "2026-12-13",
+   "n": [
+    "Pit wall aberto no app do celular mais leve: desenha no máximo 10 vezes por segundo, só os cards da tela aberta, e para quando a aba fica escondida. No PC nada muda."
+   ]
+  },
+  {
+   "v": "0.8.8",
+   "d": "2026-12-13",
+   "n": [
+    "DASHBOARD MOBILE: amostra do card escolhido na lista antes de adicionar, como nos overlays.",
+    "DASHBOARD e BOTÕES: a tecla Delete ou o × vermelho apagam o card selecionado; setas movem e Shift + setas redimensionam.",
+    "Ao mover ou redimensionar um card, guias mostram a distância até cada borda e o tamanho em dp.",
+    "PAINEL: o pit wall do celular agora é editado dentro da própria aba, só com proporções de celular (16:9, 18:9, 20:9, 19,5:9) e tablet (4:3, 3:2, 16:10).",
+    "A pré-visualização do celular agora cabe inteira na tela."
+   ]
+  },
+  {
+   "v": "0.8.7",
+   "d": "2026-12-13",
+   "n": [
+    "DASHBOARD MOBILE reorganizado em 5 submenus: PAREAR, PAINEL, DASHBOARD, PIT WALL e BOTÕES.",
+    "PAREAR mostra o QR code e os dados do PC (nome, endereço na rede e ID).",
+    "PAINEL: escolha um perfil do pit wall para a aba PAINEL do celular, em tela cheia e deitado, uma tela por aba (deslize para trocar). Nova grade 20 × 9 para celular deitado.",
+    "DASHBOARD: 22 dados novos (clima e chuva, freios, pastilhas, setores, volta atual, consumo por volta, pit obrigatório, pedais e outros) e escolha por grupos com busca.",
+    "BOTÕES: a button box agora usa a grade livre, com botões e blocos de informação misturados."
+   ]
+  },
+  {
+   "v": "0.8.6",
+   "d": "2026-12-13",
+   "n": [
+    "DASHBOARD DO VOLANTE com grade livre, como no pit wall: arraste os blocos para qualquer lugar e puxe o canto laranja para mudar o tamanho; o valor se ajusta ao bloco.",
+    "Botão ORGANIZAR SOZINHO para preencher a tela inteira automaticamente."
+   ]
+  },
+  {
+   "v": "0.8.5",
+   "d": "2026-12-13",
+   "n": [
+    "DASHBOARD MOBILE ganha o DASHBOARD DO VOLANTE: monte as telas do celular no suporte do volante, com as informações que quiser, e veja a pré-visualização deitada no aparelho.",
+    "22 informações: marcha, velocidade, RPM com luzes de troca, posição, volta, delta, tempos, combustível, pressões, temperaturas, TC, ABS, mapa, balanço do freio, danos, gaps, avisos e tempo restante."
+   ]
+  },
+  {
+   "v": "0.8.4",
+   "d": "2026-12-13",
+   "n": [
+    "Novo menu DASHBOARD MOBILE: o QR code para parear o celular e o editor dos painéis do app ficam juntos.",
+    "Pré-visualização ao vivo dos painéis no aparelho (POCO X8 Pro, POCO X3 GT ou o celular conectado), em pé ou deitado.",
+    "O editor grava as mudanças na hora."
+   ]
+  },
+  {
+   "v": "0.8.3",
+   "d": "2026-12-13",
+   "n": [
+    "PAINÉIS DO CELULAR (em PIT WALL > COMPARTILHAR): monte os painéis de botões do app Android.",
+    "Painel PIT STOP: combustível, pressão de cada pneu, consertos, troca de piloto e \"aplicar tudo que o engenheiro sugere\". O PitSense aperta as teclas do MFD do ACC (o ACC precisa estar na frente)."
+   ]
+  },
+  {
+   "v": "0.8.2",
+   "d": "2026-12-13",
+   "n": [
+    "App PitSense para Android: em PIT WALL > COMPARTILHAR aparece um QR code para parear o celular. O celular usa a licença deste PC.",
+    "O celular mostra o painel ao vivo, o pit wall e um button box (resumo do engenheiro agora e pedidos de informação pelo rádio)."
+   ]
+  },
+  {
+   "v": "0.8.1",
+   "d": "2026-12-13",
+   "n": [
+    "Configurações: novos itens ATUALIZAÇÃO, LICENÇA e SOBRE no menu lateral.",
+    "ATUALIZAÇÃO procura ao entrar e mostra a versão nova ali mesmo (o item fica marcado), em vez do aviso no topo.",
+    "SOBRE mostra a versão, o diário e as novidades desta versão."
+   ]
+  },
+  {
+   "v": "0.8.0",
+   "d": "2026-12-13",
+   "n": [
+    "Pit wall: CONECTAR A UM PILOTO (PIT WALL › SER ENGENHEIRO). Com o ID e a senha do piloto, a sua página mostra os dados dele com os seus perfis, na rede local ou pela internet. Para a TV, ligue o seu COMPARTILHAR.",
+    "Pit wall: card novo HISTÓRICO DA CORRIDA, com paradas (tempo parado e o que foi feito), toques, punições com motivo, posições (geral e na classe) e bandeiras. Funciona ao vivo e nas gravações."
+   ]
+  },
+  {
+   "v": "0.7.3",
+   "d": "2026-12-13",
+   "n": [
+    "Painel de licenças: botão ASSINAR E PUBLICAR, que troca as regras (versão mínima e licenças canceladas) no último lançamento sem gerar versão nova."
+   ]
+  },
+  {
+   "v": "0.7.2",
+   "d": "2026-12-13",
+   "n": [
+    "Perfil Padrão do pit wall refeito com os cards novos, na mesma grade dos perfis personalizados (ajuste automático do texto). Os links antigos (#corrida, #tv…) continuam funcionando.",
+    "Estimativa de desgaste: o gráfico agora ocupa o bloco inteiro e os números ficam numa linha em cima.",
+    "Gráficos (desgaste, diferenças, mapa e pilotagem) nítidos quando o card ou o modo TV ampliam, e sem letras grandes demais."
+   ]
+  },
+  {
+   "v": "0.7.1",
+   "d": "2026-12-13",
+   "n": [
+    "8 cards novos no pit wall: Delta ao vivo, Batalha, Stint e piloto, Bandeiras e incidentes, Movimento de pit, Consistência, Relógio e Log do engenheiro.",
+    "Cards mais completos: cor da classe, marca de PIT, tendência da diferença e voltas do pneu na classificação; delta e melhores setores na volta atual; gráfico de consumo e economia para não parar; tempo de reparo nos danos; setores coloridos e ponto de retorno do pit no mapa; linha de chuva no clima.",
+    "Editor: duplicar um card na mesma tela, cor de destaque, esconder título e ordem dos campos por card.",
+    "Perfil: unidades (psi/bar, °C/°F, litros/galões), faixas de temperatura dos alertas, troca automática das telas e nome e logo da equipe.",
+    "Grades novas (18×9, 72×36, ultrawide 21:9 e 32:9), ajuste automático do texto e a página real aparecendo por baixo do editor."
+   ]
+  },
+  {
+   "v": "0.7.0",
+   "d": "2026-12-13",
+   "n": [
+    "Pit wall personalizado: em PIT WALL › PERSONALIZAR você monta seus próprios perfis, com quantas telas quiser. Escolha os painéis, arraste para posicionar, mude o tamanho, esconda campos, escolha o tamanho do texto e quais carros aparecem (todos, minha classe ou os mais próximos).",
+    "Os perfis ficam em Documentos\\PitSense\\PitWall e podem ser exportados e importados. O perfil Padrão continua sendo as 4 páginas de sempre.",
+    "No navegador e na TV, escolha o perfil no topo da página. As mudanças feitas no app aparecem sozinhas em poucos segundos."
+   ]
+  },
+  {
+   "v": "0.6.8",
+   "d": "2026-12-12",
+   "n": [
+    "Os blocos do Painel simplificado agora são escolhidos numa lista suspensa.",
+    "Novo indicador no topo da janela mostra qual layout está em uso."
+   ]
+  },
+  {
+   "v": "0.6.7",
+   "d": "2026-12-12",
+   "n": [
+    "Novo overlay Painel simplificado: marcha dentro de um anel de rotação, luzes de troca em bolinhas ou barra contínua, velocidade, RPM e posição. Também mostra TC, TC2, ABS e mapa (piscam quando agem) e os ícones de farol, limpador, motor e setas. Embaixo há três blocos que você escolhe: diferenças, temperaturas, tempos de volta, combustível, tempo restante e outros.",
+    "Engenheiro ganhou menu próprio no menu principal.",
+    "O engenheiro diz o motivo da punição (corte de pista, velocidade no pit…) e o tempo parado no box. Em grid multiclasse, fala a posição na classe.",
+    "Corrigido o aviso de toque repetido e o aviso de posição errado na largada."
+   ]
+  },
+  {
+   "v": "0.6.6",
+   "d": "2026-12-12",
+   "n": [
+    "Botão de resumo no controle do Xbox agora funciona com o jogo em foco. Refaça o botão em Engenheiro → Resumos → DEFINIR."
+   ]
+  },
+  {
+   "v": "0.6.5",
+   "d": "2026-12-11",
+   "n": [
+    "Rádio mais alto: a voz é nivelada pela média e não pelo pico. 100% agora soa como o antigo 200%, e o máximo vai a 300%.",
+    "O engenheiro lê mais a corrida: ritmo das últimas voltas, quem você alcança e quem chega em você, rival entrando no box, retorno previsto e resultado da parada, limitador esquecido, pneus frios, pressões fora do ideal, economia para chegar sem parar, janela fechando, pista molhando ou secando, motor quente, punições, dano, largada, carro mais rápido de outra classe, volta mais rápida da corrida e tempo restante.",
+    "Falas mais curtas e resumos automáticos só com o que mudou. Na primeira volta da corrida ele fala só o essencial, e cada aviso pode ser desligado."
+   ]
+  },
+  {
+   "v": "0.6.4",
+   "d": "2026-12-11",
+   "n": [
+    "Engenheiro reorganizado em três abas: Geral (voz, efeito, volume e velocidade), Funcionamento (frequência, detalhe e o que ele avisa, cada aviso liga e desliga) e Resumos.",
+    "Novo resumo do engenheiro: botão dedicado no volante ou no teclado, a cada volta, a cada 2 voltas ou só quando apertar, e você escolhe o que entra (posição, tempos, combustível, pneus, clima e estratégia).",
+    "Saíram as perguntas por voz e o engenheiro virtual do MFD. O botão que você usava para falar vira o botão do resumo, e o instalador ficou bem menor."
+   ]
+  },
+  {
+   "v": "0.6.3",
+   "d": "2026-12-11",
+   "n": [
+    "No topo do app: o código deste PC (clique para copiar), o tipo da licença (clique para ver o que cada tipo faz) e a validade, com cor pelos dias que faltam (verde, amarelo, vermelho e piscando no último dia).",
+    "Ao abrir, se a licença vence em 7 dias ou menos, o PitSense avisa para renovar.",
+    "Os campos soltos dentro dos overlays saíram: cada informação liga e desliga pelas opções, e o Painel avançado voltou a ter layout fixo. Ao redimensionar um overlay, o conteúdo continua se ajustando sozinho."
+   ]
+  },
+  {
+   "v": "0.6.2",
+   "d": "2026-12-11",
+   "n": [
+    "Campos soltos: na configuração de um overlay (Aparência › Campos), solte os campos e arraste cada um para onde quiser. Linhas-guia mostram quando um campo se alinha com outro ou com o meio do painel, e o canto laranja (ou a roda do mouse) muda o tamanho de cada campo. Funciona em Combustível, Delta, Sessão, Inputs, Clima, Assistente de box, Círculo de G, Mapa e Painel avançado.",
+    "Ao mudar o tamanho de um overlay, o conteúdo se ajusta: cresce ou encolhe por igual, e o espaço que sobra é usado pelos campos. O overlay não fica mais preso à proporção original.",
+    "Mapa da pista: opção de seguir o seu carro com zoom, girando junto (frente sempre para cima). Os setores podem ganhar a cor da sua última passagem (roxo, verde, amarelo), e o setor com bandeira amarela fica amarelo."
+   ]
+  },
+  {
+   "v": "0.6.1",
+   "d": "2026-12-11",
+   "n": [
+    "Capturas do ACC (Telemetria › Capturas do ACC): ligada a opção, o PitSense grava tudo o que o ACC manda, um arquivo por sessão. Depois a captura toca como se fosse o jogo ao vivo, com pausa, velocidade até 16× e pulo para qualquer volta ou parada no box. Dá para testar overlays, rádio e pit wall sem abrir o jogo. Enquanto toca, nada vai para a gravação nem para o histórico.",
+    "Layouts › Por jogo: o layout que cada jogo carrega ao abrir saiu das Configurações e ganhou lugar próprio. Em Configurações fica só \"Iniciar o PitSense junto\".",
+    "Licenças no menu lateral (só para MASTER), com Gerar, Emitidas, Regras e Chaves.",
+    "Barras de rolagem finas e escuras em todo o app."
+   ]
+  },
+  {
+   "v": "0.6.0",
+   "d": "2026-12-11",
+   "n": [
+    "Licença: o PitSense agora pede uma licença por PC. Na primeira vez, a tela de licença mostra o código deste PC: mande para quem distribui o PitSense e cole a licença que receber. Há três níveis: TESTER, USER (com validade) e MASTER.",
+    "Configurações › Licença mostra o nível, o nome e a validade, com TROCAR LICENÇA.",
+    "Gravação em alta taxa: a telemetria do seu carro é gravada direto da memória do ACC, em cerca de 300 leituras por segundo (antes, 20). O reprodutor fica mais suave e mostra cada frenagem com mais detalhe. Dá para desligar em Telemetria › Gravações.",
+    "Novos overlays: Círculo de G (força na freada, na curva e na aceleração, com rastro e máximo), Setores (seus setores contra os pilotos à frente e atrás e o melhor da sessão) e Assistente de box (limitador, velocidade no pit lane, troca de pneus e combustível, janela de box e retorno à pista).",
+    "Overlays por jogo: cada overlay e cada item mostra em quais jogos funciona, e o que o jogo atual não tem fica escondido."
+   ]
+  },
+  {
+   "v": "0.5.8",
+   "d": "2026-12-11",
+   "n": [
+    "Reprodutor: a velocidade agora é um slider, de 0,1× (câmera lenta) a 10×. Duplo clique volta a 1×.",
+    "Zoom do gráfico: um slider estica o gráfico (até 3 s na tela, para ver cada frenagem de perto) ou agrupa até a volta inteira. A escolha fica salva."
+   ]
+  },
+  {
+   "v": "0.5.7",
+   "d": "2026-12-11",
+   "n": [
+    "Reprodutor: botão ACOMPANHAR. Ligado, o gráfico anda junto com o carro, com o momento atual no meio (dá para ver o que vem e o que passou); desligado, mostra a volta inteira.",
+    "Comparar voltas: escolha qualquer volta em COMPARAR COM. Ela aparece por cima no gráfico, e uma tabela mostra esta volta, a volta escolhida e a diferença no mesmo ponto da pista: velocidade, marcha, giro, pedais, volante, pressão e temperatura dos pneus, freios, combustível e TC/ABS/mapa."
+   ]
+  },
+  {
+   "v": "0.5.6",
+   "d": "2026-12-11",
+   "n": [
+    "Menu novo TELEMETRIA: as gravações saíram do Histórico e ganharam menu próprio, com GRAVAÇÕES, RELATÓRIO e REPRODUTOR.",
+    "Reprodutor: reveja a corrida como um vídeo, com mapa da pista, velocidade da volta contra a melhor volta, delta, pedais (como no pit wall), pneus, combustível e os eventos do rádio na hora em que aconteceram. Velocidade de 1× a 16× e REPETIR VOLTA.",
+    "Linha do tempo com todas as voltas, pintadas pelo ritmo (roxo a melhor, verde a vermelho das mais rápidas às mais lentas, amarelo listrado as de box). Clique ou arraste para ir a qualquer momento."
+   ]
+  },
+  {
+   "v": "0.5.5",
+   "d": "2026-12-11",
+   "n": [
+    "Relatório da corrida (Histórico › Gravações › RELATÓRIO): melhor volta, volta ideal, constância, consumo, stints, paradas, pressões contra o alvo e onde você perde tempo na volta (frenagem e velocidade mínima).",
+    "COPIAR PARA IA: copia um resumo em texto com o pedido de análise para colar no Claude, ChatGPT ou outra IA. SALVAR TEXTO guarda o mesmo resumo ao lado da gravação."
+   ]
+  },
+  {
+   "v": "0.5.4",
+   "d": "2026-12-11",
+   "n": [
+    "Corrigido: o PitSense às vezes fechava sozinho ao usar o menu do ícone da bandeja (perto do relógio).",
+    "Diário do app (Configurações › Aplicativo › ABRIR O DIÁRIO): registra quando o PitSense abre e fecha, o motivo e os erros. Se ele fechar sozinho, mande este arquivo.",
+    "Gravação da telemetria (Histórico › Gravações, desligada por padrão): cada corrida vira um arquivo com a pilotagem 20 vezes por segundo, pneus, freios, combustível, clima, classificação, mensagens do rádio, paradas, punições e bandeiras. Começa sozinha e para depois da bandeirada."
+   ]
+  },
+  {
+   "v": "0.5.3",
+   "d": "2026-12-11",
+   "n": [
+    "Volume do rádio até 200% (Configurações › Voz do rádio): acima de 100% reforça a voz para ouvir por cima do jogo, sem distorcer.",
+    "Volume por voz: \"aumenta o volume\" / \"fala mais alto\" e \"diminui o volume\" / \"fala mais baixo\" (20% por vez)."
+   ]
+  },
+  {
+   "v": "0.5.2",
+   "d": "2026-12-10",
+   "n": [
+    "Menus laterais com ícones e o item OVERLAYS alinhado com os outros."
+   ]
+  },
+  {
+   "v": "0.5.1",
+   "d": "2026-12-10",
+   "n": [
+    "Engenheiro virtual (Configurações › Engenheiro › ENGENHEIRO VIRTUAL, desligado por padrão): prepara o MFD do ACC sozinho (combustível, jogo de pneus e pressões), apertando as teclas do MFD só nas retas e conferindo o que ficou. Três níveis: só sugere, prepara depois do \"confirma\" ou automático.",
+    "Comandos de voz para o MFD, também em frases compostas: \"coloca quarenta litros, pneus novos e dianteiras mais zero dois\". Nas pressões o número é em psi (\"mais dois\" = +2,0, \"mais zero dois\" = +0,2). Dá para desfazer, cancelar, ler o MFD e confirmar só uma parte.",
+    "Novo reconhecimento de voz Whisper (sem internet, padrão): segure o botão, fale e solte. Entende fala livre muito melhor e corrige erros comuns de transcrição. O do Windows continua como opção.",
+    "Perguntas novas: piloto da frente e de trás, box liberado, antecipar e atrasar a parada, média de volta, melhor volta (sua e da sessão) e ritmo, além de mais jeitos de perguntar as que já existiam.",
+    "Pressões no rádio pelo tamanho da resposta: curta diz só \"pressões ajustadas\", normal a média da frente e de trás, completa os quatro pneus.",
+    "Pressão fria sugerida mais estável: parte das pressões montadas no carro, então mudar o MFD no meio do stint não muda mais a sugestão.",
+    "Pit wall: painel \"MFD do carro\" para mandar combustível, jogo e pressões para o carro (precisa liberar nas Configurações; o piloto confirma pelo rádio)."
+   ]
+  },
+  {
+   "v": "0.4.2",
+   "d": "2026-12-10",
+   "n": [
+    "Pneus e freios: pressão atual e fria sugerida numa linha só (ex.: 26,4 → 28,1 (+0,5)), e as temperaturas I-M-E sem quebrar linha.",
+    "Gráfico de pressão com escala justa: a faixa ideal ocupa quase toda a altura, com linhas a cada 0,1 psi.",
+    "Na 4 · TV os quatro cartões de pneu (DE, DD, TE, TD) ficam do mesmo tamanho e alinhados."
+   ]
+  },
+  {
+   "v": "0.4.1",
+   "d": "2026-12-10",
+   "n": [
+    "Página 4 · TV redesenhada para ocupar a tela toda: linha do tempo fina em cima, classificação e pneus em destaque, gráfico de desgaste largo, relativo com 3 à frente e 3 atrás, sessão com letras grandes.",
+    "Sessão mostra a janela de pit: quanto falta para abrir e por quanto tempo fica aberta.",
+    "Gráfico de pilotagem dividido: freio desce de cima, acelerador sobe de baixo e eles se encontram no meio, para ver fácil quando os pedais cruzam.",
+    "Botões para copiar o ID da sessão e a senha."
+   ]
+  },
+  {
+   "v": "0.4.0",
+   "d": "2026-12-10",
+   "n": [
+    "Link fixo do pit wall: abra eduardofelipevicente.github.io/pitsense, digite o ID da sessão e a senha e ele acha sozinho o link de hoje. Na TV, marque \"Lembrar\" e da próxima vez entra direto (e pode abrir já na 4 · TV).",
+    "Página 4 · TV bem mais leve: uma conexão só para os quatro quadrantes e gráficos redesenhados só quando chegam dados novos.",
+    "Atualizar agora é por baixo dos panos: sem janela do instalador, e o PitSense abre sozinho no fim."
+   ]
+  },
+  {
+   "v": "0.3.9",
+   "d": "2026-12-10",
+   "n": [
+    "Página 4 · TV reorganizada, sem o mapa: classificação com volta atual e delta; relativo, sessão e diferenças volta a volta; pneus e freios com pilotagem e eletrônica; combustível, clima, linha do tempo e plano de parada. Texto maior onde sobrava espaço."
+   ]
+  },
+  {
+   "v": "0.3.8",
+   "d": "2026-12-10",
+   "n": [
+    "Pit wall com a página 4 · TV, para TVs 4K: a tela vira quatro telas Full HD, com Corrida, Estratégia, Carro e Pista (mapa grande e relativo). Fica fixa, sem trocar de página, e sem o rádio."
+   ]
+  },
+  {
+   "v": "0.3.7",
+   "d": "2026-12-10",
+   "n": [
+    "Pit wall com modo TV: botão TV no topo (ou tecla T). A página cabe inteira em qualquer tela, as páginas trocam sozinhas a cada 20 s e o controle remoto funciona (← → trocam a página, OK fixa ou volta a trocar). A tela não apaga e o cursor some."
+   ]
+  },
+  {
+   "v": "0.3.6",
+   "d": "2026-12-10",
+   "n": [
+    "Layout padrão por jogo: escolha em Configurações › Aplicativo › Iniciar e fechar › Jogos encontrados (\"Layout ao abrir\"), e ele carrega sozinho quando o jogo abre."
+   ]
+  },
+  {
+   "v": "0.3.5",
+   "d": "2026-12-10",
+   "n": [
+    "O PitSense procura sozinho os jogos compatíveis instalados (Steam e Epic) e guarda onde cada um está.",
+    "Ao abrir um jogo, o PitSense passa a ler esse jogo sozinho, inclusive quando abre junto com ele.",
+    "\"Iniciar o PitSense junto\" agora é por jogo, com o nome completo e o ícone do jogo (Configurações › Aplicativo › Iniciar e fechar).",
+    "A fonte de dados virou uma opção só: Modo demonstração.",
+    "Textos falam em \"jogo\" em vez de citar um jogo específico, preparando a chegada de outros jogos."
+   ]
+  },
+  {
+   "v": "0.3.4",
+   "d": "2026-12-10",
+   "n": [
+    "Primeira versão que se atualiza sozinha: daqui em diante, as versões novas aparecem no topo do PitSense com as novidades e instalam com um clique em ATUALIZAR.",
+    "O download é conferido antes de instalar; um arquivo diferente do publicado é recusado."
+   ]
+  },
+  {
+   "v": "0.3.3",
+   "d": "2026-12-10",
+   "n": [
+    "Atualização pelo próprio app: quando sair uma versão nova, o PitSense avisa, mostra as novidades e atualiza com um clique.",
+    "Configurações › Aplicativo › Geral: botão para procurar atualização e opção de procurar sozinho.",
+    "O pit wall agora segue o idioma do app (português, inglês ou espanhol), inclusive a tela de entrar como engenheiro."
+   ]
+  },
+  {
+   "v": "0.3.2",
+   "d": "2026-12-10",
+   "n": [
+    "Instalador novo, com a cara do PitSense: etapas, lista de passos e barra de progresso."
+   ]
+  },
+  {
+   "v": "0.3.1",
+   "d": "2026-12-10",
+   "n": [
+    "Menu próprio e abas em Overlays, Layouts, Histórico, Pit Wall e Configurações.",
+    "Rodapé com a versão e nova página de Contato.",
+    "Rádio, vozes e perguntas por voz no idioma do app; voz Claude em espanhol.",
+    "O app fecha na hora e não deixa o túnel da internet aberto.",
+    "Botões de minimizar, maximizar e fechar não cortam mais."
+   ]
+  }
+ ],
+ "cel": [
+  {
+   "v": "0.7.0",
+   "d": "2026-12-19",
+   "n": [
+    "O app agora se chama PitSense e é um app novo no celular: instale este, pareie de novo pelo QR code do PC e depois desinstale o RacePro antigo.",
+    "Precisa do PitSense 0.15.0 ou mais novo no PC.",
+    "O ID da sessão agora começa com PS- (ex.: PS-7K3M). QR codes antigos (racepro://) continuam valendo.",
+    "O relógio continua funcionando sem mudar nada: os batimentos passam pelo app novo."
+   ]
+  },
+  {
+   "v": "0.6.4",
+   "d": "2026-12-16",
+   "n": [
+    "O app agora se chama PitSense Mobile: o nome aparece no topo da tela, com o celular em pé, e na tela de parear.",
+    "Em celular de tela estreita, os nomes das abas de baixo aparecem inteiros, sem quebrar no meio."
+   ]
+  },
+  {
+   "v": "0.6.3",
+   "d": "2026-12-15",
+   "n": [
+    "Button box: o texto dos botões só quebra entre palavras, nunca no meio delas.",
+    "Bandeiras e tipo de sessão agora no idioma do app.",
+    "A moldura da bandeira não cobre mais os cartões e botões.",
+    "O X do PAINEL ficou fora dos cartões.",
+    "Com a letra grande do Android, as abas, dicas e avisos aparecem inteiros.",
+    "Use com o PitSense 0.12.2 no PC para o pit wall ajustado ao celular."
+   ]
+  },
+  {
+   "v": "0.6.2",
+   "d": "2026-12-15",
+   "n": [
+    "Conexão perdida bem visível: se os dados param por mais de 1 segundo, a tela escurece e mostra \"SEM CONEXÃO\" e há quanto tempo.",
+    "Parear ficou mais fácil: a tela mostra os PCs da sua rede (basta a senha), com o caminho e a porta certos. Se o endereço do PC mudar, o app acha de novo sozinho.",
+    "Nenhum toque se perde: três toques em \"+1 L\" somam 3 L. A borda do botão mostra enviando, feito (verde) ou falhou (vermelha), e o app diz o motivo.",
+    "\"Abrir sozinho\" no pit lane e com chuva agora funciona na button box em tela cheia.",
+    "Plano de box do pit wall: o botão mostra litros e pneus. Sem o botão no painel, ele aparece por cima quando chega um plano.",
+    "Botões novos para o PitSense do PC: overlays, layout, silenciar o engenheiro, quanto ele fala, gravação e próximo painel.",
+    "Mensagens de conexão sem letras quebradas.",
+    "Use com o PitSense 0.10.16 no PC."
+   ]
+  },
+  {
+   "v": "0.6.1",
+   "d": "2026-12-15",
+   "n": [
+    "Relógio (PitSense Watch, Amazfit Bip 6): os batimentos passam por este app até o PC, pela rede local ou pela internet, sem digitar endereço nem senha no Zepp. Em teste.",
+    "Deixe o PitSense aberto e pareado no mesmo celular do app Zepp. Precisa da próxima versão do PitSense no PC."
+   ]
+  },
+  {
+   "v": "0.6.0",
+   "d": "2026-12-14",
+   "n": [
+    "Button box: botões do box mostram o que está no MFD (litros a pôr e a pressão de cada pneu).",
+    "Luz de bandeira: em tela cheia, a tela pisca na cor da bandeira e o celular vibra; depois fica uma borda colorida enquanto ela durar.",
+    "Ações perigosas (aplicar tudo, planos, reparos, troca de piloto, ignição, partida) pedem toque longo.",
+    "Modo noturno e texto grande nos botões.",
+    "Tudo isso se liga no PC em DASHBOARD MOBILE › NO CELULAR. Use com o PitSense 0.10.5 no PC."
+   ]
+  },
+  {
+   "v": "0.5.2",
+   "d": "2026-12-14",
+   "n": [
+    "BOTÕES: o painel marcado no PC como \"Abrir sozinho no pit lane\" ou \"com chuva\" aparece sozinho e volta ao anterior depois.",
+    "Macros e Planos A/B/C com avisos próprios. Use com o PitSense 0.9.6 no PC."
+   ]
+  },
+  {
+   "v": "0.5.1",
+   "d": "2026-12-13",
+   "n": [
+    "BOTÕES do box: Trocar pneus mostra se está ligada, e o cartão do MFD mostra os pneus sugeridos (chuva, seco ou manter) e quantas paradas faltam. Use com o PitSense 0.9.1 no PC.",
+    "DASHBOARD: segurar para sair ficou mais confiável."
+   ]
+  },
+  {
+   "v": "0.5.0",
+   "d": "2026-12-13",
+   "n": [
+    "BOTÕES novos do carro: TC, TC2, ABS, mapa, balanço de freio, faróis, limpador, luz de chuva, limitador, ignição, partida, setas e MFD, mostrando o valor atual. As teclas são definidas no PC em TECLAS DO CARRO NO ACC.",
+    "DASHBOARD com 10 blocos novos (mini-radar, tráfego, freio e tração, equilíbrio, eventos) que se ajustam ao tamanho. Use com o PitSense 0.9.0 no PC."
+   ]
+  },
+  {
+   "v": "0.4.3",
+   "d": "2026-12-13",
+   "n": [
+    "App mais leve e sem travar: as abas escondidas não redesenham, só o dado mais recente do PC é lido, e com PAINEL ou PIT WALL abertos o app usa uma conexão só. Use com o PitSense 0.8.9 no PC."
+   ]
+  },
+  {
+   "v": "0.4.2",
+   "d": "2026-12-13",
+   "n": [
+    "PAINEL abre em tela cheia e deitado o perfil do pit wall escolhido no PC (DASHBOARD MOBILE › PAINEL). Deslize para trocar de aba.",
+    "DASHBOARD com 22 dados novos: clima e chuva, freios, pastilhas, setores, volta atual, consumo por volta, pit obrigatório, pedais e outros.",
+    "BOTÕES: nova button box em tela cheia, com botões e blocos de informação na grade montada no PC."
+   ]
+  },
+  {
+   "v": "0.4.1",
+   "d": "2026-12-13",
+   "n": [
+    "O DASHBOARD mostra cada bloco no lugar e no tamanho escolhidos no PC."
+   ]
+  },
+  {
+   "v": "0.4.0",
+   "d": "2026-12-13",
+   "n": [
+    "Nova aba DASHBOARD: tela cheia, deitada e sempre acesa, para o celular no suporte do volante. As telas são montadas no PC (DASHBOARD MOBILE).",
+    "Toque ou deslize para passar de tela; segure o dedo para sair."
+   ]
+  },
+  {
+   "v": "0.3.1",
+   "d": "2026-12-13",
+   "n": [
+    "O app informa ao PC o modelo e a tela do celular, para a pré-visualização dos painéis no DASHBOARD MOBILE do PC."
+   ]
+  },
+  {
+   "v": "0.3.0",
+   "d": "2026-12-13",
+   "n": [
+    "BOTÕES mostra os painéis montados no PC (PIT WALL > PAINÉIS DO CELULAR), com o painel PIT STOP: combustível, pressões, consertos, troca de piloto e aplicar a sugestão do engenheiro.",
+    "Mostra o que está no MFD do ACC e a sugestão do engenheiro.",
+    "Corrige a conexão que caía e reconectava sozinha.",
+    "Painéis precisam do PitSense do PC 0.8.3 ou mais novo."
+   ]
+  },
+  {
+   "v": "0.2.0",
+   "d": "2026-12-13",
+   "n": [
+    "Pareamento com o PitSense do PC por QR code (ou ID e senha), na mesma rede Wi-Fi ou pela internet. O celular usa a licença do PC.",
+    "PAINEL ao vivo: posição, volta, marcha, delta, tempos, gaps, combustível, pneus e clima.",
+    "PIT WALL do PC dentro do app.",
+    "BOTÕES: resumo do engenheiro agora e pedidos de informação pelo rádio.",
+    "Precisa do PitSense do PC 0.8.2 ou mais novo."
+   ]
+  },
+  {
+   "v": "0.1.1",
+   "d": "2026-12-13",
+   "n": [
+    "Ícone do PitSense."
+   ]
+  },
+  {
+   "v": "0.1.0",
+   "d": "2026-12-13",
+   "n": [
+    "Primeira versão de teste."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<!-- Gerado por installer/site-i18n.mjs a partir de index.html (português): não edite aqui. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<base href="../">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PitSense: overlays, ingeniero virtual con voz, ingeniero real desde el pit wall, estrategia, historial y análisis de carrera. Hecho solo para Assetto Corsa Competizione.">
+<meta name="theme-color" content="#0B0E13">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="alternate" hreflang="pt-BR" href="https://eduardofelipevicente.github.io/pitsense/">
+<link rel="alternate" hreflang="en" href="https://eduardofelipevicente.github.io/pitsense/en/">
+<link rel="alternate" hreflang="es" href="https://eduardofelipevicente.github.io/pitsense/es/">
+<link rel="alternate" hreflang="x-default" href="https://eduardofelipevicente.github.io/pitsense/">
+<script>/* Primeira visita na página em português: se o navegador não tem português, abre em espanhol ou inglês
+   (o primeiro dos dois na lista do navegador; nenhum dos dois: inglês). Quem clica em PT, EN ou ES fica com a escolha guardada. */
+(()=>{try{if(document.documentElement.lang!=="pt-BR")return;let w=localStorage.getItem("pitsense-lang");
+ if(!w){const ls=(navigator.languages||[navigator.language]).map(x=>String(x||"").slice(0,2).toLowerCase());w=ls.includes("pt")?"pt":ls.find(x=>x==="en"||x==="es")||"en"}
+ if(w==="en"||w==="es")location.replace(w+"/"+location.hash)}catch(e){}})();</script>
+<title>PitSense — el ingeniero de carrera completo para ACC</title>
+<style>
+:root{--bg:#0B0E13;--bg2:#10151D;--card:#151B25;--card2:#1A2130;--line:#242D3B;--txt:#F2F4F7;--mut:#98A2B3;--soft:#CDD3DC;--acc:#FF6A1A;--acc2:#FF8A4A;--accbg:rgba(255,106,26,.10)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:130px}
+body{background:var(--bg);color:var(--txt);font:16px/1.6 "Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+h1,h2,h3,.logo,.btn,.tabs button,.tag,.num{font-family:Bahnschrift,"Segoe UI",system-ui,sans-serif}
+
+/* ---------- topo ---------- */
+header{position:sticky;top:0;z-index:30;background:rgba(11,14,19,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:center;gap:24px;height:62px}
+.logo{font-weight:700;font-size:24px;letter-spacing:1px;cursor:pointer}
+.logo b{color:var(--acc)}
+.top .sp{flex:1}
+.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{background:none;border:0;color:var(--mut);font-size:14px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;padding:14px 12px 13px;border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
+@media(max-width:1300px) and (min-width:561px){.tabs button{padding:14px 9px 13px;letter-spacing:.3px}}
+.tabs button:hover{color:var(--txt)}
+.tabs button.on{color:var(--txt);border-bottom-color:var(--acc)}
+.tabs button.cta{color:var(--acc)}
+.langs{display:flex;gap:2px;font:600 12px Bahnschrift,"Segoe UI",system-ui,sans-serif;letter-spacing:.8px}
+.langs a{color:var(--mut);padding:6px 8px;border-radius:6px}
+.langs a:hover{color:var(--txt)}
+.langs a.on{color:var(--txt);background:var(--card2)}
+.btn.dl-top{padding:9px 18px;font-size:13px}
+
+/* ---------- comuns ---------- */
+.btn{display:inline-block;font-weight:600;font-size:15px;text-transform:uppercase;letter-spacing:1px;padding:14px 28px;border-radius:8px;transition:.15s;cursor:pointer;border:0}
+.btn.pri{background:var(--acc);color:#fff;box-shadow:0 8px 30px rgba(255,106,26,.25)}
+.btn.pri:hover{background:var(--acc2)}
+.btn.sec{border:1px solid var(--line);color:var(--txt);background:rgba(255,255,255,.02)}
+.btn.sec:hover{border-color:var(--acc)}
+.tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:var(--acc);margin-bottom:12px}
+.tag::before{content:"";width:18px;height:2px;background:var(--acc)}
+h1{font-size:54px;line-height:1.05;font-weight:700;margin-bottom:18px;letter-spacing:-.5px}
+h2{font-size:38px;line-height:1.1;font-weight:700;margin-bottom:14px}
+h3{font-size:21px;font-weight:600;line-height:1.25}
+em{font-style:normal;color:var(--acc)}
+.lead{color:var(--mut);font-size:18px;max-width:760px}
+.center{text-align:center}.center .lead{margin-left:auto;margin-right:auto}
+.center .tag::after{content:"";width:18px;height:2px;background:var(--acc)}
+section{padding:80px 0;border-top:1px solid var(--line)}
+section.alt{background:var(--bg2)}
+.page{display:none;animation:fade .25s ease}
+.page.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* captura (imagem ou lugar dela) */
+.shot{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#0E1219;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.shot img{display:block;width:100%;height:100%;object-fit:cover}
+.shot .bar{height:26px;background:#141A23;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:6px;padding:0 10px}
+.shot .bar i{width:8px;height:8px;border-radius:50%;background:#2C3646}
+.shot .bar i:first-child{background:var(--acc)}
+.shot .ph{position:absolute;inset:26px 0 0 0;background:repeating-linear-gradient(135deg,#161D27 0 14px,#141A23 14px 28px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px;gap:6px}
+.shot .ph b{color:#8B96A8;font-size:13px;font-weight:600}
+.shot .ph small{color:#566174;font-size:11px;font-family:Consolas,monospace}
+.shot.bare .bar{display:none}.shot.bare .ph{inset:0}
+.shot.fit{background:radial-gradient(ellipse at 50% 35%,#1B2433,#0B0E13 75%)}
+.shot.fit img{object-fit:contain;padding:16px}
+
+/* abertura de cada aba */
+.head{padding:70px 0 60px;position:relative;overflow:hidden}
+.head::before{content:"";position:absolute;width:700px;height:700px;right:-200px;top:-300px;background:radial-gradient(circle,rgba(255,106,26,.16),transparent 65%);pointer-events:none}
+.head .grid{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center}
+.head .shot{aspect-ratio:16/10}
+.head .btns{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.facts{display:flex;gap:36px;margin-top:34px;flex-wrap:wrap}
+.facts div{border-left:2px solid var(--acc);padding-left:14px}
+.facts b{display:block;font-family:Bahnschrift,sans-serif;font-size:30px;line-height:1}
+.facts span{color:var(--mut);font-size:13px}
+
+/* blocos imagem + texto */
+.split{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}
+.split.rev>.media{order:2}
+.split+.split{margin-top:90px}
+.split .shot{aspect-ratio:16/10}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.duo .shot{aspect-ratio:16/10}
+ul.pts{list-style:none;margin-top:20px}
+ul.pts li{position:relative;padding-left:26px;margin:10px 0;color:var(--soft)}
+ul.pts li::before{content:"";position:absolute;left:2px;top:8px;width:10px;height:10px;background:var(--acc);transform:rotate(45deg)}
+ul.pts b{color:var(--txt)}
+
+/* cartões */
+.grid2,.grid3,.grid4{display:grid;gap:20px;margin-top:40px}
+.grid2{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:repeat(3,1fr)}.grid4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;transition:.15s}
+.card p{color:var(--mut);font-size:15px;margin-top:6px}
+.card .shot{aspect-ratio:16/10;margin-bottom:16px;box-shadow:none}
+.card.link{cursor:pointer}
+.card.link:hover{border-color:var(--acc);transform:translateY(-2px)}
+.card .go{display:inline-block;margin-top:12px;color:var(--acc);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.8px}
+.card .num{font-size:40px;font-weight:700;color:var(--acc);line-height:1;margin-bottom:6px}
+.card ul.pts li{font-size:14px;margin:7px 0}
+.card .price{font-family:Bahnschrift,"Segoe UI",system-ui,sans-serif;font-size:34px;font-weight:700;color:var(--txt);line-height:1.1;margin-top:10px}
+.card.best{border-color:var(--acc)}
+.card.best h3::after{content:attr(data-best);margin-left:10px;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--acc);vertical-align:middle}
+.plans-all{color:var(--mut);font-size:14px;margin-top:16px;text-align:center}
+.testers{margin-top:28px;border-color:var(--acc);background:var(--accbg)}
+.testers p{color:var(--soft)}
+.testers .btns{margin-top:16px}
+
+/* filtros e catálogo */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px;position:sticky;top:110px;z-index:5;background:var(--bg);padding:12px 0}
+section.alt .filters{background:var(--bg2)}
+.filters button{background:var(--card);border:1px solid var(--line);color:var(--soft);font:600 13px "Segoe UI",sans-serif;padding:8px 16px;border-radius:20px;cursor:pointer}
+.filters button span{color:var(--mut);font-weight:400;margin-left:4px}
+.filters button.on{background:var(--accbg);border-color:var(--acc);color:#fff}
+.catalog{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;margin-top:20px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;cursor:pointer;transition:.15s;display:flex;flex-direction:column}
+.item:hover{border-color:var(--acc);transform:translateY(-2px)}
+.item .shot{aspect-ratio:16/9;border:0;border-radius:0;box-shadow:none;border-bottom:1px solid var(--line)}
+.item .tx{padding:14px 16px 16px}
+.item h4{font:600 17px Bahnschrift,"Segoe UI",sans-serif;display:flex;align-items:center;gap:8px}
+.item p{color:var(--mut);font-size:14px;margin-top:4px;line-height:1.5}
+.badge{font:700 10px "Segoe UI",sans-serif;letter-spacing:.8px;text-transform:uppercase;padding:2px 7px;border-radius:4px;background:var(--card2);color:var(--mut);border:1px solid var(--line)}
+.badge.o{color:var(--acc);border-color:rgba(255,106,26,.4);background:var(--accbg)}
+.catalog.small{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.catalog.small .shot{aspect-ratio:2/1}
+.groupt{margin:44px 0 0;display:flex;align-items:baseline;gap:12px}
+.groupt h3{font-size:24px}.groupt span{color:var(--mut);font-size:14px}
+
+/* faixa "o que ele fala" */
+.say{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.say .card h3{display:flex;align-items:center;gap:10px}
+.say .ico{width:34px;height:34px;border-radius:8px;background:var(--accbg);color:var(--acc);display:flex;align-items:center;justify-content:center;font-size:17px;flex:none}
+.quote{margin-top:14px;background:#0F141C;border-left:3px solid var(--acc);border-radius:0 8px 8px 0;padding:10px 14px;font-size:14px;color:var(--soft);font-style:italic}
+
+/* rádio / áudio */
+.audio{display:flex;align-items:center;gap:14px;margin-top:24px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;max-width:520px}
+.play{width:40px;height:40px;border-radius:50%;background:var(--acc);display:flex;align-items:center;justify-content:center;font-size:14px;flex:none;cursor:pointer;color:#fff}
+.wave{flex:1;height:24px;background:repeating-linear-gradient(90deg,#3A4556 0 3px,transparent 3px 7px);border-radius:4px;position:relative;overflow:hidden;min-width:60px}
+.wave i{position:absolute;inset:0 auto 0 0;width:0;background:repeating-linear-gradient(90deg,var(--acc) 0 3px,transparent 3px 7px)}
+button.play{border:0;font:inherit}
+.vtxt{display:flex;flex-direction:column;gap:2px;flex:1.6;min-width:0}.vtxt b{font-size:13px}.vtxt small{color:var(--mut);font-size:11.5px;line-height:1.35}
+.voices{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.voice{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:14px}
+.voice b{display:block;font-family:Bahnschrift,sans-serif;font-size:16px}
+.voice span{color:var(--mut);font-size:12px}
+
+/* fluxo piloto <-> engenheiro */
+.flow{display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:0;align-items:center;margin-top:44px}
+.node{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;text-align:center}
+.node .ic{font-size:34px}
+.node h3{margin-top:6px}.node p{color:var(--mut);font-size:14px;margin-top:4px}
+.node.hl{border-color:var(--acc);background:linear-gradient(180deg,var(--accbg),var(--card))}
+.links{display:flex;flex-direction:column;gap:10px;padding:0 18px}
+.lnk{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--soft)}
+.lnk::before,.lnk::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--line),var(--acc))}
+.lnk.back::before,.lnk.back::after{background:linear-gradient(90deg,var(--acc),var(--line))}
+.lnk span{white-space:nowrap;background:var(--bg2);padding:3px 10px;border-radius:12px;border:1px solid var(--line)}
+
+/* direitos dos links */
+.rights{width:100%;border-collapse:collapse;margin-top:30px;font-size:14px}
+.rights th,.rights td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:center}
+.rights th:first-child,.rights td:first-child{text-align:left}
+.rights th{color:var(--mut);font-weight:600;text-transform:uppercase;font-size:12px;letter-spacing:.8px}
+.rights td{color:var(--soft)}
+.ok{color:var(--acc);font-weight:700}.no{color:#4B5566}
+
+/* aparelhos */
+.devices{display:flex;gap:30px;justify-content:center;align-items:flex-end;margin-top:44px;flex-wrap:wrap}
+.phone{width:220px;aspect-ratio:9/19;border:9px solid #262E3B;border-radius:34px;background:#000;overflow:hidden}
+.phone.land{width:440px;aspect-ratio:19/9}
+.watch{width:160px;aspect-ratio:1/1.12;border:9px solid #262E3B;border-radius:46px;background:#000;overflow:hidden}
+.phone .shot,.watch .shot{height:100%;border:0;border-radius:0;box-shadow:none}
+.dlabel{text-align:center;color:var(--mut);font-size:13px;margin-top:10px}
+
+/* passos */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:28px 24px 24px;position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:-20px;left:22px;width:40px;height:40px;border-radius:50%;background:var(--acc);color:#fff;font:700 18px Bahnschrift,sans-serif;display:flex;align-items:center;justify-content:center}
+.step p{color:var(--mut);font-size:15px;margin-top:6px}
+.step .shot{aspect-ratio:16/10;margin-top:16px;box-shadow:none}
+
+/* dúvidas */
+.faq{max-width:840px;margin:36px auto 0;text-align:left}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:10px 0;padding:16px 20px}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--acc);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--mut);margin-top:10px;font-size:15px}
+
+/* novidades */
+.vtabs{position:static;margin-top:0}
+.vlist{display:grid;gap:14px;margin-top:10px}
+.ver{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px}
+.ver .vh{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.ver .vh b{font:700 22px Bahnschrift,"Segoe UI",system-ui,sans-serif}
+.ver .vh .d{color:var(--mut);font-size:14px}
+.ver ul.pts{margin-top:8px}
+.ver ul.pts li{font-size:15px;margin:6px 0}
+.vmsg{color:var(--mut);margin-top:20px}
+.vmore{margin-top:26px}
+
+/* próxima aba */
+.next{display:flex;justify-content:space-between;align-items:center;gap:20px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 28px;cursor:pointer}
+.next:hover{border-color:var(--acc)}
+.next span{color:var(--mut);font-size:13px;text-transform:uppercase;letter-spacing:1px}
+.next h3{font-size:24px}
+.next .arr{font-size:28px;color:var(--acc)}
+
+/* janela de detalhe */
+.modal{position:fixed;inset:0;background:rgba(5,7,10,.82);backdrop-filter:blur(6px);z-index:50;display:none;align-items:center;justify-content:center;padding:30px}
+.modal.on{display:flex}
+#mais,#faq{scroll-margin-top:130px}
+.zoom{position:fixed;inset:0;z-index:60;background:rgba(5,7,10,.94);display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+.zoom.on{display:flex}
+.zoom img{max-width:100%;max-height:100%;object-fit:contain;border-radius:10px;border:1px solid var(--line)}
+.zoom .x{position:fixed;top:14px;right:16px;width:42px;height:42px;border-radius:50%;background:#1A2030;border:1px solid var(--line);color:#fff;display:flex;align-items:center;justify-content:center;font-size:18px}
+/* celular: a tela ampliada fica bem maior que a largura do aparelho e desliza para o lado */
+.zoom.pan{justify-content:flex-start;overflow-x:auto;padding:24px 16px}
+.zoom.pan img{flex:none;max-width:none;max-height:none;width:auto}
+.shot img{cursor:zoom-in}
+[data-go] .shot img,.item .shot img{cursor:inherit}
+.box{background:var(--bg2);border:1px solid var(--line);border-radius:16px;max-width:1000px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:1.4fr 1fr}
+.box .shot{border:0;border-radius:0;box-shadow:none;min-height:360px;height:100%}
+.box .tx{padding:30px;position:relative}
+.box .x{position:absolute;top:14px;right:16px;font-size:26px;color:var(--mut);cursor:pointer;background:none;border:0}
+.box .x:hover{color:var(--txt)}
+.box p{color:var(--soft);margin-top:10px}
+.box .nav2{display:flex;gap:10px;margin-top:26px}
+.box .nav2 button{flex:1;background:var(--card);border:1px solid var(--line);color:var(--soft);padding:10px;border-radius:8px;cursor:pointer;font:600 13px "Segoe UI",sans-serif}
+.box .nav2 button:hover{border-color:var(--acc)}
+
+footer{border-top:1px solid var(--line);padding:46px 0;color:var(--mut);font-size:14px}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px}
+footer h4{color:var(--txt);font-size:13px;text-transform:uppercase;letter-spacing:.8px;margin-bottom:10px}
+footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--txt)}
+.note{position:fixed;bottom:16px;right:16px;background:#1D1611;border:1px solid var(--acc);color:#FFD2B8;font-size:12px;padding:10px 14px;border-radius:10px;max-width:270px;z-index:40}
+.note b{cursor:pointer;float:right;margin-left:8px}
+
+@media(max-width:980px){
+  h1{font-size:38px}h2{font-size:30px}
+  .head .grid,.split,.grid2,.grid3,.grid4,.say,.steps,.box,footer .wrap{grid-template-columns:1fr}
+  .split.rev>.media{order:0}
+  .flow{grid-template-columns:1fr}.links{padding:18px 0}
+  .phone.land{width:320px}
+}
+@media(max-width:560px){.facts{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px}.top{gap:10px}.logo{font-size:20px}.langs a{padding:6px 5px}.btn.dl-top{padding:8px 12px;font-size:12px;letter-spacing:.5px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap top">
+    <a class="logo" data-go="inicio">PIT<b>SENSE</b></a>
+    <div class="sp"></div>
+    <nav class="langs" aria-label="Idioma"><a href="./" hreflang="pt-BR" data-lang="pt">PT</a><a href="en/" hreflang="en" data-lang="en">EN</a><a href="es/" hreflang="es" data-lang="es">ES</a></nav>
+    <a class="btn pri dl-top" data-go="baixar">Descargar</a>
+  </div>
+  <div class="wrap"><nav class="tabs" id="tabs"></nav></div>
+</header>
+
+<!-- ======================= INÍCIO ======================= -->
+<main class="page" id="inicio">
+  <div class="head"><div class="wrap grid">
+    <div>
+      <span class="tag">Hecho solo para Assetto Corsa Competizione</span>
+      <h1>El ingeniero de carrera <em>completo</em> para ACC</h1>
+      <p class="lead">Overlays, un ingeniero virtual que te habla por radio, un ingeniero de verdad al otro lado con el pit wall, y toda la carrera grabada para analizarla después.</p>
+      <div class="btns"><a class="btn pri" data-go="baixar">Descargar PitSense</a><a class="btn sec" data-go="overlays">Ver las funciones</a></div>
+      <div class="facts" id="facts"></div>
+    </div>
+    <div data-shot="inicio-abertura|Overlays de PitSense sobre ACC|bare"></div>
+  </div></div>
+
+  <section class="alt"><div class="wrap center">
+    <span class="tag">Todo lo que hace PitSense</span>
+    <h2>Una app, <em>todo el equipo</em></h2>
+    <p class="lead">Elige un tema para ver cada función explicada con imágenes.</p>
+    <div class="grid4" id="pillars" style="text-align:left"></div>
+  </div></section>
+
+  <section><div class="wrap">
+    <div class="split">
+      <div class="media"><div data-shot="inicio-engenheiros|Ingeniero virtual y pit wall, uno al lado del otro"></div></div>
+      <div>
+        <span class="tag">Virtual y real</span>
+        <h2>Dos ingenieros, <em>una sola radio</em></h2>
+        <p class="lead">Si corres solo, el ingeniero virtual se ocupa de ti. Con equipo, una persona de verdad entra por el pit wall, te habla por voz y te envía el plan de boxes. Los dos trabajan juntos: cuando la persona habla, el virtual espera.</p>
+        <ul class="pts">
+          <li><b>Virtual:</b> combustible, neumáticos, rivales, clima y spotter, sin que tengas que pedirlo.</li>
+          <li><b>Real:</b> radio de voz, mensajes y plan de boxes desde otro PC o desde el navegador.</li>
+          <li><b>Pit wall:</b> más de 40 tarjetas para quien sigue la carrera desde fuera.</li>
+        </ul>
+        <div class="btns" style="display:flex;gap:12px;margin-top:26px"><a class="btn sec" data-go="virtual">Ingeniero virtual</a><a class="btn sec" data-go="real">Ingeniero real</a></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="alt" id="mais"><div class="wrap center">
+    <span class="tag">Y más</span>
+    <h2>Los detalles que <em>marcan la diferencia</em></h2>
+    <p class="lead">Funciones de Ajustes y Telemetría que ayudan en el día a día. Haz clic en una pantalla para verla más grande.</p>
+    <div class="grid3" style="text-align:left">
+      <div class="card"><div data-shot="mais-streamdeck|Ajustes › General › Iniciar y cerrar"></div><h3>Stream Deck</h3><p>Plugin para el Stream Deck de Elgato: cada tecla hace una acción de los botones del móvil, como boxes, teclas del coche, macros, resumen, repetir y mensajes de radio. Con PitSense abierto en el mismo PC, no pide contraseña. En la misma pantalla, PitSense puede abrirse solo junto con ACC.</p></div>
+      <div class="card"><div data-shot="mais-discord|Ajustes › General › Discord"></div><h3>Discord</h3><p>Pega el enlace del webhook del canal del equipo. PitSense avisa cuando sales a pista (circuito, coche y sesión) y envía el resumen al final de la carrera: posición, mejor vuelta y paradas.</p></div>
+      <div class="card"><div data-shot="mais-captura|Telemetría › Capturas de ACC"></div><h3>Captura de ACC</h3><p>Graba todo lo que envía ACC, un archivo por sesión, y lo reproduce como si el juego estuviera en vivo. Puedes probar overlays, radio y pit wall sin abrir el juego. Ocupa pocos MB por minuto.</p></div>
+      <div class="card"><div data-shot="mais-levar|Ajustes › General › Llevar a otro PC"></div><h3>Llevar a otro PC</h3><p>Un archivo .pitsense con ajustes, overlays, circuitos aprendidos, vueltas de referencia y perfiles del pit wall. Las contraseñas y el enlace de Discord se quedan en el PC de origen.</p></div>
+      <div class="card"><div data-shot="mais-demo|Ajustes › General › Modo demostración"></div><h3>Demostración y tour</h3><p>Una carrera simulada para montar y probar los overlays sin el juego. Cuando abres ACC, la demostración se cierra sola. El tour vuelve a mostrar cada parte de la app, paso a paso.</p></div>
+      <div class="card"><div data-shot="mais-desempenho|Ajustes › Rendimiento"></div><h3>Rendimiento</h3><p>Memoria, CPU, disco y red que usa PitSense, en gráficos que se actualizan cada 10 segundos. Un archivo por día para abrir en Excel; los de más de 7 días se borran.</p></div>
+    </div>
+  </div></section>
+
+  <section><div class="wrap center">
+    <span class="tag">Cómo empezar</span>
+    <h2>En pista en <em>tres pasos</em></h2>
+    <div class="steps" style="text-align:left">
+      <div class="step"><h3>Descarga e instala</h3><p>Un instalador para Windows. La primera vez, un tour te muestra cada parte de la app, y las voces del ingeniero se descargan solo en el idioma que elijas.</p><div data-shot="passo-instalar|Tour inicial"></div></div>
+      <div class="step"><h3>Abre PREPARAR</h3><p>Elige el tipo de carrera. PitSense lo revisa todo y deja listos los overlays, el ingeniero y la estrategia.</p><div data-shot="passo-preparar|Pantalla PREPARAR"></div></div>
+      <div class="step"><h3>Sal a pista</h3><p>Abre ACC. PitSense lo detecta solo, carga tu diseño y el ingeniero entra en la radio.</p><div data-shot="passo-pista|ACC con el diseño cargado"></div></div>
+    </div>
+  </div></section>
+</main>
+
+<!-- ======================= OVERLAYS ======================= -->
+<main class="page" id="overlays">
+  <div class="head"><div class="wrap grid">
+    <div>
+      <span class="tag">Overlays</span>
+      <h1>Monta tu pantalla, <em>a tu manera</em></h1>
+      <p class="lead">Ventanas transparentes sobre el juego. Cada una tiene sus propias opciones y una vista previa en vivo antes de salir a pista.</p>
+      <div class="facts"><div><b id="ovCount">31</b><span>overlays</span></div><div><b>3</b><span>diseños listos</span></div><div><b>4</b><span>versiones simples</span></div></div>
+    </div>
+    <div data-shot="overlays-tela|Pantalla OVERLAYS de la app con la vista previa en vivo"></div>
+  </div></div>
+
+  <section class="alt"><div class="wrap">
+    <span class="tag">Todos los overlays</span>
+    <h2>Haz clic en uno para <em>verlo en detalle</em></h2>
+    <div class="filters" id="ovFilters"></div>
+    <div class="catalog" id="ovList"></div>
+  </div></section>
+
+  <section><div class="wrap">
+    <div class="split">
+      <div class="media"><div data-shot="overlays-layouts|Pantalla DISEÑOS: 1 pantalla, triple monitor y 4K"></div></div>
+      <div>
+        <span class="tag">Diseños</span>
+        <h2>Un diseño para <em>cada pantalla</em></h2>
+        <p class="lead">Empieza con un diseño listo y ajústalo. PitSense guarda todos los que quieras y carga el correcto cuando se abre ACC.</p>
+        <ul class="pts">
+          <li><b>Listos</b> para 1 pantalla Full HD, 3 pantallas (triple monitor) y 4K.</li>
+          <li><b>Arrastra y cambia el tamaño</b> directamente sobre el juego.</li>
+          <li><b>Cambia de forma solo</b> cuando queda ancho, alto o pequeño.</li>
+          <li><b>Al abrir ACC</b>, el diseño elegido se carga sin que hagas nada.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="split rev">
+      <div class="media"><div data-shot="overlays-opcoes|Ventana de opciones de un overlay"></div></div>
+      <div>
+        <span class="tag">Opciones</span>
+        <h2>Solo aparece <em>cuando importa</em></h2>
+        <p class="lead">Cada overlay puede estar siempre en pantalla o aparecer solo en los momentos justos.</p>
+        <ul class="pts">
+          <li><b>Con un coche cerca</b> (a menos de 1 segundo).</li>
+          <li><b>En la salida</b> y en las dos últimas vueltas.</li>
+          <li><b>Con bandera</b> en pista.</li>
+          <li><b>Tema:</b> color de acento, colores por clase, esquinas, fuente y modo para daltónicos.</li>
+        </ul>
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<!-- ======================= ENGENHEIRO VIRTUAL ======================= -->
+<main class="page" id="virtual">
+  <div class="head"><div class="wrap grid">
+    <div>
+      <span class="tag">Ingeniero virtual</span>
+      <h1>Él habla. <em>Tú pilotas.</em></h1>
+      <p class="lead">Un ingeniero que sigue toda la carrera y dice por radio solo lo que importa, en el momento justo. Las voces funcionan en tu PC, sin internet.</p>
+      <div class="audio" id="voz"><button class="play" type="button" aria-label="Escuchar el mensaje">▶</button><div class="wave"><i></i></div><span class="vtxt"><b>Escucha al ingeniero</b><small>“Mais doze voltas de combustível. Na parada, quarenta e oito litros.” (“Combustible para doce vueltas más. En la parada, cuarenta y ocho litros.”) · voz Cadu en portugués, con efecto de radio</small></span><audio src="audio/engenheiro-cadu.wav" preload="none"></audio></div>
+    </div>
+    <div data-shot="virtual-tela|Menú INGENIERO VIRTUAL: avisos, voces y controles"></div>
+  </div></div>
+
+  <section class="alt"><div class="wrap center">
+    <span class="tag">Lo que dice</span>
+    <h2>Todo lo que diría un ingeniero <em>de verdad</em></h2>
+    <p class="lead">Cada aviso se puede activar o desactivar. En la primera vuelta solo dice lo esencial.</p>
+    <div class="say" style="text-align:left" id="saysList"></div>
+  </div></section>
+
+  <section><div class="wrap">
+    <div class="split">
+      <div class="media"><div data-shot="virtual-spotter|Spotter: coche a la izquierda en el Radar y el Punto ciego"></div></div>
+      <div>
+        <span class="tag">Spotter</span>
+        <h2>Ojos <em>en los laterales</em></h2>
+        <p class="lead">El spotter habla al instante, sin esperar la cola de los demás mensajes.</p>
+        <ul class="pts">
+          <li><b>"Coche a la izquierda"</b>, <b>"a la derecha"</b>, <b>"tres en paralelo"</b> y <b>"libre"</b>.</li>
+          <li>Funciona junto con los overlays Radar y Punto ciego.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="split rev">
+      <div class="media"><div data-shot="virtual-treino|Consejos de práctica por curva"></div></div>
+      <div>
+        <span class="tag">Práctica</span>
+        <h2>Un entrenador <em>en cada curva</em></h2>
+        <p class="lead">En práctica, te muestra dónde pierdes más tiempo y cómo mejorar.</p>
+        <ul class="pts">
+          <li><b>Hasta 3 consejos por curva</b> en cada sesión.</li>
+          <li><b>Frenada antes o después</b> que en tu vuelta de referencia.</li>
+          <li><b>Pitido agudo</b> en el punto de frenada de la referencia.</li>
+          <li><b>Pitido grave</b> 1 segundo antes, para levantar el pie (lift and coast).</li>
+        </ul>
+      </div>
+    </div>
+    <div class="split">
+      <div class="media"><div data-shot="virtual-briefing|Briefing antes de la salida y revisión de la parada"></div></div>
+      <div>
+        <span class="tag">Antes y durante</span>
+        <h2>Briefing, resumen y <em>revisión de la parada</em></h2>
+        <ul class="pts">
+          <li><b>Briefing</b> antes de la salida, en pantalla, en el móvil o automático en la parrilla.</li>
+          <li><b>Resumen</b> con un botón del volante, el teclado o el mando, o en cada vuelta.</li>
+          <li><b>Revisión de la parada:</b> avisa si los litros o los neumáticos en el MFD están mal.</li>
+          <li><b>Resumen final</b> de la carrera: posición, posiciones ganadas, mejor vuelta y paradas.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="split rev">
+      <div class="media"><div data-shot="virtual-vozes|Elección de voces y cantidad de mensajes"></div></div>
+      <div>
+        <span class="tag">Voces y control</span>
+        <h2>La voz y el ritmo <em>que quieras</em></h2>
+        <div class="voices">
+          <div class="voice"><b>Cadu</b><span>Portugués</span></div>
+          <div class="voice"><b>Claude</b><span>Español</span></div>
+          <div class="voice"><b>John</b><span>Inglés</span></div>
+          <div class="voice"><b>Norman</b><span>Inglés</span></div>
+          <div class="voice"><b>Bryce</b><span>Inglés</span></div>
+        </div>
+        <ul class="pts">
+          <li><b>Efecto de radio</b>, volumen hasta 300 % y velocidad del habla.</li>
+          <li><b>Pocos, normal o muchos</b> mensajes, y frases cortas antes de la frenada.</li>
+          <li><b>Botones del volante</b> para confirmar, rechazar, pedir resumen y silenciar.</li>
+        </ul>
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<!-- ======================= ENGENHEIRO REAL ======================= -->
+<main class="page" id="real">
+  <div class="head"><div class="wrap grid">
+    <div>
+      <span class="tag">Ingeniero real</span>
+      <h1>Una persona de verdad <em>en tu radio</em></h1>
+      <p class="lead">Llama a un amigo o al ingeniero del equipo. Sigue tu carrera desde otro PC, el móvil o el navegador, te habla por voz y te envía el plan de boxes, incluso desde otra casa.</p>
+    </div>
+    <div data-shot="real-tela|COMPARTIR › RECIBIR: pega el código del piloto"></div>
+  </div></div>
+
+  <section class="alt"><div class="wrap center">
+    <span class="tag">Cómo funciona</span>
+    <h2>Quien envía <em>pilota</em>. Quien recibe es <em>ingeniero</em>.</h2>
+    <div class="flow" style="text-align:center">
+      <div class="node hl"><div class="ic">🏎️</div><h3>Piloto</h3><p>PitSense en el PC con ACC. Pasa el código en COMPARTIR › ENVIAR.</p></div>
+      <div class="links">
+        <div class="lnk"><span>datos de la carrera en vivo</span></div>
+        <div class="lnk back"><span>voz por radio</span></div>
+        <div class="lnk back"><span>mensajes y plan de boxes</span></div>
+        <div class="lnk"><span>acepto / rechazo / respuestas</span></div>
+      </div>
+      <div class="node"><div class="ic">🎧</div><h3>Ingeniero</h3><p>Otro PitSense (COMPARTIR › RECIBIR), el navegador o el móvil. En casa o por internet.</p></div>
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <div class="split">
+      <div class="media"><div data-shot="real-compartilhar|COMPARTIR › ENVIAR: un solo código e invitaciones por persona"></div></div>
+      <div>
+        <span class="tag">Compartir</span>
+        <h2>Un solo código, <em>y el equipo entra</em></h2>
+        <p class="lead">Envía un código como 7K3M-QF8T2A, o el enlace listo. En la red de casa es directo. Por internet, PitSense abre el camino solo, sin tocar el router.</p>
+        <ul class="pts">
+          <li><b>Copiar código o enlace</b> con un clic, en COMPARTIR › ENVIAR.</li>
+          <li><b>Invitaciones por persona</b>, cada una con nombre, plazo (de 12 horas a 30 días) y código propio.</li>
+          <li><b>Nuevo código</b> o cancelar una invitación cierra el acceso al instante.</li>
+          <li><b>Recibiendo:</b> un punto arriba (verde, amarillo o rojo) muestra el estado del PC del piloto, y el pit wall muestra solo sus datos.</li>
+        </ul>
+      </div>
+    </div>
+    <table class="rights">
+      <thead><tr><th>Lo que permite cada enlace</th><th>Ver</th><th>Hablar</th><th>Mensajes y plan</th><th>Teclas del coche</th></tr></thead>
+      <tbody>
+        <tr><td>Solo ver (público, TV)</td><td class="ok">●</td><td class="no">—</td><td class="no">—</td><td class="no">—</td></tr>
+        <tr><td>Ingeniero</td><td class="ok">●</td><td class="ok">●</td><td class="ok">●</td><td class="no">opcional</td></tr>
+        <tr><td>Piloto (tu móvil)</td><td class="ok">●</td><td class="ok">●</td><td class="ok">●</td><td class="ok">●</td></tr>
+      </tbody>
+    </table>
+    <p style="color:var(--mut);font-size:13px;margin-top:10px">Encendido, arranque y limitador nunca se habilitan por enlace.</p>
+
+    <div class="split rev" style="margin-top:90px">
+      <div class="media"><div data-shot="real-radio|RADIO Y VOZ: pulsar para hablar"></div></div>
+      <div>
+        <span class="tag">Radio de voz</span>
+        <h2>Habla con el piloto <em>como en la F1</em></h2>
+        <p class="lead">El micrófono del PC se convierte en una radio de equipo, con el efecto y los pitidos de radio.</p>
+        <ul class="pts">
+          <li><b>Pulsar para hablar</b> con pitido de inicio y fin, o micrófono abierto.</li>
+          <li><b>Botón del volante</b> para que el piloto responda sin soltar las manos.</li>
+          <li><b>Funciona en el navegador</b>: el ingeniero no necesita instalar nada.</li>
+          <li><b>Retraso en pantalla</b>, en milisegundos.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="split">
+      <div class="media"><div data-shot="real-plano|Tarjeta PLAN DE BOXES: enviar, aceptar, rechazar"></div></div>
+      <div>
+        <span class="tag">Plan de boxes</span>
+        <h2>El ingeniero decide, <em>el piloto confirma</em></h2>
+        <ul class="pts">
+          <li><b>Litros y neumáticos</b> de la próxima parada, elegidos en el pit wall.</li>
+          <li><b>Aceptar o rechazar</b> con un botón del volante.</li>
+          <li><b>Aceptado</b> = PitSense ajusta solo el MFD de ACC.</li>
+          <li><b>Resistencia:</b> el ingeniero arrastra una parada en el plan y el piloto la aprueba.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="split rev">
+      <div class="media"><div data-shot="real-comandos|Página MANDOS en el navegador: tarjetas del coche y radio"></div></div>
+      <div>
+        <span class="tag">Mensajes y comandos</span>
+        <h2>Respuestas rápidas <em>en ambos sentidos</em></h2>
+        <ul class="pts">
+          <li>Los <b>mensajes</b> del ingeniero aparecen en el overlay y se dicen por radio.</li>
+          <li><b>Respuestas del piloto:</b> OK, NO, BOX, PROBLEMA, NEUMÁTICOS.</li>
+          <li><b>Página MANDOS:</b> tarjetas del coche y radio en el navegador, según el enlace.</li>
+          <li><b>Registro del ingeniero:</b> todo lo que se dijo, con la hora.</li>
+        </ul>
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<!-- ======================= PIT WALL ======================= -->
+<main class="page" id="pitwall">
+  <div class="head"><div class="wrap grid">
+    <div>
+      <span class="tag">Pit wall</span>
+      <h1>Todo el equipo <em>viendo la misma carrera</em></h1>
+      <p class="lead">Una página que se abre en otro PC, tablet, móvil o TV. Monta pantallas con las tarjetas que quieras, del tamaño que quieras.</p>
+      <div class="facts"><div><b id="pwCount">40</b><span>tarjetas</span></div><div><b>11</b><span>cuadrículas de pantalla</span></div><div><b>TV</b><span>modo propio</span></div></div>
+    </div>
+    <div data-shot="pitwall-tela|Pit wall en el navegador con varias pantallas"></div>
+  </div></div>
+
+  <section class="alt"><div class="wrap">
+    <div class="grid3">
+      <div class="card"><div data-shot="pitwall-editor|Editor de perfiles del pit wall"></div><h3>Perfiles a tu manera</h3><p>Todas las pantallas que quieras, con tarjetas que arrastras y redimensionas. Cuadrículas para monitor Full HD, 4K, 21:9 y 32:9, y para móvil y tablet. Nombre y logo del equipo.</p></div>
+      <div class="card"><div data-shot="pitwall-tv|Modo TV"></div><h3>Modo TV</h3><p>La página se ajusta a la pantalla y cambia sola, acepta mando a distancia, y una TV 4K se convierte en cuatro pantallas Full HD.</p></div>
+      <div class="card"><div data-shot="pitwall-unidades|Unidades y rangos de alerta"></div><h3>Unidades y alertas</h3><p>psi o bar, °C o °F, litros o galones, y rangos de color para avisar cuando algo se sale de lo normal.</p></div>
+    </div>
+  </div></section>
+
+  <section><div class="wrap">
+    <span class="tag">Todas las tarjetas</span>
+    <h2>Haz clic en uno para <em>verlo en detalle</em></h2>
+    <div class="filters" id="pwFilters"></div>
+    <div class="catalog small" id="pwList"></div>
+  </div></section>
+</main>
+
+<!-- ======================= ESTRATÉGIA ======================= -->
+<main class="page" id="estrategia">
+  <div class="head"><div class="wrap grid">
+    <div>
+      <span class="tag">Estrategia y resistencia</span>
+      <h1>El plan de carrera <em>listo antes de la salida</em></h1>
+      <p class="lead">Indica la duración, los pilotos y el coche. PitSense calcula las paradas y sigue la carrera en vivo, ajustando el plan cuando la realidad cambia.</p>
+    </div>
+    <div data-shot="estrategia-plano|PLANIFICADOR RESISTENCIA: plan de carrera"></div>
+  </div></div>
+  <section class="alt"><div class="wrap">
+    <div class="split">
+      <div class="media"><div data-shot="estrategia-config|PLANIFICADOR › CONFIGURACIÓN"></div></div>
+      <div>
+        <span class="tag">Planificador</span>
+        <h2>Cuántas paradas, <em>cuánto repostar</em></h2>
+        <ul class="pts">
+          <li><b>Duración, pilotos</b>, paradas obligatorias y stint máximo.</li>
+          <li><b>Tanque, consumo, tiempo de vuelta</b>, juegos de neumáticos y desgaste.</li>
+          <li><b>"Usar datos de la práctica"</b> rellena lo que se midió en pista.</li>
+          <li><b>Reparte el tiempo</b> entre los pilotos e indica litros y neumáticos en cada parada.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="split rev">
+      <div class="media"><div data-shot="estrategia-vivo|Plan en vivo y comparación de paradas"></div>
+        <div class="duo"><div data-shot="estrategia-paradas|Comparar paradas"></div><div data-shot="estrategia-stints|Plan y pilotos"></div></div></div>
+      <div>
+        <span class="tag">En vivo</span>
+        <h2>El plan <em>cambia con la carrera</em></h2>
+        <ul class="pts">
+          <li><b>Paradas reales junto al plan</b>, stint a stint.</li>
+          <li><b>Comparar paradas:</b> dónde vuelves, con quién y con cuánto tráfico.</li>
+          <li><b>Los cambios grandes esperan al piloto</b>, que los acepta o rechaza.</li>
+          <li><b>Aviso 3 minutos antes</b> del final del stint, con litros y neumáticos.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="grid3">
+      <div class="card"><div class="num">⛽</div><h3>Combustible</h3><p>Consumo por vuelta, lo que queda, margen de seguridad y combustible repartido entre todas las paradas, incluidas las obligatorias.</p></div>
+      <div class="card"><div class="num">🛞</div><h3>Presión y neumáticos</h3><p>Presión en frío sugerida a partir de las vueltas que diste, desgaste en % con gasto por hora, y el cambio a lluvia o a seco en el momento justo.</p></div>
+      <div class="card"><div class="num">⏱️</div><h3>Ventana y ahorro</h3><p>Ventana de pit, dónde vuelves si paras ahora y cuánto ahorrar para llegar sin parar.</p></div>
+    </div>
+  </div></section>
+</main>
+
+<!-- ======================= HISTÓRICO ======================= -->
+<main class="page" id="historico">
+  <div class="head"><div class="wrap grid">
+    <div>
+      <span class="tag">Historial de carrera</span>
+      <h1>Cada carrera <em>guardada</em>, vuelta a vuelta</h1>
+      <p class="lead">PitSense lo graba todo solo. Después ves lo que pasó en cada vuelta y tus mejores marcas, y retomas una carrera guardada en ACC.</p>
+    </div>
+    <div data-shot="historico-tela|Menú HISTORIAL"></div>
+  </div></div>
+  <section class="alt"><div class="wrap">
+    <div class="split">
+      <div class="media"><div data-shot="historico-corrida|Tarjeta HISTORIAL DE LA CARRERA: franja y línea de tiempo"></div></div>
+      <div>
+        <span class="tag">Tu carrera</span>
+        <h2>Todo lo que pasó, <em>en orden</em></h2>
+        <ul class="pts">
+          <li><b>Paradas en boxes</b>, en la vuelta en que ocurrieron.</li>
+          <li><b>Saldo de posiciones</b> ganadas y perdidas.</li>
+          <li><b>Toques y sanciones</b>, en la vuelta en que ocurrieron.</li>
+          <li><b>Franja de la carrera</b> y línea de tiempo con banderas.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="split rev">
+      <div class="media"><div data-shot="historico-gravacoes|TELEMETRÍA › GRABACIONES: lista de carreras"></div></div>
+      <div>
+        <span class="tag">Grabaciones</span>
+        <h2>Grabado, <em>está a salvo</em></h2>
+        <ul class="pts">
+          <li><b>Grabación automática</b> de cada sesión.</li>
+          <li><b>Resumen de 5 líneas</b> de la última carrera arriba de la página.</li>
+          <li><b>Estrella y nota</b> en cada grabación, y el espacio en disco a la vista.</li>
+          <li><b>Resiste cortes de luz:</b> lo grabado no se pierde.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="split">
+      <div class="media"><div data-shot="historico-voltas|HISTORIAL: vueltas por circuito, coche y condición"></div></div>
+      <div>
+        <span class="tag">Tus marcas</span>
+        <h2>Récords por <em>circuito, coche y condición</em></h2>
+        <ul class="pts">
+          <li><b>Mejor vuelta</b>, vuelta ideal y media de las 5 mejores.</li>
+          <li><b>Mejores sectores</b> y cuántas vueltas tienes grabadas.</li>
+          <li><b>Seco o lluvia</b> por separado, para comparar lo comparable.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="split rev">
+      <div class="media"><div data-shot="historico-retomar|Pregunta de carrera retomada"></div></div>
+      <div>
+        <span class="tag">Retomar</span>
+        <h2>¿Guardaste en ACC? <em>Todo sigue igual.</em></h2>
+        <p class="lead">Al cargar una partida guardada a mitad de carrera, PitSense continúa la misma grabación, une las partes y mantiene vueltas, paradas y el plan de resistencia.</p>
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<!-- ======================= ANÁLISE ======================= -->
+<main class="page" id="analise">
+  <div class="head"><div class="wrap grid">
+    <div>
+      <span class="tag">Análisis</span>
+      <h1>Descubre <em>dónde está</em> tu tiempo</h1>
+      <p class="lead">Revive la vuelta como un vídeo, compárala con tu mejor, mira curva a curva dónde se va el tiempo y recibe un informe con lo que debes entrenar.</p>
+    </div>
+    <div data-shot="analise-tela|TELEMETRÍA › ANÁLISIS: vueltas superpuestas"></div>
+  </div></div>
+  <section class="alt"><div class="wrap">
+    <div class="split">
+      <div class="media"><div data-shot="analise-player|REPRODUCTOR: mapa, velocidad, pedales y volante"></div></div>
+      <div>
+        <span class="tag">Reproductor</span>
+        <h2>La vuelta <em>como un vídeo</em></h2>
+        <ul class="pts">
+          <li><b>Mapa con el coche</b>, velocidad, pedales y volante.</li>
+          <li><b>Comparación dato a dato</b> con la mejor vuelta o la que elijas.</li>
+          <li><b>Eventos</b> en el momento en que ocurrieron.</li>
+          <li><b>Cámara lenta</b> para ver la frenada en detalle.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="split rev">
+      <div class="media"><div data-shot="analise-curvas|Tabla de dónde se va el tiempo y ficha de la curva"></div></div>
+      <div>
+        <span class="tag">Curva a curva</span>
+        <h2>Hasta 5 vueltas <em>en el mismo gráfico</em></h2>
+        <ul class="pts">
+          <li><b>Curvas reales</b> con nombre, aprendidas de tus vueltas.</li>
+          <li><b>Dónde se va el tiempo:</b> la suma de las curvas cuadra con la diferencia de la vuelta.</li>
+          <li><b>Ficha de la curva</b> elegida, con los números de cada vuelta.</li>
+          <li><b>Marcadores</b> y corrección del mapa de curvas.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="split">
+      <div class="media"><div data-shot="analise-relatorio|INFORME de la sesión"></div></div>
+      <div>
+        <span class="tag">Informe</span>
+        <h2>Qué entrenar, <em>con números</em></h2>
+        <p class="lead">Cada hallazgo viene separado en partes, para que sepas cuánto confiar en él.</p>
+        <ul class="pts">
+          <li><b>Hecho y coste</b> en tiempo, con margen.</li>
+          <li><b>Hipótesis y sugerencia</b> de qué cambiar.</li>
+          <li><b>Entrenamiento</b> con un objetivo numérico.</li>
+          <li><b>Copiar para IA</b> o guardar el texto.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="grid3">
+      <div class="card"><div data-shot="analise-minisetores|Comparación con la vuelta de referencia"></div><h3>Vuelta de referencia</h3><p>Compara con tu mejor vuelta de otra sesión o con la vuelta de un amigo, en el delta y en el mapa.</p></div>
+      <div class="card"><div data-shot="analise-equilibrio|Equilibrio por curva"></div><h3>Equilibrio del coche</h3><p>Subviraje y sobreviraje en cada curva, para ajustar el coche donde lo necesita.</p></div>
+      <div class="card"><div data-shot="analise-diagnostico|DIAGNÓSTICO"></div><h3>Diagnóstico</h3><p>Revisa la app y ACC antes de la carrera y señala lo que está mal, con el botón para corregirlo.</p></div>
+    </div>
+  </div></section>
+</main>
+
+<!-- ======================= CELULAR ======================= -->
+<main class="page" id="celular">
+  <div class="head"><div class="wrap grid">
+    <div>
+      <span class="tag">Móvil y reloj</span>
+      <h1>El coche <em>en tu bolsillo</em> y en tu muñeca</h1>
+      <p class="lead">La app de Android se convierte en panel, botonera, pit wall o el control de boxes. Empareja con el código QR y listo.</p>
+    </div>
+    <div data-shot="celular-tela|DASHBOARD MÓVIL en el PC: emparejar, panel y botones"></div>
+  </div></div>
+  <section class="alt"><div class="wrap center">
+    <span class="tag">Boxes desde el móvil</span>
+    <h2>Toca el móvil. <em>El MFD se ajusta solo.</em></h2>
+    <p class="lead">Elige combustible, neumáticos y compuesto. PitSense pulsa las teclas en ACC por ti y el ingeniero lo confirma por radio.</p>
+    <div class="devices">
+      <div><div class="phone"><div data-shot="celular-mfd|Panel de boxes (MFD)|bare"></div></div><div class="dlabel">Panel de boxes</div></div>
+      <div><div class="phone land"><div data-shot="celular-botoes|Botonera|bare"></div></div><div class="dlabel">Botones en pantalla</div></div>
+    </div>
+  </div></section>
+  <section><div class="wrap center">
+    <span class="tag">App de Android y reloj</span>
+    <h2>Panel, pit wall <em>y pulsaciones</em></h2>
+    <div class="devices">
+      <div><div class="phone land"><div data-shot="celular-dash|Dashboard (marcha, delta, combustible)|bare"></div></div><div class="dlabel">Dashboard</div></div>
+      <div><div class="phone land"><div data-shot="celular-pitwall|Pit wall en el móvil|bare"></div></div><div class="dlabel">Pit wall</div></div>
+      <div><div class="watch"><div data-shot="relogio|Pulsaciones en el reloj|bare"></div></div><div class="dlabel">Reloj (Zepp)</div></div>
+    </div>
+    <div class="grid3" style="text-align:left">
+      <div class="card"><h3>Paneles a tu manera</h3><p>Monta las pantallas del móvil con la información que quieras, en horizontal o en vertical.</p></div>
+      <div class="card"><h3>Teclas y macros</h3><p>Botones para luces, limpiaparabrisas y las funciones de PitSense, con pulsación larga donde hace falta.</p></div>
+      <div class="card"><h3>Pulsaciones del piloto</h3><p>El reloj envía las pulsaciones al overlay, al pit wall y al resumen de cada stint.</p></div>
+    </div>
+  </div></section>
+</main>
+
+<!-- ======================= BAIXAR ======================= -->
+<main class="page" id="baixar">
+  <div class="head"><div class="wrap grid">
+    <div>
+      <span class="tag">Descargar</span>
+      <h1>Pruébalo antes. <em>Actívalo desde la nube.</em></h1>
+      <p class="lead">Instálalo y úsalo gratis durante 14 días, con todo desbloqueado. La cuenta solo empieza en tu primera sesión en ACC, así que tienes tiempo de ajustarlo todo con calma y explorar. Cuando quieras, pide la licencia desde la propia app: llega y se activa sola.</p>
+      <div class="btns"><a class="btn pri" id="dl" href="https://github.com/EduardoFelipeVicente/PitSense-Download/releases/latest/download/PitSense-Setup.exe" rel="noopener">Descargar para Windows</a></div>
+      <p style="color:var(--mut);font-size:13px;margin-top:10px">Siempre la versión más reciente. Una vez instalado, PitSense se actualiza solo.</p>
+      <p style="color:var(--mut);font-size:13px;margin-top:14px">Windows 10 u 11 · Assetto Corsa Competizione · Português, English, Español</p>
+    </div>
+    <div data-shot="baixar-licenca|Pantalla de solicitud de licencia"></div>
+  </div></div>
+  <section class="alt"><div class="wrap">
+    <div class="grid4">
+      <div class="card"><h3>Prueba de 14 días</h3><div class="price">Gratis</div><ul class="pts"><li>Todas las funciones desbloqueadas</li><li>Los 14 días cuentan desde la primera sesión en ACC</li><li>Sin registro</li></ul></div>
+      <div class="card"><h3>Mensual</h3><div class="price">R$ 14,99</div><p>al mes</p></div>
+      <div class="card"><h3>Trimestral</h3><div class="price">R$ 34,99</div><p>cada 3 meses, unos R$ 11,66 al mes</p></div>
+      <div class="card best"><h3 data-best="Más ventajoso">Anual</h3><div class="price">R$ 99,99</div><p>al año, unos R$ 8,33 al mes</p></div>
+    </div>
+    <p class="plans-all">En todos los planes: una licencia por PC, todas las funciones, solicitud y activación desde la nube, actualizaciones incluidas.</p>
+    <div class="card testers" id="testadores">
+      <h3>Estamos buscando testers</h3>
+      <p>Ahora mismo, quien ayude con feedback recibe la licencia gratis. Usa PitSense en tus carreras y cuéntanos qué funcionó, qué dio problemas y qué falta.</p>
+      <p>Contacto: <b>vicente.eduardofelipe@outlook.com</b>, el mismo de Ajustes › Contacto en la app.</p>
+      <div class="btns"><a class="btn pri" href="mailto:vicente.eduardofelipe@outlook.com?subject=Quiero%20ser%20tester%20de%20PitSense">Quiero ser tester</a></div>
+    </div>
+  </div></section>
+  <section><div class="wrap center">
+    <span class="tag">Dudas</span>
+    <h2>Preguntas <em>frecuentes</em></h2>
+    <div class="faq" id="faq">
+      <details><summary>¿PitSense funciona con otros juegos?</summary><p>No. Está hecho solo para Assetto Corsa Competizione, para ser completo en ese juego.</p></details>
+      <details><summary>¿Necesito internet para que hable el ingeniero virtual?</summary><p>No. Las voces funcionan en tu PC. Internet solo se usa para descargar la voz una vez y para el pit wall fuera de casa.</p></details>
+      <details><summary>¿El ingeniero real tiene que instalar PitSense?</summary><p>No. Puede entrar desde el navegador con el enlace o el código que le envíes. Con PitSense instalado, usa sus propios perfiles del pit wall.</p></details>
+      <details><summary>¿Funciona con el ingeniero en otra casa?</summary><p>Sí. Compartir por internet no necesita ninguna configuración en el router.</p></details>
+      <details><summary>¿Funciona con triple monitor y 4K?</summary><p>Sí. Hay diseños listos para 1 pantalla Full HD, 3 pantallas y 4K.</p></details>
+      <details><summary>¿Cómo maneja PitSense el MFD de ACC?</summary><p>Usa las mismas teclas que usarías tú y comprueba el resultado en los datos del juego.</p></details>
+      <details><summary>¿Funciona con Stream Deck?</summary><p>Sí. En Ajustes › General › Iniciar y cerrar, PitSense instala un plugin para el Stream Deck de Elgato. Cada tecla hace una acción de los botones del móvil, como boxes, macros y mensajes de radio.</p></details>
+      <details><summary>¿Se puede probar sin abrir ACC?</summary><p>Sí. El modo demostración simula una carrera, y una captura de ACC reproduce una sesión grabada como si el juego estuviera en vivo.</p></details>
+      <details><summary>¿Cuánto dura la prueba?</summary><p>14 días, con todo desbloqueado, en un PC que nunca tuvo licencia. La cuenta empieza en la primera sesión en ACC, no en la instalación: puedes instalar, montar los overlays y configurar el ingeniero antes. La app avisa cuando faltan 3 días.</p></details>
+      <details><summary>¿Cómo consigo la licencia gratis?</summary><p>Estamos buscando testers: quien ayude con feedback recibe la licencia. Escribe a vicente.eduardofelipe@outlook.com, el mismo contacto de Ajustes › Contacto en la app.</p></details>
+      <details><summary>¿Puedo usarlo en más de un PC?</summary><p>Cada licencia vale para un PC. Pide otra desde la app para el segundo PC.</p></details>
+    </div>
+  </div></section>
+</main>
+
+<!-- ======================= NOVIDADES ======================= -->
+<main class="page" id="versoes">
+  <div class="head"><div class="wrap">
+    <span class="tag">Novedades</span>
+    <h1>Siempre <em>actualizado</em></h1>
+    <p class="lead">PitSense para Windows y la app del móvil reciben versiones nuevas todo el tiempo. PitSense se actualiza solo y, después de actualizar, muestra lo que cambió. Aquí está todo lo que ha salido, con la fecha de cada versión.</p>
+    <div class="facts" id="verFacts"></div>
+  </div></div>
+  <section class="alt"><div class="wrap">
+    <div class="filters vtabs" id="verKinds"><button data-k="pc" class="on">PitSense para Windows<span></span></button><button data-k="cel">App del móvil<span></span></button></div>
+    <div class="vlist" id="verList"><p class="vmsg">Cargando las versiones…</p></div>
+    <div class="center vmore"><button class="btn sec" id="verMore" type="button" hidden></button></div>
+  </div></section>
+</main>
+
+<div class="wrap" style="padding:0 28px 70px" id="nextWrap"></div>
+
+<footer><div class="wrap">
+  <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">El ingeniero de carrera completo para ACC.</p></div>
+  <div><h4>Funciones</h4><a data-go="overlays">Overlays</a><a data-go="virtual">Ingeniero virtual</a><a data-go="real">Ingeniero real</a><a data-go="pitwall">Pit wall</a><a data-go="inicio" data-to="mais">Y más</a></div>
+  <div><h4>Después de la carrera</h4><a data-go="historico">Historial</a><a data-go="analise">Análisis</a><a data-go="estrategia">Estrategia</a></div>
+  <div><h4>Empezar</h4><a data-go="baixar">Descargar</a><a data-go="baixar">Licencia</a><a data-go="baixar" data-to="faq">Dudas</a><a data-go="versoes">Novedades</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contacto</a></div>
+</div></footer>
+
+<div class="modal" id="modal"><div class="box">
+  <div id="mShot"></div>
+  <div class="tx">
+    <button class="x" id="mClose">×</button>
+    <span class="tag" id="mCat"></span>
+    <h2 id="mName" style="font-size:32px"></h2>
+    <p id="mDesc"></p>
+    <ul class="pts" id="mPts"></ul>
+    <div class="nav2"><button id="mPrev">← Anterior</button><button id="mNext">Siguiente →</button></div>
+  </div>
+</div></div>
+<div class="zoom" id="zoom" role="dialog" aria-label="Pantalla ampliada"><img alt=""><span class="x" aria-hidden="true">✕</span></div>
+
+
+<script>
+/* ---------- textos: _(texto entre aspas) marca o que o installer/site-i18n.mjs traduz nas páginas en/ e es/ ---------- */
+const _=s=>s,f=(s,n)=>s.replace("{n}",n),LANG=document.documentElement.lang.slice(0,2);
+/* ---------- abas ---------- */
+const TABS=[
+ ["inicio",_("Inicio"),_("Qué es PitSense")],["overlays",_("Overlays"),""],["virtual",_("Ingeniero virtual"),_("Él habla, tú pilotas")],
+ ["real",_("Ingeniero real"),_("Una persona de verdad en la radio")],["pitwall",_("Pit wall"),_("El equipo viendo la carrera")],["estrategia",_("Estrategia"),_("Plan y resistencia")],
+ ["historico",_("Historial"),_("Cada carrera guardada")],["analise",_("Análisis"),_("Dónde está tu tiempo")],["celular",_("Móvil"),_("Bolsillo y muñeca")],["versoes",_("Novedades"),_("Cada versión, con la fecha")],["baixar",_("Descargar"),_("14 días gratis y licencia")]];
+
+/* ---------- overlays (nomes e descrições do app) ---------- */
+const OV_CATS=[["pos",_("Posiciones")],["tempo",_("Tiempos")],["carro",_("Coche")],["trafego",_("Tráfico")],["pista",_("Pista")],["eng",_("Ingeniero y piloto")]];
+const OV=[
+ ["relative","pos",_("Relativos"),_("Quién está cerca de ti en pista, delante y detrás, sin importar la posición en carrera."),[_("Diferencia en segundos con cada coche"),_("Color de la clase en carreras multiclase"),_("Ideal para saber con quién peleas de verdad")]],
+ ["relativesimple","pos",_("Relativos simples"),_("Solo posición, nombre y distancia de quien está cerca de ti en pista, en letras grandes."),[_("Lectura rápida, sin apartar la vista de la pista"),_("Bueno para pantallas pequeñas y VR")],1],
+ ["standings","pos",_("Clasificación"),_("Posiciones de la sesión con gaps, tiempos y paradas, general o por clase."),[_("Gap al líder e intervalo"),_("Última y mejor vuelta, número de paradas"),_("General o solo tu clase")]],
+ ["standingssimple","pos",_("Clasificación simple"),_("Solo posición, nombre y distancia: los primeros y los coches a tu alrededor en la carrera."),[_("Los primeros y tus vecinos"),_("Letras grandes")],1],
+ ["trackbar","pos",_("Franja de pista"),_("Todos los coches en una franja según su posición en la vuelta, en el color de su clase, contigo y tus rivales directos marcados."),[_("Ve toda la parrilla de un vistazo"),_("Rivales directos destacados"),_("Coches en boxes marcados")]],
+ ["delta","tempo",_("Delta"),_("Diferencia con tu mejor vuelta, con barra y tiempos."),[_("Barra verde o roja en vivo"),_("Puede comparar con una vuelta de referencia o con la de un amigo")]],
+ ["sectors","tempo",_("Sectores"),_("Tus sectores contra el coche de delante, el de detrás y el mejor de la sesión: dónde ganas y pierdes tiempo."),[_("Comparación con rivales directos"),_("Mejor sector de la sesión")]],
+ ["minisectors","tempo",_("Minisectores"),_("La vuelta en 24 trozos de colores (morado, verde, amarillo) y cuánto ganaste o perdiste en la última curva frente a tu mejor vuelta."),[_("24 trozos por vuelta"),_("Resultado de la última curva al instante"),_("También pintado en el mapa del circuito")]],
+ ["laps","tempo",_("Vueltas"),_("Tus últimas vueltas con tiempo, diferencia con la mejor y combustible gastado."),[_("Constancia vuelta a vuelta"),_("Consumo de cada vuelta")]],
+ ["session","tempo",_("Sesión"),_("Tipo de sesión, tiempo o vueltas restantes, vuelta, posición, hora del día y stint."),[_("Todo lo de la sesión en un solo bloque"),_("Hora del día en pista")]],
+ ["simpledash","carro",_("Panel simplificado"),_("Marcha con anillo de revoluciones, luces de cambio, velocidad, posición y tres bloques de información a tu elección."),[_("Anillo de RPM alrededor de la marcha"),_("Tres bloques que eliges tú")],1],
+ ["dashboard","carro",_("Panel avanzado"),_("Luces de cambio, marcha, ayudas, combustible, tiempos, avisos del coche y neumáticos en un solo panel."),[_("Panel de carrera completo"),_("Avisos del coche destacados")]],
+ ["inputs","carro",_("Inputs"),_("Pedales, gráfico de los últimos segundos, volante, marcha y RPM, en bloques que tú organizas."),[_("Acelerador, freno y embrague"),_("Gráfico de los últimos segundos"),_("Bloques que tú reorganizas")]],
+ ["gforce","carro",_("Círculo de G"),_("Fuerza G al frenar, en curva y al acelerar, con estela, máximo y los neumáticos que deslizan."),[_("Estela de los últimos segundos"),_("Máximo en cada dirección")]],
+ ["brakegrip","carro",_("Freno y tracción"),_("Las 4 ruedas con la presión de freno, rojas cuando se bloquean y amarillas cuando patinan, con ABS, TC y el conteo de la vuelta."),[_("Rueda bloqueada en rojo"),_("Rueda patinando en amarillo"),_("Cuántas veces en la vuelta")]],
+ ["balance","carro",_("Equilibrio del coche"),_("Medidor de subviraje y sobreviraje en vivo, media de la vuelta y equilibrio en cada curva."),[_("Medidor en vivo"),_("Tabla por curva para el reglaje")]],
+ ["tyres","carro",_("Neumáticos y frenos"),_("El cochecito: presión, temperatura de neumáticos y frenos y desgaste de pastillas y discos en las cuatro ruedas."),[_("Temperatura interior, centro y exterior"),_("Presión actual y en frío sugerida"),_("Desgaste en % y por hora")]],
+ ["tyressimple","carro",_("Neumáticos y frenos simples"),_("Cuatro ruedas con la temperatura del neumático y del freno: azul frío, verde en su punto, rojo caliente."),[_("Solo colores: frío, en su punto, caliente")],1],
+ ["fuel","carro",_("Combustible"),_("Consumo medio, lo que queda y cuánto repostar."),[_("Vueltas que quedan"),_("Cuánto repostar en la próxima parada")]],
+ ["fuelsimple","carro",_("Combustible simple"),_("Litros en el tanque, vueltas que quedan y cuánto falta para terminar la carrera."),[_("Tres números grandes")],1],
+ ["pitassist","carro",_("Asistente de boxes"),_("En el pit lane: limitador, velocidad, lo que está en el MFD, parada obligatoria, ventana y dónde vuelves a pista."),[_("Aviso de limitador"),_("Lo que está marcado en el MFD"),_("Dónde vuelves a pista")]],
+ ["radar","trafego",_("Radar"),_("Coches alrededor del tuyo vistos desde arriba y en el color de su clase, con el lado encendido cuando alguien está al lado y aviso de quien llega rápido por detrás."),[_("Vista desde arriba, con el número del coche"),_("Flecha para quien llega rápido")]],
+ ["blindspot","trafego",_("Punto ciego"),_("Dos barras laterales que se encienden cuando hay un coche a tu lado."),[_("Discreto, en los bordes de la pantalla"),_("Separado en las tres pantallas")]],
+ ["overtake","trafego",_("Adelantamiento"),_("Avisa cuando alguien llega rápido por detrás, se acerca un coche de clase más rápida o te van a doblar."),[_("Aviso antes de que te sorprendan")]],
+ ["traffic","trafego",_("Aviso de tráfico"),_("Avisa quién de otra clase llega por detrás y a quién de otra clase vas a alcanzar, con el tiempo que falta."),[_("Hecho para carreras multiclase"),_("Tiempo hasta el encuentro")]],
+ ["flags","pista",_("Banderas"),_("Bandera actual destacada, con lo que pide, y los sectores con amarilla."),[_("Lo que pide la bandera"),_("Sectores con amarilla")]],
+ ["weather","pista",_("Clima"),_("Lluvia ahora y previsión a 10 y 30 minutos, temperaturas, agarre y viento."),[_("Previsión a 10 y 30 minutos"),_("Aire, pista y agarre")]],
+ ["map","pista",_("Mapa del circuito"),_("Trazado del circuito con la posición de todos los coches. El dibujo aparece tras tu primera vuelta."),[_("Puede seguir tu coche con zoom"),_("Minisectores pintados en el trazado")]],
+ ["events","pista",_("Feed de eventos"),_("Accidentes, penalizaciones y vueltas rápidas de la sesión, el más nuevo arriba, con filtros por clase y por coches cercanos."),[_("Filtro por clase"),_("Solo los coches cerca de ti")]],
+ ["radio","eng",_("Radio del ingeniero"),_("Mensajes que el ingeniero envía desde el pit wall, también dichos con voz de radio."),[_("Texto de lo que dijo el ingeniero"),_("Mensajes del ingeniero real")]],
+ ["heartrate","eng",_("Pulsaciones"),_("Tus pulsaciones desde el reloj (PitSense Watch), con media, mínimo, máximo y gráfico de los últimos minutos."),[_("Gráfico de los últimos minutos"),_("Media, mínimo y máximo")]],
+];
+
+/* ---------- cards do pit wall ---------- */
+const PW_CATS=[["corrida",_("Carrera")],["carro",_("Coche y conducción")],["estr",_("Estrategia")],["equipe",_("Equipo e historial")]];
+const PW=[
+ ["standings","corrida",_("Clasificación"),_("Posiciones con clase, coche, vueltas, gap al líder, intervalo, última y mejor vuelta, paradas y neumáticos.")],
+ ["relative","corrida",_("Relativo"),_("Coches justo delante y detrás en pista, con la diferencia en segundos.")],
+ ["timing","corrida",_("Vuelta actual"),_("Vuelta actual, prevista, última, mejor, sector, récord del historial, delta y mejores sectores.")],
+ ["sessionbox","corrida",_("Sesión"),_("Posición, vuelta, tiempo restante, gaps, penalización, parada obligatoria, stint y ventana de pit.")],
+ ["clockbig","corrida",_("Reloj"),_("Tiempo restante, hora en pista y vuelta, en números grandes.")],
+ ["lane","corrida",_("Franja de pista"),_("Todos los coches en una franja según su posición en la vuelta, con los coches en boxes.")],
+ ["map","corrida",_("Mapa en vivo"),_("Mapa del circuito con la posición de los coches.")],
+ ["battle","corrida",_("Batalla"),_("Coche de delante y de detrás: diferencia, cuánto cambia por vuelta y en cuántas vueltas alcanza.")],
+ ["compare","corrida",_("Comparar pilotos"),_("Elige coches y compara última vuelta, mejor vuelta, sectores, diferencia en pista y tendencia.")],
+ ["pace","corrida",_("Ritmo de los rivales"),_("Media de las últimas vueltas de los rivales cerca de ti.")],
+ ["gaps","corrida",_("Diferencias vuelta a vuelta"),_("Gráfico de la diferencia con el coche de delante y el de detrás.")],
+ ["traffic","corrida",_("Tráfico multiclase"),_("Quién llega por detrás, a quién vas a alcanzar, coches a ±5 s y coches en boxes.")],
+ ["feed","corrida",_("Feed de eventos"),_("Accidentes, penalizaciones, vueltas rápidas, bandera verde y fin de la sesión.")],
+ ["records","corrida",_("Récords"),_("Mejor vuelta, vuelta ideal, media de las 5 mejores, mejores sectores y vueltas grabadas.")],
+ ["tyres","carro",_("Neumáticos y frenos"),_("Temperatura, presión y desgaste de los 4 neumáticos y frenos.")],
+ ["brakes","carro",_("Freno y tracción"),_("Presión por rueda, bloqueos, patinazos, pico y duración de la frenada, ABS y TC.")],
+ ["balance","carro",_("Equilibrio por curva"),_("Medidor en vivo, media de la vuelta, vuelta anterior y tabla por curva.")],
+ ["drive","carro",_("Conducción"),_("Pedales, volante y velocidad de la vuelta en un gráfico.")],
+ ["systems","carro",_("Electrónica"),_("TC, ABS, mapa del motor y electrónica.")],
+ ["damage","carro",_("Daños"),_("Daños en la carrocería y la suspensión.")],
+ ["delta","carro",_("Delta en vivo"),_("Diferencia en vivo con la mejor vuelta y los 3 sectores en color.")],
+ ["laps","carro",_("Vueltas de la sesión"),_("Tiempos de vuelta de la sesión.")],
+ ["consist","carro",_("Consistencia"),_("Desviación, diferencia entre la mejor y la peor, mejor serie de 5 y gráfico de vueltas.")],
+ ["heart","carro",_("Pulsaciones"),_("Pulsaciones del piloto desde el reloj, con media, mínimo, máximo y gráfico de 15 minutos.")],
+ ["fuel","estr",_("Combustible"),_("Media, vueltas restantes, autonomía, lo necesario hasta el final, cuánto repostar y ahorro para no parar.")],
+ ["plan","estr",_("Plan de parada"),_("Combustible, neumáticos y presiones de la próxima parada.")],
+ ["timeline","estr",_("Línea de tiempo hasta el final"),_("Ventana de parada, combustible y fin del stint hasta el final de la carrera.")],
+ ["tyreplan","estr",_("Estimación de desgaste"),_("Estimación del desgaste de los neumáticos hasta el final.")],
+ ["rejoin","estr",_("Si paras ahora"),_("Posición en la que vuelves si paras ahora.")],
+ ["pits","estr",_("Movimiento de pit"),_("Quién está en boxes ahora, dónde vuelves y el historial de paradas.")],
+ ["stint","estr",_("Stint y piloto"),_("Vueltas en el stint, ritmo medio, mejor del stint, consistencia, tiempo de piloto y paradas.")],
+ ["swap","estr",_("Cambio de piloto"),_("Cuándo cambiar, combustible, neumáticos, reparación, pista, rivales y la lista de lo que hay que hacer en la parada.")],
+ ["stints","estr",_("Plan y pilotos"),_("Próxima parada, peticiones y la tabla del plan por stint.")],
+ ["stops","estr",_("Comparar paradas"),_("Para cada vuelta posible: dónde vuelves, coche de delante y de detrás, tráfico y cuánto repostar.")],
+ ["radio","equipe",_("Radio"),_("Botones y mensaje libre para hablar con el piloto, y sus respuestas en la misma lista.")],
+ ["pitplan","equipe",_("Plan de boxes"),_("Envía combustible y neumáticos de la próxima parada. El piloto acepta o rechaza con el botón.")],
+ ["englog","equipe",_("Registro del ingeniero"),_("Todo lo que dijo el ingeniero por radio, con la hora.")],
+ ["racelog","equipe",_("Historial de la carrera"),_("Paradas, toques, sanciones, posiciones y banderas de tu carrera, vuelta a vuelta.")],
+ ["flags","equipe",_("Banderas e incidentes"),_("Bandera actual, penalización, vuelta válida, vueltas inválidas e historial.")],
+ ["weather","equipe",_("Clima"),_("Aire, pista, agarre, lluvia ahora, en 10 y 30 minutos, viento y condición.")],
+];
+
+/* ---------- o que o engenheiro virtual fala ---------- */
+const SAYS=[
+ ["⛽",_("Combustible y paradas"),_("Consumo, vueltas que alcanza, cuánto repostar y qué hacer en cada parada."),_("Combustible para 12 vueltas más. En la parada, 48 litros.")],
+ ["🛞",_("Neumáticos y frenos"),_("Desgaste, temperatura, neumáticos fríos, presiones fuera de rango y freno demasiado caliente o frío."),_("Delantero izquierdo calentándose. Suaviza en la entrada.")],
+ ["🏁",_("Rivales y gaps"),_("A quién alcanzas, quién te alcanza, ritmo y rival entrando en boxes."),_("El 44 entró en boxes. Pasas al cuarto puesto.")],
+ ["🚩",_("Banderas, sanciones y daños"),_("Sanción con el motivo, limitador olvidado, coche parado delante y el coste del daño."),_("Coche parado en pista, 300 metros por delante.")],
+ ["🌧️",_("Clima"),_("Lluvia en camino, pista secándose y el momento de cambiar a lluvia o a seco."),_("Lluvia en 10 minutos. ¿Entramos a boxes por neumáticos de lluvia?")],
+ ["🏆",_("Final y resistencia"),_("Aviso antes del final del stint y un resumen hablado al final de la carrera."),_("Terminamos terceros, ganamos dos posiciones.")],
+];
+
+/* ---------- desenho ---------- */
+const $=s=>document.querySelector(s);
+function shot(el){
+  const [file,label,mode]=el.dataset.shot.split("|");
+  el.className="shot"+(mode?" "+mode:"");
+  el.innerHTML=`<div class="bar"><i></i><i></i><i></i></div><div class="ph"><b>${label}</b><small>img/${file}.png</small></div>`;
+  // A imagem entra já na página, embaixo do aviso: "lazy" só carrega imagem que está na página (e na aba aberta).
+  const img=new Image();
+  img.alt=label;img.loading="lazy";img.decoding="async";
+  img.style.height=mode==="bare"?"100%":"calc(100% - 26px)";
+  img.onload=()=>{el.querySelector(".ph")?.remove();el.dataset.r=img.naturalWidth/img.naturalHeight;fitOne(el)};
+  img.onerror=()=>img.remove();
+  img.src=`img/${file}.png`;
+  el.appendChild(img);
+}
+// Imagem de formato bem diferente da caixa (card alto, overlay pequeno): mostra inteira, sem cortar.
+// Só dá para medir com a aba aberta (aba escondida tem largura zero), então mede de novo ao trocar de aba.
+function fitOne(el){
+  if(!el.dataset.r||!el.clientWidth)return;
+  const bar=el.classList.contains("bare")?0:26,W=el.clientWidth,r=+el.dataset.r,fixed=/(^|\|)fit$/.test(el.dataset.shot);
+  // A caixa desconta a barrinha de cima: nas seções grandes ela segue a imagem (não corta texto);
+  // em cards e pares a área da imagem fica 16:10, para as linhas ficarem alinhadas.
+  if(el.closest(".split,.head,.card,.step,.duo")&&!el.closest(".phone,.watch,.item,.box")){
+    const ir=el.closest(".card,.step,.duo")||fixed?1.6:Math.min(2.4,Math.max(1,r));
+    el.style.aspectRatio=`${W} / ${Math.round(W/ir+bar)}`;
+  }
+  if(fixed)return;
+  const box=W/Math.max(1,el.clientHeight-bar);
+  el.classList.toggle("fit",Math.abs(Math.log(r/box))>0.1);
+}
+const fitShots=()=>document.querySelectorAll(".page.on .shot[data-r],#modal .shot[data-r]").forEach(fitOne);
+window.addEventListener("resize",fitShots);
+const shotHtml=(file,label,mode)=>`<div data-shot="${file}|${label}${mode?"|"+mode:""}"></div>`;
+function drawShots(root){root.querySelectorAll("[data-shot]:not(.shot)").forEach(shot)}
+
+$("#tabs").innerHTML=TABS.map(t=>`<button data-go="${t[0]}"${t[0]==="baixar"?' class="cta"':""}>${t[1]}</button>`).join("");
+$("#facts").innerHTML=[[OV.length,_("overlays")],[PW.length,_("tarjetas de pit wall")],["5",_("voces")],["3",_("idiomas")]].map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join("");
+$("#ovCount").textContent=OV.length;$("#pwCount").textContent=PW.length;
+TABS[1][2]=f(_("{n} ventanas sobre el juego"),OV.length);
+
+const PIL=[["overlays",_("Overlays"),f(_("{n} ventanas sobre el juego, cada una explicada."),OV.length)],["virtual",_("Ingeniero virtual"),_("Radio con voz, spotter y práctica.")],["real",_("Ingeniero real"),_("Voz, mensajes y plan de boxes desde otra casa.")],["pitwall",_("Pit wall"),f(_("{n} tarjetas para el equipo, incluso en la TV."),PW.length)],["estrategia",_("Estrategia"),_("Combustible, neumáticos y resistencia en vivo.")],["historico",_("Historial"),_("Cada carrera grabada, vuelta a vuelta.")],["analise",_("Análisis"),_("Curva a curva, con informe.")],["celular",_("Móvil y reloj"),_("Boxes desde el móvil y pulsaciones.")]];
+$("#pillars").innerHTML=PIL.map(p=>`<div class="card link" data-go="${p[0]}">${shotHtml("inicio-"+p[0],p[1],"fit")}<h3>${p[1]}</h3><p>${p[2]}</p><span class="go">${_("Ver →")}</span></div>`).join("");
+
+$("#saysList").innerHTML=SAYS.map(s=>`<div class="card"><h3><span class="ico">${s[0]}</span>${s[1]}</h3><p>${s[2]}</p><div class="quote">“${s[3]}”</div></div>`).join("");
+
+/* catálogos com filtro */
+function catalog(list,cats,listEl,filEl,prefix,kind){
+  let cur="all";
+  const draw=()=>{
+    const items=list.filter(o=>cur==="all"||o[1]===cur);
+    listEl.innerHTML=items.map(o=>`<div class="item" data-id="${o[0]}">${shotHtml(prefix+o[0],o[2],"fit")}<div class="tx"><h4>${o[2]}${o[5]?' <span class="badge o">'+_("simple")+'</span>':""}</h4><p>${o[3]}</p></div></div>`).join("");
+    drawShots(listEl);
+    listEl.querySelectorAll(".item").forEach(el=>el.onclick=()=>openModal(items,items.findIndex(o=>o[0]===el.dataset.id),cats,prefix,kind));
+  };
+  filEl.innerHTML=[["all",_("Todos")],...cats].map(c=>`<button data-c="${c[0]}"${c[0]==="all"?' class="on"':""}>${c[1]}<span>${c[0]==="all"?list.length:list.filter(o=>o[1]===c[0]).length}</span></button>`).join("");
+  filEl.querySelectorAll("button").forEach(b=>b.onclick=()=>{cur=b.dataset.c;filEl.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));draw()});
+  draw();
+}
+catalog(OV,OV_CATS,$("#ovList"),$("#ovFilters"),"overlay-",_("Overlay"));
+catalog(PW,PW_CATS,$("#pwList"),$("#pwFilters"),"card-",_("Tarjeta del pit wall"));
+
+/* janela de detalhe */
+let M={};
+function openModal(items,i,cats,prefix,kind){
+  M={items,i,cats,prefix,kind};const o=items[i];
+  $("#mShot").innerHTML=shotHtml(prefix+o[0],o[2],"fit");drawShots($("#mShot"));
+  $("#mCat").textContent=kind+" · "+cats.find(c=>c[0]===o[1])[1];
+  $("#mName").textContent=o[2];$("#mDesc").textContent=o[3];
+  $("#mPts").innerHTML=(o[4]||[]).map(p=>`<li>${p}</li>`).join("");
+  $("#modal").classList.add("on");
+}
+const step=d=>openModal(M.items,(M.i+d+M.items.length)%M.items.length,M.cats,M.prefix,M.kind);
+$("#mPrev").onclick=()=>step(-1);$("#mNext").onclick=()=>step(1);
+$("#mClose").onclick=()=>$("#modal").classList.remove("on");
+$("#modal").onclick=e=>{if(e.target.id==="modal")$("#modal").classList.remove("on")};
+/* amostra da voz do engenheiro */
+{const A=$("#voz audio"),P=$("#voz .play"),W=$("#voz .wave i");
+ P.onclick=()=>{if(A.paused){if(A.ended)A.currentTime=0;A.play().catch(()=>{})}else A.pause()};
+ A.onplay=()=>{P.textContent="❚❚";P.setAttribute("aria-label",_("Pausar"))};
+ A.onpause=()=>{P.textContent="▶";P.setAttribute("aria-label",_("Escuchar el mensaje"))};
+ A.ontimeupdate=()=>{W.style.width=(A.duration?A.currentTime/A.duration*100:0)+"%"};
+ A.onended=()=>{W.style.width="0"}}
+/* ampliar uma tela (fora dos cards que abrem outra coisa) */
+const Z=$("#zoom");
+document.addEventListener("click",e=>{const img=e.target.closest(".shot img");if(!img||img.closest("[data-go],.item"))return;
+ const zi=Z.firstElementChild,r=img.naturalWidth/img.naturalHeight,pan=innerWidth<700&&r>1.15;
+ zi.src=img.src;zi.alt=img.alt;Z.classList.toggle("pan",pan);
+ zi.style.height=pan?Math.round(Math.min(innerHeight*.6,img.naturalHeight,innerWidth*2.6/r))+"px":"";
+ Z.classList.add("on");Z.scrollLeft=0});
+Z.onclick=()=>Z.classList.remove("on");
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&Z.classList.contains("on")){Z.classList.remove("on");e.stopImmediatePropagation()}},true);
+document.addEventListener("keydown",e=>{if(!$("#modal").classList.contains("on"))return;if(e.key==="Escape")$("#modal").classList.remove("on");if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)});
+
+/* novidades: versoes/LANG.json, feito pelo installer/site-versoes.mjs (só no idioma da página) */
+const VER={data:null,kind:"pc",all:false,asked:false};
+{const fmt=new Intl.DateTimeFormat(document.documentElement.lang,{day:"numeric",month:"short",year:"numeric"});
+ VER.date=s=>{if(!s)return"";const [y,m,d]=s.split("-").map(Number);return fmt.format(new Date(y,m-1,d))};}
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+function drawVersions(){
+  const list=VER.data[VER.kind],shown=VER.all?list:list.slice(0,10);
+  $("#verList").replaceChildren(...shown.map((x,i)=>{const c=el("div","ver"),h=el("div","vh"),ul=el("ul","pts");
+    h.append(el("b",null,x.v),el("span","d",VER.date(x.d)));if(i===0)h.append(el("span","badge o",_("más reciente")));
+    ul.append(...x.n.map(n=>el("li",null,n)));c.append(h,ul);return c}));
+  const more=$("#verMore");more.hidden=VER.all||list.length<=10;more.textContent=f(_("Mostrar las {n} versiones"),list.length);
+  $("#verKinds").querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.k===VER.kind));
+}
+function loadVersions(){
+  if(VER.asked)return;VER.asked=true;
+  fetch("versoes/"+LANG+".json").then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
+    VER.data=d;const all=[...d.pc,...d.cel].map(x=>x.d).filter(Boolean).sort();
+    $("#verFacts").replaceChildren(...[[d.pc.length,_("versiones para Windows")],[d.cel.length,_("versiones de la app del móvil")],[VER.date(all[all.length-1]),_("última versión")],[VER.date(all[0]),_("primera versión")]]
+      .map(([b,s])=>{const x=el("div");x.append(el("b",null,b),el("span",null,s));return x}));
+    $("#verKinds").querySelectorAll("button").forEach(b=>b.querySelector("span").textContent=d[b.dataset.k].length);
+    drawVersions();
+  }).catch(()=>{VER.asked=false;$("#verList").replaceChildren(el("p","vmsg",_("No se pudieron cargar las versiones ahora. Inténtalo de nuevo en unos instantes.")))});
+}
+$("#verKinds").querySelectorAll("button").forEach(b=>b.onclick=()=>{VER.kind=b.dataset.k;VER.all=false;if(VER.data)drawVersions()});
+$("#verMore").onclick=()=>{VER.all=true;drawVersions()};
+/* idioma: marca o atual e guarda a escolha */
+document.querySelectorAll(".langs a").forEach(a=>{a.classList.toggle("on",a.dataset.lang===LANG);a.onclick=()=>{try{localStorage.setItem("pitsense-lang",a.dataset.lang)}catch(e){}}});
+
+/* navegação entre abas */
+function go(id){
+  if(!TABS.some(t=>t[0]===id))id="inicio";
+  document.querySelectorAll("audio").forEach(a=>a.pause());
+  document.querySelectorAll(".page").forEach(p=>p.classList.toggle("on",p.id===id));
+  document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.go===id));
+  const i=TABS.findIndex(t=>t[0]===id),n=TABS[(i+1)%TABS.length];
+  $("#nextWrap").innerHTML=`<div class="next" data-go="${n[0]}"><div><span>${_("Siguiente pestaña")}</span><h3>${n[1]} <span style="text-transform:none;letter-spacing:0;font-size:15px">— ${n[2]}</span></h3></div><div class="arr">→</div></div>`;
+  if(location.hash.slice(1)!==id)history.replaceState(null,"",location.pathname+location.search+"#"+id);
+  document.querySelectorAll(".langs a").forEach(a=>a.href=a.getAttribute("href").split("#")[0]+"#"+id);
+  if(id==="versoes")loadVersions();
+  window.scrollTo({top:0});
+  document.querySelector("#tabs button.on")?.scrollIntoView({inline:"center",block:"nearest"});
+  fitShots();
+}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-go]");if(t){e.preventDefault();go(t.dataset.go);if(t.dataset.to)document.getElementById(t.dataset.to)?.scrollIntoView({block:"start"})}});
+window.addEventListener("hashchange",()=>go(location.hash.slice(1)));
+drawShots(document);
+go(location.hash.slice(1));
+</script>
+</body>
+</html>
