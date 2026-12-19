@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>PitSense · Pit Wall</title>
+  <style>
+    :root { --bg: #0B0E13; --panel: #141922; --line: #252C38; --ink: #E8ECF2; --muted: #8A94A6; --accent: #FF6A1A; --loss: #FF4D5E; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font-family: 'Bahnschrift', 'Segoe UI', system-ui, sans-serif; }
+    body { display: flex; align-items: center; justify-content: center; padding: 24px; }
+    form { width: min(560px, 100%); background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 36px 40px; }
+    .logo { font-size: 34px; font-weight: 700; font-style: italic; letter-spacing: 1px; margin: 0 0 4px; }
+    .logo span { color: var(--accent); }
+    .sub { color: var(--muted); margin: 0 0 26px; font-size: 17px; line-height: 1.4; }
+    label { display: block; color: var(--muted); font-size: 14px; letter-spacing: 1.5px; font-weight: 700; margin: 18px 0 6px; }
+    input[type=text], input[type=password] { width: 100%; font: 700 28px Consolas, 'Cascadia Mono', monospace; letter-spacing: 2px; text-transform: uppercase;
+      color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; }
+    input:focus, button:focus, .check:focus-within { outline: 3px solid var(--accent); outline-offset: 2px; }
+    .check { display: flex; gap: 10px; align-items: center; margin: 16px 0 0; color: var(--ink); font-size: 17px; letter-spacing: 0; font-weight: 400; }
+    .check input { width: 22px; height: 22px; accent-color: var(--accent); }
+    button { width: 100%; margin-top: 26px; font: 700 22px inherit; font-family: inherit; letter-spacing: 1.5px; color: var(--bg); background: var(--accent);
+      border: 0; border-radius: 6px; padding: 14px; cursor: pointer; }
+    button:disabled { opacity: .6; }
+    .msg { min-height: 24px; margin-top: 16px; font-size: 16px; line-height: 1.4; color: var(--muted); }
+    .msg.err { color: var(--loss); }
+  </style>
+</head>
+<body>
+  <form id="form" autocomplete="off">
+    <p class="logo">PIT<span>SENSE</span> · PIT WALL</p>
+    <p class="sub" id="sub"></p>
+    <label for="id" id="lid"></label>
+    <input type="text" id="id" placeholder="PS-XXXX" spellcheck="false" required>
+    <label for="pass" id="lpass"></label>
+    <input type="password" id="pass" spellcheck="false" required>
+    <label class="check"><input type="checkbox" id="tv"> <span id="ltv"></span></label>
+    <label class="check"><input type="checkbox" id="keep" checked> <span id="lkeep"></span></label>
+    <button id="go" type="submit"></button>
+    <div class="msg" id="msg"></div>
+  </form>
+  <script>
+    (() => {
+      // A página só descobre o link de hoje do pit wall: o PitSense avisa num canal do ntfy.sh (achado pelo ID),
+      // trancado com a senha. Nada é enviado daqui; ID e senha ficam só neste aparelho (se "lembrar" estiver marcado).
+      const TXT = {
+        pt: { sub: 'Digite o ID da sessão e a senha que aparecem no PitSense do piloto.', id: 'ID DA SESSÃO', pass: 'SENHA', tv: 'Abrir na página 4 · TV',
+          keep: 'Lembrar neste aparelho', go: 'ENTRAR', wait: 'Procurando o pit wall…', none: 'Não achei esse ID. Confira o ID e se o PitSense do piloto está aberto com "Também pela internet" ligado.',
+          bad: 'Senha errada para esse ID.', net: 'Sem internet ou o serviço de aviso não respondeu. Tente de novo.', old: 'Achei, mas o link é antigo: o PitSense do piloto pode estar fechado.' },
+        en: { sub: "Type the session ID and password shown in the driver's PitSense.", id: 'SESSION ID', pass: 'PASSWORD', tv: 'Open on page 4 · TV',
+          keep: 'Remember on this device', go: 'ENTER', wait: 'Looking for the pit wall…', none: 'ID not found. Check the ID and that the driver\'s PitSense is open with "Also over the internet" on.',
+          bad: 'Wrong password for this ID.', net: 'No internet, or the relay did not answer. Try again.', old: 'Found it, but the link is old: the driver\'s PitSense may be closed.' },
+        es: { sub: 'Escribe el ID de la sesión y la contraseña que aparecen en el PitSense del piloto.', id: 'ID DE LA SESIÓN', pass: 'CONTRASEÑA', tv: 'Abrir en la página 4 · TV',
+          keep: 'Recordar en este aparato', go: 'ENTRAR', wait: 'Buscando el pit wall…', none: 'No encontré ese ID. Revisa el ID y que el PitSense del piloto esté abierto con "También por internet" activado.',
+          bad: 'Contraseña incorrecta para ese ID.', net: 'Sin internet o el servicio de aviso no respondió. Inténtalo de nuevo.', old: 'Lo encontré, pero el enlace es antiguo: el PitSense del piloto puede estar cerrado.' },
+      };
+      const lang = (navigator.language || 'pt').slice(0, 2);
+      const t = TXT[lang] || TXT.en;
+      const $ = (id) => document.getElementById(id);
+      $('sub').textContent = t.sub; $('lid').textContent = t.id; $('lpass').textContent = t.pass;
+      $('ltv').textContent = t.tv; $('lkeep').textContent = t.keep; $('go').textContent = t.go;
+      const say = (text, err) => { $('msg').textContent = text; $('msg').className = err ? 'msg err' : 'msg'; };
+
+      const enc = new TextEncoder();
+      const b64 = (s) => Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+      const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');
+      async function topic(id) { // o mesmo cálculo do PitSense (LinkRelay.Topic)
+        return 'pitsense-' + hex(await crypto.subtle.digest('SHA-256', enc.encode('pitsense-relay|' + id))).slice(0, 20);
+      }
+      async function legacyTopic(id) { // canal da época do RacePro (LinkRelay.LegacyTopic): o piloto que ainda está no 0.14.5 só avisa nele
+        return 'racepro-' + hex(await crypto.subtle.digest('SHA-256', enc.encode('racepro-relay|RP-' + id.slice(3)))).slice(0, 20);
+      }
+      async function open(box, pass) { // o mesmo do LinkRelay.Seal: PBKDF2-SHA256 150 mil voltas + AES-GCM
+        const base = await crypto.subtle.importKey('raw', enc.encode(pass), 'PBKDF2', false, ['deriveKey']);
+        const key = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64(box.s), iterations: 150000, hash: 'SHA-256' },
+          base, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+        const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b64(box.i) }, key, b64(box.d));
+        return JSON.parse(new TextDecoder().decode(plain));
+      }
+
+      // "racepro-relay": o que foi lembrado quando o app ainda se chamava RacePro (o ID era RP-XXXX).
+      const saved = JSON.parse(localStorage.getItem('pitsense-relay') || localStorage.getItem('racepro-relay') || 'null');
+      // O mesmo do SessionDiscovery.NormalizeId: "ps 7k3m", "7K3M" e o antigo "RP-7K3M" viram "PS-7K3M".
+      const normId = (v) => { let s = v.toUpperCase().replace(/[^A-Z0-9]/g, ''); if (s.length > 4 && /^(PS|RP)/.test(s)) s = s.slice(2); return s ? 'PS-' + s : ''; };
+      if (saved) { $('id').value = normId(saved.id || ''); $('pass').value = saved.pass; $('tv').checked = !!saved.tv; }
+
+      // Link de convite do PitSense: "#i=ID&k=CHAVE" entra sozinho, sem guardar nada por cima do que já estava lembrado.
+      const invite = new URLSearchParams(location.hash.slice(1));
+      const invited = !!(invite.get('i') && invite.get('k'));
+      if (invited) {
+        history.replaceState(null, '', location.pathname);
+        $('id').value = normId(invite.get('i')); $('pass').value = invite.get('k'); $('tv').checked = false;
+      }
+
+      async function enter() {
+        const id = normId($('id').value), pass = $('pass').value.trim().toUpperCase();
+        if (!id || !pass) return;
+        $('go').disabled = true; say(t.wait);
+        try {
+          const read = async (tp) => (await (await fetch(`https://ntfy.sh/${tp}/json?poll=1&since=12h`)).text())
+            .split('\n').filter(Boolean).map((l) => JSON.parse(l)).filter((m) => m.event === 'message')
+            .map((m) => { try { return JSON.parse(m.message); } catch { return null; } }).filter((b) => b && b.v === 1);
+          let boxes;
+          try {
+            boxes = await read(await topic(id));
+            if (!boxes.length) boxes = await read(await legacyTopic(id));
+          } catch { say(t.net, true); return; }
+          if (!boxes.length) { say(t.none, true); return; }
+          let info = null;
+          for (const box of boxes.reverse()) { try { info = await open(box, pass); break; } catch { /* outra senha */ } }
+          if (!info || !/^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(info.url)) { say(t.bad, true); return; }
+          if (invited) { /* o convite vence: não guarda */ }
+          else if ($('keep').checked) localStorage.setItem('pitsense-relay', JSON.stringify({ id, pass, tv: $('tv').checked }));
+          else localStorage.removeItem('pitsense-relay');
+          if (!invited) localStorage.removeItem('racepro-relay'); // já passou para o nome novo
+          if (Date.now() / 1000 - info.t > 13 * 3600) say(t.old);
+          const go = $('tv').checked ? '&go=tv' : '';
+          location.href = `${info.url}/entrar.html#p=${encodeURIComponent(pass)}${go}`;
+        } finally { $('go').disabled = false; }
+      }
+      $('form').addEventListener('submit', (e) => { e.preventDefault(); enter(); });
+      // Já lembrado (TV): entra sozinho. "?trocar" na página mostra o formulário sem entrar.
+      if (invited || saved && !new URLSearchParams(location.search).has('trocar')) enter();
+      else $('id').focus();
+    })();
+  </script>
+</body>
+</html>
