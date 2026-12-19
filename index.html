@@ -97,6 +97,13 @@ ul.pts b{color:var(--txt)}
 .card .go{display:inline-block;margin-top:12px;color:var(--acc);font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.8px}
 .card .num{font-size:40px;font-weight:700;color:var(--acc);line-height:1;margin-bottom:6px}
 .card ul.pts li{font-size:14px;margin:7px 0}
+.card .price{font-family:Bahnschrift,"Segoe UI",system-ui,sans-serif;font-size:34px;font-weight:700;color:var(--txt);line-height:1.1;margin-top:10px}
+.card.best{border-color:var(--acc)}
+.card.best h3::after{content:"Mais vantajoso";margin-left:10px;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--acc);vertical-align:middle}
+.plans-all{color:var(--mut);font-size:14px;margin-top:16px;text-align:center}
+.testers{margin-top:28px;border-color:var(--acc);background:var(--accbg)}
+.testers p{color:var(--soft)}
+.testers .btns{margin-top:16px}
 
 /* filtros e catálogo */
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px;position:sticky;top:110px;z-index:5;background:var(--bg);padding:12px 0}
@@ -440,36 +447,36 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
       <h1>Uma pessoa de verdade <em>no seu rádio</em></h1>
       <p class="lead">Chame um amigo ou o engenheiro da equipe. Ele acompanha a sua corrida de outro PC, do celular ou do navegador, fala com você por voz e manda o plano de box, mesmo em outra casa.</p>
     </div>
-    <div data-shot="real-tela|Menu ENGENHEIRO: SOU PILOTO e SOU ENGENHEIRO"></div>
+    <div data-shot="real-tela|COMPARTILHAR › RECEBER: cole o código do piloto"></div>
   </div></div>
 
   <section class="alt"><div class="wrap center">
     <span class="tag">Como funciona</span>
-    <h2>Quem compartilha <em>pilota</em>. Quem entra é <em>engenheiro</em>.</h2>
+    <h2>Quem envia <em>pilota</em>. Quem recebe é <em>engenheiro</em>.</h2>
     <div class="flow" style="text-align:center">
-      <div class="node hl"><div class="ic">🏎️</div><h3>Piloto</h3><p>PitSense no PC com o ACC. Compartilha a sessão.</p></div>
+      <div class="node hl"><div class="ic">🏎️</div><h3>Piloto</h3><p>PitSense no PC com o ACC. Passa o código em COMPARTILHAR › ENVIAR.</p></div>
       <div class="links">
         <div class="lnk"><span>dados da corrida ao vivo</span></div>
         <div class="lnk back"><span>voz pelo rádio</span></div>
         <div class="lnk back"><span>mensagens e plano de box</span></div>
         <div class="lnk"><span>aceito / recuso / respostas</span></div>
       </div>
-      <div class="node"><div class="ic">🎧</div><h3>Engenheiro</h3><p>Outro PitSense, o navegador ou o celular. Em casa ou pela internet.</p></div>
+      <div class="node"><div class="ic">🎧</div><h3>Engenheiro</h3><p>Outro PitSense (COMPARTILHAR › RECEBER), o navegador ou o celular. Em casa ou pela internet.</p></div>
     </div>
   </div></section>
 
   <section><div class="wrap">
     <div class="split">
-      <div class="media"><div data-shot="real-compartilhar|PIT WALL › COMPARTILHAR: ID, senha e links por pessoa"></div></div>
+      <div class="media"><div data-shot="real-compartilhar|COMPARTILHAR › ENVIAR: um código só e convites por pessoa"></div></div>
       <div>
         <span class="tag">Compartilhar</span>
-        <h2>Um link <em>para cada pessoa</em></h2>
-        <p class="lead">Na rede de casa é direto. Pela internet, o PitSense abre o caminho sozinho, sem mexer no roteador.</p>
+        <h2>Um código só, <em>e a equipe entra</em></h2>
+        <p class="lead">Mande um código como 7K3M-QF8T2A, ou o link pronto. Na rede de casa é direto. Pela internet, o PitSense abre o caminho sozinho, sem mexer no roteador.</p>
         <ul class="pts">
-          <li><b>ID e senha</b> da sessão para a equipe.</li>
-          <li><b>Links por pessoa</b>, com nome e prazo (12 horas a 30 dias).</li>
-          <li><b>Cancelar</b> um link fecha o acesso na hora.</li>
-          <li><b>Veja quem está conectado</b> em cada momento.</li>
+          <li><b>Copiar código ou link</b> com um clique, em COMPARTILHAR › ENVIAR.</li>
+          <li><b>Convites por pessoa</b>, cada um com nome, prazo (12 horas a 30 dias) e código próprio.</li>
+          <li><b>Novo código</b> ou cancelar um convite fecha o acesso na hora.</li>
+          <li><b>Recebendo:</b> uma bolinha no topo (verde, amarela ou vermelha) mostra o PC do piloto, e o pit wall mostra só os dados dele.</li>
         </ul>
       </div>
     </div>
@@ -768,9 +775,18 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
     <div data-shot="baixar-licenca|Tela de pedido de licença"></div>
   </div></div>
   <section class="alt"><div class="wrap">
-    <div class="grid2">
-      <div class="card"><h3>Teste de 14 dias</h3><p>Grátis</p><ul class="pts"><li>Todas as funções liberadas</li><li>Os 14 dias contam a partir da primeira sessão no ACC</li><li>Sem cadastro</li></ul></div>
-      <div class="card" style="border-color:var(--acc)"><h3>Licença PitSense</h3><p>Preço a definir</p><ul class="pts"><li>Uma licença por PC</li><li>Pedido e ativação pela nuvem</li><li>Atualizações incluídas</li><li>Contato a definir</li></ul></div>
+    <div class="grid4">
+      <div class="card"><h3>Teste de 14 dias</h3><div class="price">Grátis</div><ul class="pts"><li>Todas as funções liberadas</li><li>Os 14 dias contam a partir da primeira sessão no ACC</li><li>Sem cadastro</li></ul></div>
+      <div class="card"><h3>Mensal</h3><div class="price">R$ 14,99</div><p>por mês</p></div>
+      <div class="card"><h3>Trimestral</h3><div class="price">R$ 29,99</div><p>a cada 3 meses, cerca de R$ 10,00 por mês</p></div>
+      <div class="card best"><h3>Anual</h3><div class="price">R$ 79,99</div><p>por ano, cerca de R$ 6,67 por mês</p></div>
+    </div>
+    <p class="plans-all">Em todos os planos: uma licença por PC, todas as funções, pedido e ativação pela nuvem, atualizações incluídas.</p>
+    <div class="card testers" id="testadores">
+      <h3>Estamos recrutando testadores</h3>
+      <p>Neste momento, quem ajudar com feedback ganha a licença de graça. Use o PitSense nas suas corridas e conte o que funcionou, o que deu problema e o que falta.</p>
+      <p>Contato: <b>vicente.eduardofelipe@outlook.com</b>, o mesmo de Configurações › Contato no app.</p>
+      <div class="btns"><a class="btn pri" href="mailto:vicente.eduardofelipe@outlook.com?subject=Quero%20ser%20testador%20do%20PitSense">Quero ser testador</a></div>
     </div>
   </div></section>
   <section><div class="wrap center">
@@ -779,13 +795,14 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
     <div class="faq" id="faq">
       <details><summary>O PitSense funciona com outros jogos?</summary><p>Não. Ele é feito só para o Assetto Corsa Competizione, para ser completo nesse jogo.</p></details>
       <details><summary>Preciso de internet para o engenheiro virtual falar?</summary><p>Não. As vozes rodam no seu PC. A internet só é usada para baixar a voz uma vez e para o pit wall fora de casa.</p></details>
-      <details><summary>O engenheiro real precisa instalar o PitSense?</summary><p>Não. Ele pode entrar pelo navegador com o link que você mandar. Com o PitSense instalado, ele usa os próprios perfis do pit wall.</p></details>
+      <details><summary>O engenheiro real precisa instalar o PitSense?</summary><p>Não. Ele pode entrar pelo navegador com o link ou o código que você mandar. Com o PitSense instalado, ele usa os próprios perfis do pit wall.</p></details>
       <details><summary>Funciona com o engenheiro em outra casa?</summary><p>Sim. O compartilhamento pela internet não precisa de configuração no roteador.</p></details>
       <details><summary>Funciona com triple screen e 4K?</summary><p>Sim. Há layouts prontos para 1 tela Full HD, 3 telas e 4K.</p></details>
       <details><summary>Como o PitSense mexe no MFD do ACC?</summary><p>Ele usa as mesmas teclas que você usaria e confere o resultado nos dados do jogo.</p></details>
       <details><summary>Funciona com Stream Deck?</summary><p>Sim. Em Configurações › Geral › Iniciar e fechar, o PitSense instala um plugin para o Stream Deck da Elgato. Cada tecla faz uma ação dos botões do celular, como box, macros e mensagens do rádio.</p></details>
       <details><summary>Dá para testar sem abrir o ACC?</summary><p>Sim. O modo demonstração simula uma corrida, e uma captura do ACC toca de novo uma sessão gravada como se o jogo estivesse ao vivo.</p></details>
       <details><summary>Quanto tempo dura o teste?</summary><p>14 dias, com tudo liberado, num PC que nunca teve licença. A contagem começa na primeira sessão no ACC, e não na instalação: dá para instalar, montar os overlays e configurar o engenheiro antes. O app avisa quando faltam 3 dias.</p></details>
+      <details><summary>Como ganho a licença de graça?</summary><p>Estamos recrutando testadores: quem ajudar com feedback ganha a licença. Escreva para vicente.eduardofelipe@outlook.com, o mesmo contato de Configurações › Contato no app.</p></details>
       <details><summary>Posso usar em mais de um PC?</summary><p>Cada licença vale para um PC. Peça outra pelo app para o segundo PC.</p></details>
     </div>
   </div></section>
@@ -797,7 +814,7 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
   <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">O engenheiro de corrida completo para o ACC.</p></div>
   <div><h4>Funções</h4><a data-go="overlays">Overlays</a><a data-go="virtual">Engenheiro virtual</a><a data-go="real">Engenheiro real</a><a data-go="pitwall">Pit wall</a><a data-go="inicio" data-to="mais">E mais</a></div>
   <div><h4>Depois da corrida</h4><a data-go="historico">Histórico</a><a data-go="analise">Análise</a><a data-go="estrategia">Estratégia</a></div>
-  <div><h4>Começar</h4><a data-go="baixar">Baixar</a><a data-go="baixar">Licença</a><a data-go="baixar" data-to="faq">Dúvidas</a></div>
+  <div><h4>Começar</h4><a data-go="baixar">Baixar</a><a data-go="baixar">Licença</a><a data-go="baixar" data-to="faq">Dúvidas</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contato</a></div>
 </div></footer>
 
 <div class="modal" id="modal"><div class="box">
