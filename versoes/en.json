@@ -2,6 +2,14 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.16.1",
+   "d": "2026-12-19",
+   "n": [
+    "New tour (Settings › SEE THE TOUR AGAIN): it goes through every menu and submenu, from PREPARE to Settings, in 54 steps (43 in simple mode). Each step opens its own menu, so you can go back from anywhere.",
+    "Fixed: \"Could not read ACC's controls.json\" when reading or creating the car keys. ACC started saving this file in another format; PitSense now reads both and saves in the game's format."
+   ]
+  },
+  {
    "v": "0.16.0",
    "d": "2026-12-19",
    "n": [

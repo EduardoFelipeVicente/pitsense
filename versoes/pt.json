@@ -2,6 +2,14 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.16.1",
+   "d": "2026-12-19",
+   "n": [
+    "Tour novo (Configurações › VER O TOUR DE NOVO): passa por todos os menus e submenus, do PREPARAR às Configurações, em 54 passos (43 no modo simples). Cada passo abre o próprio menu, então dá para voltar de qualquer ponto.",
+    "Corrigido: \"Não consegui ler o controls.json do ACC\" ao ler ou criar as teclas do carro. O ACC passou a gravar esse arquivo em outro formato; agora o PitSense lê os dois e grava no mesmo formato do jogo."
+   ]
+  },
+  {
    "v": "0.16.0",
    "d": "2026-12-19",
    "n": [
