@@ -2,6 +2,13 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.16.2",
+   "d": "2026-12-20",
+   "n": [
+    "Fixed: wheel buttons (like the G29 square) were not recognized when setting the talk, summary, repeat, accept or refuse button. With the new Logitech G HUB driver, Windows started showing the wheel with no buttons through the old path; PitSense now also reads it through the new path, including the D-pad, even with ACC in focus."
+   ]
+  },
+  {
    "v": "0.16.1",
    "d": "2026-12-19",
    "n": [

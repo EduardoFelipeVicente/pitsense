@@ -2,6 +2,13 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.16.2",
+   "d": "2026-12-20",
+   "n": [
+    "Corregido: los botones del volante (como el cuadrado del G29) no se reconocían al definir el botón de hablar, de resumen, de repetir, de aceptar o de rechazar. Con el driver nuevo de Logitech G HUB, Windows empezó a mostrar el volante sin botones por el camino antiguo; ahora PitSense también lo lee por el camino nuevo, incluida la cruceta, incluso con ACC en foco."
+   ]
+  },
+  {
    "v": "0.16.1",
    "d": "2026-12-19",
    "n": [
