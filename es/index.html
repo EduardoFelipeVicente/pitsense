@@ -322,7 +322,8 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
       <div class="card"><div data-shot="mais-captura|Telemetría › Capturas de ACC"></div><h3>Captura de ACC</h3><p>Graba todo lo que envía ACC, un archivo por sesión, y lo reproduce como si el juego estuviera en vivo. Puedes probar overlays, radio y pit wall sin abrir el juego. Ocupa pocos MB por minuto.</p></div>
       <div class="card"><div data-shot="mais-levar|Ajustes › General › Llevar a otro PC"></div><h3>Llevar a otro PC</h3><p>Un archivo .pitsense con ajustes, overlays, circuitos aprendidos, vueltas de referencia y perfiles del pit wall. Las contraseñas y el enlace de Discord se quedan en el PC de origen.</p></div>
       <div class="card"><div data-shot="mais-demo|Ajustes › General › Modo demostración"></div><h3>Demostración y tour</h3><p>Una carrera simulada para montar y probar los overlays sin el juego. Cuando abres ACC, la demostración se cierra sola. El tour vuelve a mostrar cada parte de la app, paso a paso.</p></div>
-      <div class="card"><div data-shot="mais-desempenho|Ajustes › Rendimiento"></div><h3>Rendimiento</h3><p>Memoria, CPU, disco y red que usa PitSense, en gráficos que se actualizan cada 10 segundos. Un archivo por día para abrir en Excel; los de más de 7 días se borran.</p></div>
+      <div class="card"><div data-shot="mais-desempenho|Diagnóstico PC › Rendimiento"></div><h3>Rendimiento</h3><p>Memoria, CPU, disco y red que usa PitSense, en gráficos que se actualizan cada 10 segundos. Un archivo por día para abrir en Excel; los de más de 7 días se borran.</p></div>
+      <div class="card"><div data-shot="mais-historico-pc|Diagnóstico PC › Historial del PC"></div><h3>Historial del PC</h3><p>Cada sesión en ACC guardada con tarjeta gráfica, procesador y memoria, vuelta a vuelta, y lo que salió de lo normal. Copia el texto listo para una IA o guarda la hoja de cálculo. Queda solo en tu PC.</p></div>
     </div>
   </div></section>
 
@@ -344,7 +345,7 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
       <span class="tag">Overlays</span>
       <h1>Monta tu pantalla, <em>a tu manera</em></h1>
       <p class="lead">Ventanas transparentes sobre el juego. Cada una tiene sus propias opciones y una vista previa en vivo antes de salir a pista.</p>
-      <div class="facts"><div><b id="ovCount">31</b><span>overlays</span></div><div><b>3</b><span>diseños listos</span></div><div><b>4</b><span>versiones simples</span></div></div>
+      <div class="facts"><div><b id="ovCount">33</b><span>overlays</span></div><div><b>3</b><span>diseños listos</span></div><div><b>5</b><span>versiones simples</span></div></div>
     </div>
     <div data-shot="overlays-tela|Pantalla OVERLAYS de la app con la vista previa en vivo"></div>
   </div></div>
@@ -886,7 +887,7 @@ const TABS=[
  ["historico",_("Historial"),_("Cada carrera guardada")],["analise",_("Análisis"),_("Dónde está tu tiempo")],["celular",_("Móvil"),_("Bolsillo y muñeca")],["versoes",_("Novedades"),_("Cada versión, con la fecha")],["baixar",_("Descargar"),_("14 días gratis y licencia")]];
 
 /* ---------- overlays (nomes e descrições do app) ---------- */
-const OV_CATS=[["pos",_("Posiciones")],["tempo",_("Tiempos")],["carro",_("Coche")],["trafego",_("Tráfico")],["pista",_("Pista")],["eng",_("Ingeniero y piloto")]];
+const OV_CATS=[["pos",_("Posiciones")],["tempo",_("Tiempos")],["carro",_("Coche")],["trafego",_("Tráfico")],["pista",_("Pista")],["eng",_("Ingeniero y piloto")],["pc",_("Ordenador")]];
 const OV=[
  ["relative","pos",_("Relativos"),_("Quién está cerca de ti en pista, delante y detrás, sin importar la posición en carrera."),[_("Diferencia en segundos con cada coche"),_("Color de la clase en carreras multiclase"),_("Ideal para saber con quién peleas de verdad")]],
  ["relativesimple","pos",_("Relativos simples"),_("Solo posición, nombre y distancia de quien está cerca de ti en pista, en letras grandes."),[_("Lectura rápida, sin apartar la vista de la pista"),_("Bueno para pantallas pequeñas y VR")],1],
@@ -919,6 +920,8 @@ const OV=[
  ["events","pista",_("Feed de eventos"),_("Accidentes, penalizaciones y vueltas rápidas de la sesión, el más nuevo arriba, con filtros por clase y por coches cercanos."),[_("Filtro por clase"),_("Solo los coches cerca de ti")]],
  ["radio","eng",_("Radio del ingeniero"),_("Mensajes que el ingeniero envía desde el pit wall, también dichos con voz de radio."),[_("Texto de lo que dijo el ingeniero"),_("Mensajes del ingeniero real")]],
  ["heartrate","eng",_("Pulsaciones"),_("Tus pulsaciones desde el reloj (PitSense Watch), con media, mínimo, máximo y gráfico de los últimos minutos."),[_("Gráfico de los últimos minutos"),_("Media, mínimo y máximo")]],
+ ["pcsimple","pc",_("PC simple"),_("Lo básico de tu ordenador en una franja pequeña: FPS, tarjeta gráfica, procesador y memoria."),[_("En línea o en columna"),_("Se pone amarillo o rojo cerca del límite")],1],
+ ["pcfull","pc",_("PC completo"),_("Cada dato de tu ordenador con gráfico y los números actual, mínimo, medio y máximo. Tú eliges cuáles aparecen."),[_("Hasta 13 datos, cada uno con su gráfico"),_("Temperatura, energía, uso y memoria"),_("Los FPS y la temperatura del procesador usan un medidor opcional")]],
 ];
 
 /* ---------- cards do pit wall ---------- */

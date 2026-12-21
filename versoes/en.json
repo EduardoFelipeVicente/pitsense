@@ -2,6 +2,18 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.17.0",
+   "d": "2026-12-21",
+   "n": [
+    "New PC DIAGNOSTICS menu: it brings together DIAGNOSTICS and PERFORMANCE, moved out of Settings, and adds PC HISTORY.",
+    "PC HISTORY: every ACC session is saved with the graphics card, processor and memory, one reading per second and lap by lap. It shows what was unusual and whether the recording stopped suddenly. COPY FOR AI builds the text to paste into ChatGPT, Gemini or Claude; SAVE SPREADSHEET saves the file. Everything stays on your PC.",
+    "New Simple PC overlay: FPS, graphics card, processor and memory in a small strip, in a line or in a column.",
+    "New Full PC overlay: up to 13 readings, each with a chart and the current, minimum, average and maximum numbers. You turn each reading, and its chart, on or off.",
+    "Both PC overlays use the full width and height you choose when resizing.",
+    "Optional sensor for FPS and processor temperature: a small program you turn on in PC HISTORY. Windows asks for administrator permission once. The processor temperature also needs PawnIO, a free driver from another project. Without the sensor, everything else works the same."
+   ]
+  },
+  {
    "v": "0.16.2",
    "d": "2026-12-20",
    "n": [

@@ -322,7 +322,8 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
       <div class="card"><div data-shot="mais-captura|Telemetry › ACC captures"></div><h3>ACC capture</h3><p>Records everything ACC sends, one file per session, and plays it back as if the game were live. Test overlays, radio and pit wall without opening the game. Takes only a few MB per minute.</p></div>
       <div class="card"><div data-shot="mais-levar|Settings › General › Move to another PC"></div><h3>Move to another PC</h3><p>One .pitsense file with settings, overlays, learned tracks, reference laps and pit wall profiles. Passwords and the Discord link stay on the original PC.</p></div>
       <div class="card"><div data-shot="mais-demo|Settings › General › Demo mode"></div><h3>Demo and tour</h3><p>A simulated race to build and test your overlays without the game. When ACC opens, the demo turns itself off. The tour walks you through each part of the app again, step by step.</p></div>
-      <div class="card"><div data-shot="mais-desempenho|Settings › Performance"></div><h3>Performance</h3><p>Memory, CPU, disk and network used by PitSense, in charts updated every 10 seconds. One file per day to open in Excel; files older than 7 days are deleted.</p></div>
+      <div class="card"><div data-shot="mais-desempenho|PC diagnostics › Performance"></div><h3>Performance</h3><p>Memory, CPU, disk and network used by PitSense, in charts updated every 10 seconds. One file per day to open in Excel; files older than 7 days are deleted.</p></div>
+      <div class="card"><div data-shot="mais-historico-pc|PC diagnostics › PC history"></div><h3>PC history</h3><p>Every ACC session saved with graphics card, processor and memory, lap by lap, plus anything unusual. Copy the ready-made text for an AI or save the spreadsheet. It stays on your PC.</p></div>
     </div>
   </div></section>
 
@@ -344,7 +345,7 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
       <span class="tag">Overlays</span>
       <h1>Build your screen, <em>your way</em></h1>
       <p class="lead">Transparent windows on top of the game. Each one has its own options and a live preview before you hit the track.</p>
-      <div class="facts"><div><b id="ovCount">31</b><span>overlays</span></div><div><b>3</b><span>ready-made layouts</span></div><div><b>4</b><span>simple versions</span></div></div>
+      <div class="facts"><div><b id="ovCount">33</b><span>overlays</span></div><div><b>3</b><span>ready-made layouts</span></div><div><b>5</b><span>simple versions</span></div></div>
     </div>
     <div data-shot="overlays-tela|The app's OVERLAYS screen with the live preview"></div>
   </div></div>
@@ -886,7 +887,7 @@ const TABS=[
  ["historico",_("History"),_("Every race saved")],["analise",_("Analysis"),_("Where your time goes")],["celular",_("Phone"),_("Pocket and wrist")],["versoes",_("What's new"),_("Every version, with its date")],["baixar",_("Download"),_("14 days free and license")]];
 
 /* ---------- overlays (nomes e descrições do app) ---------- */
-const OV_CATS=[["pos",_("Positions")],["tempo",_("Times")],["carro",_("Car")],["trafego",_("Traffic")],["pista",_("Track")],["eng",_("Engineer and driver")]];
+const OV_CATS=[["pos",_("Positions")],["tempo",_("Times")],["carro",_("Car")],["trafego",_("Traffic")],["pista",_("Track")],["eng",_("Engineer and driver")],["pc",_("Computer")]];
 const OV=[
  ["relative","pos",_("Relative"),_("Who is near you on track, ahead and behind, regardless of race position."),[_("Gap in seconds to each car"),_("Class color in multiclass races"),_("Great for knowing who you're really fighting")]],
  ["relativesimple","pos",_("Simple relative"),_("Just position, name and gap of the cars near you on track, in large type."),[_("Quick to read, without taking your eyes off the track"),_("Good for small screens and VR")],1],
@@ -919,6 +920,8 @@ const OV=[
  ["events","pista",_("Event feed"),_("Session accidents, penalties and fastest laps, newest on top, with class and nearby-car filters."),[_("Filter by class"),_("Only the cars near you")]],
  ["radio","eng",_("Engineer radio"),_("Messages your engineer sends from the pit wall, also spoken with a radio voice."),[_("Text of what the engineer said"),_("Messages from the real engineer")]],
  ["heartrate","eng",_("Heart rate"),_("Your heart rate from the watch (PitSense Watch), with average, min, max and a chart of the last minutes."),[_("Chart of the last minutes"),_("Average, min and max")]],
+ ["pcsimple","pc",_("Simple PC"),_("The basics of your computer in a small strip: FPS, graphics card, processor and memory."),[_("In a line or in a column"),_("Turns yellow or red near the limit")],1],
+ ["pcfull","pc",_("Full PC"),_("Each reading of your computer with a chart and the current, minimum, average and maximum numbers. You choose which ones appear."),[_("Up to 13 readings, each with its own chart"),_("Temperature, power, usage and memory"),_("FPS and processor temperature use an optional sensor")]],
 ];
 
 /* ---------- cards do pit wall ---------- */

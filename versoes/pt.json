@@ -2,6 +2,18 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.17.0",
+   "d": "2026-12-21",
+   "n": [
+    "Menu novo DIAGNÓSTICO PC: reúne o DIAGNÓSTICO e o DESEMPENHO, que saíram das Configurações, e traz o HISTÓRICO DO PC.",
+    "HISTÓRICO DO PC: cada sessão no ACC fica guardada com a placa de vídeo, o processador e a memória, uma leitura por segundo e volta a volta. Mostra o que saiu do normal e se a gravação parou de repente. COPIAR PARA IA monta o texto para colar no ChatGPT, Gemini ou Claude; SALVAR PLANILHA guarda o arquivo. Tudo fica só no seu PC.",
+    "Overlay novo PC simples: FPS, placa de vídeo, processador e memória numa faixa pequena, em linha ou em coluna.",
+    "Overlay novo PC completo: até 13 dados, cada um com gráfico e os números atual, mínimo, médio e máximo. Você liga e desliga cada dado, e o gráfico de cada um.",
+    "Os dois overlays de PC usam toda a largura e a altura que você escolher ao redimensionar.",
+    "Medidor opcional para o FPS e a temperatura do processador: um programa pequeno que você ativa em HISTÓRICO DO PC. O Windows pede permissão de administrador uma vez. A temperatura do processador precisa também do PawnIO, um driver gratuito de outro projeto. Sem o medidor, o resto funciona igual."
+   ]
+  },
+  {
    "v": "0.16.2",
    "d": "2026-12-20",
    "n": [
