@@ -2,6 +2,28 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.18.1",
+   "d": "2026-12-22",
+   "n": [
+    "OVERLAYS › SETTINGS: new page with everything that applies to all overlays. Set it once: text outline, colors, color-blind mode, font size, corners and resolution. The THEME tab is gone from each overlay's window, and the color-blind mode moved here from the app Settings.",
+    "Text outline on overlays: numbers and letters get an outline, so you can read them right over the game. It turns on by itself in overlays with a panel background below 50%. You can choose the thickness and the color, keep it always on or turn it off.",
+    "PLAYER: fixed the stuttering in long recordings, mainly when the car stood still on track for a long time. Playback now follows the monitor's refresh.",
+    "Long recordings with the car standing still open much faster, in the player and in the report."
+   ]
+  },
+  {
+   "v": "0.18.0",
+   "d": "2026-12-21",
+   "n": [
+    "PC HISTORY › LIVE: see FPS, processor, graphics card and memory right now, with a chart of the last 10 minutes. The cards are in groups, and you turn each one on or off. The dashed line is the average, and moving the mouse over the chart shows the value and the time.",
+    "PC data is now recorded together with the race, one reading per second. You can turn it off in RECORDINGS. Old recordings still open, without this data.",
+    "REPORT: choose between ALL, RACE or PC. The choice also applies to COPY FOR AI and SAVE TEXT.",
+    "PLAYER: the SHOW button chooses what appears, including the PC data at the same point of the race, with a comparison between two laps.",
+    "PIT WALL: new PC card, with the data of the driver's computer and FPS and temperature charts. Add it to one of your profiles.",
+    "Phone: new DASHBOARD items with FPS, graphics card, processor and memory. Needs PitSense 0.7.1 on Android."
+   ]
+  },
+  {
    "v": "0.17.0",
    "d": "2026-12-21",
    "n": [
@@ -919,6 +941,14 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.7.1",
+   "d": "2026-12-21",
+   "n": [
+    "DASHBOARD: new items with the computer's data: FPS, GRAPHICS CARD, PROCESSOR, RAM · VIRTUAL and a PC block with everything together. The number changes color when it is out of the normal range.",
+    "Needs PitSense 0.18.0 or newer on the PC. That is where you add the items to the phone's dashboard."
+   ]
+  },
   {
    "v": "0.7.0",
    "d": "2026-12-19",

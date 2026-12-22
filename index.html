@@ -321,6 +321,7 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
       <div class="card"><div data-shot="mais-levar|Configurações › Geral › Levar para outro PC"></div><h3>Levar para outro PC</h3><p>Um arquivo .pitsense com configurações, overlays, pistas aprendidas, voltas de referência e perfis do pit wall. Senhas e o link do Discord ficam no PC de origem.</p></div>
       <div class="card"><div data-shot="mais-demo|Configurações › Geral › Modo demonstração"></div><h3>Demonstração e tour</h3><p>Uma corrida simulada para montar e testar os overlays sem o jogo. Quando o ACC abre, a demonstração sai sozinha. O tour mostra de novo cada parte do app, passo a passo.</p></div>
       <div class="card"><div data-shot="mais-desempenho|Diagnóstico PC › Desempenho"></div><h3>Desempenho</h3><p>Memória, CPU, disco e rede usados pelo PitSense, em gráficos lidos a cada 10 segundos. Um arquivo por dia para abrir no Excel; os de mais de 7 dias são apagados.</p></div>
+      <div class="card"><div data-shot="mais-aovivo-pc|Diagnóstico PC › Histórico do PC › Ao vivo"></div><h3>PC ao vivo</h3><p>FPS, processador, placa de vídeo e memória agora e nos últimos 10 minutos, cada um com o seu gráfico e a linha da média. Os cartões ficam em grupos, e você liga só os que quiser.</p></div>
       <div class="card"><div data-shot="mais-historico-pc|Diagnóstico PC › Histórico do PC"></div><h3>Histórico do PC</h3><p>Cada sessão no ACC guardada com placa de vídeo, processador e memória, volta a volta, e o que saiu do normal. Copie o texto pronto para uma IA ou salve a planilha. Fica só no seu PC.</p></div>
     </div>
   </div></section>
@@ -380,7 +381,21 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
           <li><b>Com carro perto</b> (a menos de 1 segundo).</li>
           <li><b>Na largada</b> e nas duas últimas voltas.</li>
           <li><b>Com bandeira</b> na pista.</li>
-          <li><b>Tema:</b> cor de destaque, cores por classe, cantos, fonte e modo daltônico.</li>
+          <li><b>Por sessão:</b> treino, classificação ou corrida, na pista ou no box.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="split">
+      <div class="media"><div data-shot="overlays-borda|OVERLAYS › CONFIGURAÇÕES: o que vale para todos"></div></div>
+      <div>
+        <span class="tag">Para todos</span>
+        <h2>Dá para ler <em>sobre qualquer pista</em></h2>
+        <p class="lead">Tire o fundo do painel e deixe só os números sobre o jogo. O texto ganha um contorno sozinho e não some no céu, na zebra nem na grama.</p>
+        <ul class="pts">
+          <li><b>Borda no texto</b> automática, sempre ligada ou desligada, com grossura e cor.</li>
+          <li><b>Cor de destaque</b>, cores por classe, cantos e fonte.</li>
+          <li><b>Modo daltônico:</b> azul e âmbar no lugar de verde e vermelho.</li>
+          <li><b>Você configura uma vez</b> e vale para todos os overlays.</li>
         </ul>
       </div>
     </div>
@@ -569,7 +584,7 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
       <span class="tag">Pit wall</span>
       <h1>A equipe inteira <em>vendo a mesma corrida</em></h1>
       <p class="lead">Uma página que abre em outro PC, tablet, celular ou TV. Monte telas com os cards que quiser, do tamanho que quiser.</p>
-      <div class="facts"><div><b id="pwCount">40</b><span>cards</span></div><div><b>11</b><span>grades de tela</span></div><div><b>TV</b><span>modo próprio</span></div></div>
+      <div class="facts"><div><b id="pwCount">41</b><span>cards</span></div><div><b>11</b><span>grades de tela</span></div><div><b>TV</b><span>modo próprio</span></div></div>
     </div>
     <div data-shot="pitwall-tela|Pit wall no navegador com várias telas"></div>
   </div></div>
@@ -667,6 +682,7 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
         <h2>Gravou, <em>está seguro</em></h2>
         <ul class="pts">
           <li><b>Gravação automática</b> de cada sessão.</li>
+          <li><b>Dados do PC junto</b> com a corrida, uma leitura por segundo. Dá para desligar.</li>
           <li><b>Resumo de 5 linhas</b> da última corrida no topo da página.</li>
           <li><b>Estrela e anotação</b> em cada gravação, e o espaço em disco na tela.</li>
           <li><b>Resiste a queda de energia:</b> o que foi gravado não se perde.</li>
@@ -708,7 +724,7 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
   </div></div>
   <section class="alt"><div class="wrap">
     <div class="split">
-      <div class="media"><div data-shot="analise-player|REPRODUTOR: mapa, velocidade, pedais e volante"></div></div>
+      <div class="media"><div data-shot="analise-player|REPRODUTOR: mapa, comparação de voltas e dados do PC"></div></div>
       <div>
         <span class="tag">Reprodutor</span>
         <h2>A volta <em>como um vídeo</em></h2>
@@ -717,6 +733,8 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
           <li><b>Comparação dado a dado</b> com a melhor volta ou a escolhida.</li>
           <li><b>Eventos</b> na hora em que aconteceram.</li>
           <li><b>Câmera lenta</b> para ver a freada em detalhe.</li>
+          <li><b>O PC no mesmo ponto:</b> FPS, temperaturas e memória de duas voltas, lado a lado.</li>
+          <li><b>Botão MOSTRAR</b> para escolher o que aparece na tela.</li>
         </ul>
       </div>
     </div>
@@ -744,6 +762,19 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
           <li><b>Hipótese e sugestão</b> do que mudar.</li>
           <li><b>Treino</b> com uma meta numérica.</li>
           <li><b>Copiar para IA</b> ou salvar o texto.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="split rev">
+      <div class="media"><div data-shot="analise-pc|RELATÓRIO › PC: o computador durante a sessão"></div></div>
+      <div>
+        <span class="tag">O PC na corrida</span>
+        <h2>Travou? <em>Veja em que volta.</em></h2>
+        <p class="lead">Os dados do computador ficam na mesma gravação da corrida. No relatório, escolha ver tudo, só a corrida ou só o PC.</p>
+        <ul class="pts">
+          <li><b>FPS, temperaturas, energia e memória</b>, com média e pior valor.</li>
+          <li><b>Volta a volta</b>, em gráfico.</li>
+          <li><b>O que saiu do normal</b>, com a hora e o ponto da pista.</li>
         </ul>
       </div>
     </div>
@@ -779,11 +810,13 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
     <h2>Painel, pit wall <em>e batimentos</em></h2>
     <div class="devices">
       <div><div class="phone land"><div data-shot="celular-dash|Dashboard (marcha, delta, combustível)|bare"></div></div><div class="dlabel">Dashboard</div></div>
+      <div><div class="phone land"><div data-shot="celular-pc|Dashboard com os dados do PC|bare"></div></div><div class="dlabel">PC no celular</div></div>
       <div><div class="phone land"><div data-shot="celular-pitwall|Pit wall no celular|bare"></div></div><div class="dlabel">Pit wall</div></div>
       <div><div class="watch"><div data-shot="relogio|Batimentos no relógio|bare"></div></div><div class="dlabel">Relógio (Zepp)</div></div>
     </div>
     <div class="grid3" style="text-align:left">
       <div class="card"><h3>Painéis do seu jeito</h3><p>Monte as telas do celular com as informações que quiser, deitado ou em pé.</p></div>
+      <div class="card"><h3>O PC no celular</h3><p>FPS, placa de vídeo, processador e memória no dashboard, para acompanhar o computador sem cobrir o jogo.</p></div>
       <div class="card"><h3>Teclas e macros</h3><p>Botões para luzes, limpador e as funções do PitSense, com aperto longo onde precisa.</p></div>
       <div class="card"><h3>Batimentos do piloto</h3><p>O relógio manda os batimentos para o overlay, o pit wall e o resumo de cada stint.</p></div>
     </div>
@@ -949,6 +982,7 @@ const PW=[
  ["laps","carro",_("Voltas da sessão"),_("Tempos das voltas da sessão.")],
  ["consist","carro",_("Consistência"),_("Desvio, diferença entre melhor e pior, melhor sequência de 5 e gráfico das voltas.")],
  ["heart","carro",_("Batimentos"),_("Batimentos do piloto vindos do relógio, com média, mínimo, máximo e gráfico de 15 minutos.")],
+ ["pc","carro",_("PC do piloto"),_("FPS, placa de vídeo, processador e memória do computador do piloto, com gráficos de FPS e de temperatura.")],
  ["fuel","estr",_("Combustível"),_("Média, voltas restantes, autonomia, necessário até o fim, quanto abastecer e economia para não parar.")],
  ["plan","estr",_("Plano de parada"),_("Combustível, pneus e pressões da próxima parada.")],
  ["timeline","estr",_("Linha do tempo até o fim"),_("Janela de parada, combustível e fim do stint até o fim da prova.")],

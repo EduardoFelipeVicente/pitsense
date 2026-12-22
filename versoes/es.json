@@ -2,6 +2,28 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.18.1",
+   "d": "2026-12-22",
+   "n": [
+    "OVERLAYS › CONFIGURACIÓN: página nueva con lo que vale para todos los overlays. Lo configuras una sola vez: borde del texto, colores, modo daltónico, tamaño de la fuente, esquinas y resolución. La pestaña TEMA ya no está en la ventana de cada overlay, y el modo daltónico salió de los Ajustes de la app.",
+    "Borde del texto en los overlays: los números y las letras tienen un contorno, para leer directamente sobre el juego. Se activa solo en los overlays con el fondo del panel por debajo del 50 %. Puedes elegir el grosor y el color, dejarlo siempre activado o desactivarlo.",
+    "REPRODUCTOR: corregidos los tirones en grabaciones largas, sobre todo cuando el coche estuvo mucho tiempo parado en pista. El movimiento ahora sigue el ritmo del monitor.",
+    "Las grabaciones largas con el coche parado se abren mucho más rápido, en el reproductor y en el informe."
+   ]
+  },
+  {
+   "v": "0.18.0",
+   "d": "2026-12-21",
+   "n": [
+    "HISTORIAL DEL PC › EN VIVO: ve al momento los FPS, el procesador, la tarjeta gráfica y la memoria, con un gráfico de los últimos 10 minutos. Las tarjetas están en grupos, y activas o desactivas cada una. La línea discontinua es la media, y al pasar el ratón por el gráfico ves el valor y la hora.",
+    "Los datos del PC ahora se graban junto con la carrera, una lectura por segundo. Se puede desactivar en GRABACIONES. Las grabaciones antiguas siguen abriéndose, sin estos datos.",
+    "INFORME: elige entre TODO, CARRERA o PC. La elección también vale para COPIAR PARA IA y GUARDAR TEXTO.",
+    "REPRODUCTOR: el botón MOSTRAR elige qué aparece, incluidos los datos del PC en el mismo punto de la carrera, con comparación entre dos vueltas.",
+    "PIT WALL: tarjeta nueva PC, con los datos del ordenador del piloto y gráficos de FPS y de temperatura. Añádela a un perfil tuyo.",
+    "Móvil: elementos nuevos en el DASHBOARD con FPS, tarjeta gráfica, procesador y memoria. Necesita PitSense 0.7.1 en Android."
+   ]
+  },
+  {
    "v": "0.17.0",
    "d": "2026-12-21",
    "n": [
@@ -919,6 +941,14 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.7.1",
+   "d": "2026-12-21",
+   "n": [
+    "DASHBOARD: elementos nuevos con los datos del ordenador: FPS, TARJETA GRÁFICA, PROCESADOR, RAM · VIRTUAL y un bloque PC con todo junto. El número cambia de color cuando sale de lo normal.",
+    "Necesita PitSense 0.18.0 o más nuevo en el PC. Allí añades los elementos al panel del móvil."
+   ]
+  },
   {
    "v": "0.7.0",
    "d": "2026-12-19",
