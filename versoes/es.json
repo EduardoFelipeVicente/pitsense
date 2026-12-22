@@ -2,6 +2,17 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.22.0",
+   "d": "2026-12-22",
+   "n": [
+    "Tour nuevo: al abrirlo eliges el tour rápido (14 pasos), el completo (65 pasos en 15 temas) o solo un tema. Puedes parar a la mitad y seguir después desde donde lo dejaste.",
+    "TOUR DE ESTA PANTALLA, en el pie, o F1: explica la pantalla que está abierta.",
+    "Para verlo todo de nuevo: CONFIGURACIÓN › APLICACIÓN › ABRIR EL TOUR.",
+    "En una ventana estrecha, la barra superior ya no corta el estado de la conexión ni los botones.",
+    "Dos avisos que llevaban a menús antiguos ahora muestran el camino correcto: descargar una voz y cambiar de diseño."
+   ]
+  },
+  {
    "v": "0.21.1",
    "d": "2026-12-22",
    "n": [
@@ -982,6 +993,22 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.0",
+   "d": "2026-12-22",
+   "n": [
+    "La versión de la app aparece arriba, junto al nombre, y en la pantalla de emparejar.",
+    "La pestaña PC ahora es AJUSTES: el emparejamiento, las opciones de este móvil (pantalla encendida, vibración e idioma) y ACERCA DE LA APP, con cómo se usa, novedades, uso de datos y contacto.",
+    "La app avisa cuando sale una versión nueva, muestra qué cambió y abre App Tester para actualizar.",
+    "AJUSTES › Abrir la app en: elige la pestaña de inicio. DASHBOARD y BOTONES entran directamente en pantalla completa cuando el PC responde.",
+    "La pestaña BOTONES muestra tus paneles: toca uno para abrirlo directamente.",
+    "Button box a pantalla completa: para salir, mantén el dedo fuera de los botones 1 segundo. El botón atrás de Android también sale.",
+    "A pantalla completa, los paneles y botones esquivan la cámara frontal.",
+    "DESEMPAREJAR ahora pide confirmación.",
+    "Sin acceso a la cámara, la pantalla del código QR explica qué hacer y abre los permisos de Android.",
+    "Los nombres de los neumáticos siguen el idioma de la app, y un móvil en otra lengua usa inglés."
+   ]
+  },
   {
    "v": "0.7.2",
    "d": "2026-12-22",

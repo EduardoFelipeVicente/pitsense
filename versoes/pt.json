@@ -2,6 +2,17 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.22.0",
+   "d": "2026-12-22",
+   "n": [
+    "Tour novo: na abertura você escolhe o tour rápido (14 passos), o completo (65 passos em 15 assuntos) ou só um assunto. Dá para parar no meio e continuar depois de onde parou.",
+    "TOUR DESTA TELA, no rodapé, ou F1: explica a tela que está aberta.",
+    "Para rever tudo: CONFIGURAÇÕES › APLICATIVO › ABRIR O TOUR.",
+    "Em janela estreita, o topo não corta mais o status da conexão nem os botões.",
+    "Dois avisos que mandavam para menus antigos agora mostram o caminho certo: baixar uma voz e trocar de layout."
+   ]
+  },
+  {
    "v": "0.21.1",
    "d": "2026-12-22",
    "n": [
@@ -982,6 +993,22 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.0",
+   "d": "2026-12-22",
+   "n": [
+    "A versão do app aparece no topo da tela, ao lado do nome, e na tela de parear.",
+    "A aba PC virou AJUSTES: o pareamento, as opções deste celular (tela ligada, vibração e idioma) e SOBRE O APP, com como usar, novidades, uso de dados e contato.",
+    "O app avisa quando sai versão nova, mostra o que mudou e abre o App Tester para atualizar.",
+    "AJUSTES › Abrir o app em: escolha a aba de abertura. DASHBOARD e BOTÕES já entram na tela cheia quando o PC responde.",
+    "A aba BOTÕES lista os seus painéis: toque em um para abrir direto nele.",
+    "Button box em tela cheia: para sair, segure o dedo fora dos botões por 1 segundo. O voltar do Android também sai.",
+    "Em tela cheia, painéis e botões desviam da câmera frontal.",
+    "DESPAREAR agora pede confirmação.",
+    "Sem acesso à câmera, a tela do QR code explica o que fazer e abre as permissões do Android.",
+    "Os nomes dos pneus seguem o idioma do app, e celular em outra língua usa inglês."
+   ]
+  },
   {
    "v": "0.7.2",
    "d": "2026-12-22",

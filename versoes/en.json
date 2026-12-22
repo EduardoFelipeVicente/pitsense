@@ -2,6 +2,17 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.22.0",
+   "d": "2026-12-22",
+   "n": [
+    "New tour: when it opens you choose the quick tour (14 steps), the full one (65 steps in 15 topics) or just one topic. You can stop halfway and pick up later where you left off.",
+    "TOUR OF THIS SCREEN, in the footer, or F1: explains the screen that is open.",
+    "To see it all again: SETTINGS › APP › OPEN THE TOUR.",
+    "In a narrow window, the top bar no longer cuts off the connection status or the buttons.",
+    "Two notices that pointed to old menus now show the right path: downloading a voice and switching layouts."
+   ]
+  },
+  {
    "v": "0.21.1",
    "d": "2026-12-22",
    "n": [
@@ -982,6 +993,22 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.0",
+   "d": "2026-12-22",
+   "n": [
+    "The app version shows at the top of the screen, next to the name, and on the pairing screen.",
+    "The PC tab is now SETTINGS: the pairing, the options for this phone (screen on, vibration and language) and ABOUT THE APP, with how to use, what's new, data use and contact.",
+    "The app tells you when a new version is out, shows what changed and opens App Tester to update.",
+    "SETTINGS › Open the app on: choose the opening tab. DASHBOARD and BUTTONS go straight to full screen when the PC responds.",
+    "The BUTTONS tab lists your panels: tap one to go straight to it.",
+    "Full-screen button box: to exit, hold your finger outside the buttons for 1 second. Android's back also exits.",
+    "In full screen, panels and buttons stay clear of the front camera.",
+    "UNPAIR now asks for confirmation.",
+    "Without camera access, the QR code screen explains what to do and opens the Android permissions.",
+    "Tyre names follow the app language, and phones in other languages use English."
+   ]
+  },
   {
    "v": "0.7.2",
    "d": "2026-12-22",

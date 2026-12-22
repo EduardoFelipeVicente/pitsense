@@ -1,0 +1,41 @@
+{
+ "v": "0.8.0",
+ "n": {
+  "pt": [
+   "A versão do app aparece no topo da tela, ao lado do nome, e na tela de parear.",
+   "A aba PC virou AJUSTES: o pareamento, as opções deste celular (tela ligada, vibração e idioma) e SOBRE O APP, com como usar, novidades, uso de dados e contato.",
+   "O app avisa quando sai versão nova, mostra o que mudou e abre o App Tester para atualizar.",
+   "AJUSTES › Abrir o app em: escolha a aba de abertura. DASHBOARD e BOTÕES já entram na tela cheia quando o PC responde.",
+   "A aba BOTÕES lista os seus painéis: toque em um para abrir direto nele.",
+   "Button box em tela cheia: para sair, segure o dedo fora dos botões por 1 segundo. O voltar do Android também sai.",
+   "Em tela cheia, painéis e botões desviam da câmera frontal.",
+   "DESPAREAR agora pede confirmação.",
+   "Sem acesso à câmera, a tela do QR code explica o que fazer e abre as permissões do Android.",
+   "Os nomes dos pneus seguem o idioma do app, e celular em outra língua usa inglês."
+  ],
+  "en": [
+   "The app version shows at the top of the screen, next to the name, and on the pairing screen.",
+   "The PC tab is now SETTINGS: the pairing, the options for this phone (screen on, vibration and language) and ABOUT THE APP, with how to use, what's new, data use and contact.",
+   "The app tells you when a new version is out, shows what changed and opens App Tester to update.",
+   "SETTINGS › Open the app on: choose the opening tab. DASHBOARD and BUTTONS go straight to full screen when the PC responds.",
+   "The BUTTONS tab lists your panels: tap one to go straight to it.",
+   "Full-screen button box: to exit, hold your finger outside the buttons for 1 second. Android's back also exits.",
+   "In full screen, panels and buttons stay clear of the front camera.",
+   "UNPAIR now asks for confirmation.",
+   "Without camera access, the QR code screen explains what to do and opens the Android permissions.",
+   "Tyre names follow the app language, and phones in other languages use English."
+  ],
+  "es": [
+   "La versión de la app aparece arriba, junto al nombre, y en la pantalla de emparejar.",
+   "La pestaña PC ahora es AJUSTES: el emparejamiento, las opciones de este móvil (pantalla encendida, vibración e idioma) y ACERCA DE LA APP, con cómo se usa, novedades, uso de datos y contacto.",
+   "La app avisa cuando sale una versión nueva, muestra qué cambió y abre App Tester para actualizar.",
+   "AJUSTES › Abrir la app en: elige la pestaña de inicio. DASHBOARD y BOTONES entran directamente en pantalla completa cuando el PC responde.",
+   "La pestaña BOTONES muestra tus paneles: toca uno para abrirlo directamente.",
+   "Button box a pantalla completa: para salir, mantén el dedo fuera de los botones 1 segundo. El botón atrás de Android también sale.",
+   "A pantalla completa, los paneles y botones esquivan la cámara frontal.",
+   "DESEMPAREJAR ahora pide confirmación.",
+   "Sin acceso a la cámara, la pantalla del código QR explica qué hacer y abre los permisos de Android.",
+   "Los nombres de los neumáticos siguen el idioma de la app, y un móvil en otra lengua usa inglés."
+  ]
+ }
+}
