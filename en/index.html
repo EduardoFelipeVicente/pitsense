@@ -321,7 +321,8 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
     <p class="lead">Settings and Telemetry features that help every day. Click a screen to see it bigger.</p>
     <div class="grid3" style="text-align:left">
       <div class="card"><div data-shot="mais-streamdeck|Settings › General › Start and close"></div><h3>Stream Deck</h3><p>Plugin for the Elgato Stream Deck: each key runs one of the phone button actions, like pit, car keys, macros, summary, repeat and radio messages. With PitSense open on the same PC, no password needed. On the same screen, PitSense can start by itself along with ACC.</p></div>
-      <div class="card"><div data-shot="mais-discord|Settings › General › Discord"></div><h3>Discord</h3><p>Paste the webhook link of your team's channel. PitSense posts when you go on track (track, car and session) and sends the summary at the end of the race: position, best lap and stops.</p></div>
+      <div class="card"><div data-shot="mais-discord|Settings › General › Discord"></div><h3>Discord</h3><p>Paste the webhook link of the team channel. PitSense tells the channel when you go on track (track, car and session) and sends the summary at the end of the race: position, best lap and stops. The race card can go along, as an image.</p></div>
+      <div class="card"><div data-shot="mais-cartao|Race card|fit"></div><h3>Race card</h3><p>When the race ends, the image is ready: position, best lap, average pace, stops and the position chart. Save it, copy it or send it to Discord, in landscape or portrait, with or without your name.</p></div>
       <div class="card"><div data-shot="mais-captura|Telemetry › ACC captures"></div><h3>ACC capture</h3><p>Records everything ACC sends, one file per session, and plays it back as if the game were live. Test overlays, radio and pit wall without opening the game. Takes only a few MB per minute.</p></div>
       <div class="card"><div data-shot="mais-levar|Settings › General › Move to another PC"></div><h3>Move to another PC</h3><p>One .pitsense file with settings, overlays, learned tracks, reference laps and pit wall profiles. Passwords and the Discord link stay on the original PC.</p></div>
       <div class="card"><div data-shot="mais-demo|Settings › General › Demo mode"></div><h3>Demo and tour</h3><p>A simulated race to build and test your overlays without the game. When ACC opens, the demo turns itself off. The tour walks you through each part of the app again, step by step.</p></div>
@@ -486,6 +487,19 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
         </ul>
       </div>
     </div>
+    <div class="split">
+      <div class="media"><div data-shot="virtual-avisos-pc|Virtual engineer › PC alerts"></div></div>
+      <div>
+        <span class="tag">PC alerts</span>
+        <h2>He also <em>looks after your PC</em></h2>
+        <p class="lead">FPS dropping, graphics card running hot or memory filling up: he warns you before it ruins the race.</p>
+        <ul class="pts">
+          <li><b>Six readings:</b> FPS, graphics card, processor, RAM, virtual memory and graphics memory.</li>
+          <li><b>You choose</b> the limit and how long it has to be exceeded.</li>
+          <li><b>By voice, on the pit wall</b> or both, item by item.</li>
+        </ul>
+      </div>
+    </div>
   </div></section>
 </main>
 
@@ -590,7 +604,7 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
       <span class="tag">Pit wall</span>
       <h1>The whole team <em>watching the same race</em></h1>
       <p class="lead">A page that opens on another PC, tablet, phone or TV. Build screens with the cards you want, at the size you want.</p>
-      <div class="facts"><div><b id="pwCount">41</b><span>cards</span></div><div><b>11</b><span>screen grids</span></div><div><b>TV</b><span>dedicated mode</span></div></div>
+      <div class="facts"><div><b id="pwCount">43</b><span>cards</span></div><div><b>11</b><span>screen grids</span></div><div><b>TV</b><span>dedicated mode</span></div></div>
     </div>
     <div data-shot="pitwall-tela|Pit wall in the browser with several screens"></div>
   </div></div>
@@ -989,6 +1003,8 @@ const PW=[
  ["consist","carro",_("Consistency"),_("Deviation, gap between best and worst, best run of 5 and a lap chart.")],
  ["heart","carro",_("Heart rate"),_("Driver heart rate from the watch, with average, min, max and a 15-minute chart.")],
  ["pc","carro",_("Driver's PC"),_("FPS, graphics card, processor and memory of the driver's computer, with FPS and temperature charts.")],
+ ["pcalert","carro",_("PC alert"),_("Green while the driver's computer is fine. Red, with the value, when it goes over the limit.")],
+ ["pcwatch","carro",_("PC alerts"),_("How close each reading of the driver's computer is to its limit, and what already went over this session.")],
  ["fuel","estr",_("Fuel"),_("Average, laps left, range, fuel needed to the finish, how much to add and the saving needed to skip a stop.")],
  ["plan","estr",_("Pit stop plan"),_("Fuel, tyres and pressures for the next stop.")],
  ["timeline","estr",_("Timeline to the finish"),_("Pit window, fuel and end of stint all the way to the finish.")],

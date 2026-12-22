@@ -2,6 +2,19 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.20.0",
+   "d": "2026-12-22",
+   "n": [
+    "INGENIERO VIRTUAL › AVISOS DEL PC: el ingeniero avisa por voz cuando bajan los FPS, se calienta la tarjeta gráfica o el procesador, o se llena la memoria. Eliges el límite y el tiempo de cada dato, y si avisa por voz, en el pit wall o en ambos. Solo avisa con el ACC en pista.",
+    "Pit wall, dos tarjetas nuevas: ALERTA DEL PC está en verde si todo va bien y en rojo cuando algo supera el límite. AVISOS DEL PC muestra cuánto falta para cada límite y lo que ya pasó en la sesión.",
+    "Tarjeta de la carrera: al final de la carrera, una imagen con posición, mejor vuelta, ritmo medio, paradas y el gráfico de posiciones. Guárdala, cópiala o envíala a Discord, en horizontal o vertical, con o sin tu nombre. También sale del informe de una grabación.",
+    "CONFIGURACIÓN › GENERAL › DISCORD: la tarjeta puede enviarse sola al final de la carrera. Viene desactivado.",
+    "Los botones para oír un ejemplo ahora dicen una frase distinta en cada clic. En RESÚMENES, con el ACC abierto, oyes el resumen de verdad.",
+    "Durante el tour, los overlays quedan ocultos para no tapar el texto.",
+    "Pit wall: corregida la tarjeta llena que estiraba la página fuera de la pantalla en ventanas bajas."
+   ]
+  },
+  {
    "v": "0.19.0",
    "d": "2026-12-22",
    "n": [

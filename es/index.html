@@ -321,7 +321,8 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
     <p class="lead">Funciones de Ajustes y Telemetría que ayudan en el día a día. Haz clic en una pantalla para verla más grande.</p>
     <div class="grid3" style="text-align:left">
       <div class="card"><div data-shot="mais-streamdeck|Ajustes › General › Iniciar y cerrar"></div><h3>Stream Deck</h3><p>Plugin para el Stream Deck de Elgato: cada tecla hace una acción de los botones del móvil, como boxes, teclas del coche, macros, resumen, repetir y mensajes de radio. Con PitSense abierto en el mismo PC, no pide contraseña. En la misma pantalla, PitSense puede abrirse solo junto con ACC.</p></div>
-      <div class="card"><div data-shot="mais-discord|Ajustes › General › Discord"></div><h3>Discord</h3><p>Pega el enlace del webhook del canal del equipo. PitSense avisa cuando sales a pista (circuito, coche y sesión) y envía el resumen al final de la carrera: posición, mejor vuelta y paradas.</p></div>
+      <div class="card"><div data-shot="mais-discord|Ajustes › General › Discord"></div><h3>Discord</h3><p>Pega el enlace del webhook del canal del equipo. PitSense avisa cuando entras en pista (pista, coche y sesión) y envía el resumen al final de la carrera: posición, mejor vuelta y paradas. La tarjeta de la carrera puede ir junto, en imagen.</p></div>
+      <div class="card"><div data-shot="mais-cartao|Tarjeta de la carrera|fit"></div><h3>Tarjeta de la carrera</h3><p>Termina la carrera y la imagen está lista: posición, mejor vuelta, ritmo medio, paradas y el gráfico de posiciones. Guárdala, cópiala o envíala a Discord, en horizontal o vertical, con o sin tu nombre.</p></div>
       <div class="card"><div data-shot="mais-captura|Telemetría › Capturas de ACC"></div><h3>Captura de ACC</h3><p>Graba todo lo que envía ACC, un archivo por sesión, y lo reproduce como si el juego estuviera en vivo. Puedes probar overlays, radio y pit wall sin abrir el juego. Ocupa pocos MB por minuto.</p></div>
       <div class="card"><div data-shot="mais-levar|Ajustes › General › Llevar a otro PC"></div><h3>Llevar a otro PC</h3><p>Un archivo .pitsense con ajustes, overlays, circuitos aprendidos, vueltas de referencia y perfiles del pit wall. Las contraseñas y el enlace de Discord se quedan en el PC de origen.</p></div>
       <div class="card"><div data-shot="mais-demo|Ajustes › General › Modo demostración"></div><h3>Demostración y tour</h3><p>Una carrera simulada para montar y probar los overlays sin el juego. Cuando abres ACC, la demostración se cierra sola. El tour vuelve a mostrar cada parte de la app, paso a paso.</p></div>
@@ -486,6 +487,19 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
         </ul>
       </div>
     </div>
+    <div class="split">
+      <div class="media"><div data-shot="virtual-avisos-pc|Ingeniero virtual › Avisos del PC"></div></div>
+      <div>
+        <span class="tag">Avisos del PC</span>
+        <h2>También <em>cuida de tu PC</em></h2>
+        <p class="lead">FPS que bajan, tarjeta gráfica caliente o memoria llena: te avisa antes de que arruine la carrera.</p>
+        <ul class="pts">
+          <li><b>Seis datos:</b> FPS, tarjeta gráfica, procesador, RAM, memoria virtual y memoria gráfica.</li>
+          <li><b>Tú eliges</b> el límite y durante cuánto tiempo debe superarse.</li>
+          <li><b>Por voz, en el pit wall</b> o en ambos, dato por dato.</li>
+        </ul>
+      </div>
+    </div>
   </div></section>
 </main>
 
@@ -590,7 +604,7 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
       <span class="tag">Pit wall</span>
       <h1>Todo el equipo <em>viendo la misma carrera</em></h1>
       <p class="lead">Una página que se abre en otro PC, tablet, móvil o TV. Monta pantallas con las tarjetas que quieras, del tamaño que quieras.</p>
-      <div class="facts"><div><b id="pwCount">41</b><span>tarjetas</span></div><div><b>11</b><span>cuadrículas de pantalla</span></div><div><b>TV</b><span>modo propio</span></div></div>
+      <div class="facts"><div><b id="pwCount">43</b><span>tarjetas</span></div><div><b>11</b><span>cuadrículas de pantalla</span></div><div><b>TV</b><span>modo propio</span></div></div>
     </div>
     <div data-shot="pitwall-tela|Pit wall en el navegador con varias pantallas"></div>
   </div></div>
@@ -989,6 +1003,8 @@ const PW=[
  ["consist","carro",_("Consistencia"),_("Desviación, diferencia entre la mejor y la peor, mejor serie de 5 y gráfico de vueltas.")],
  ["heart","carro",_("Pulsaciones"),_("Pulsaciones del piloto desde el reloj, con media, mínimo, máximo y gráfico de 15 minutos.")],
  ["pc","carro",_("PC del piloto"),_("FPS, tarjeta gráfica, procesador y memoria del ordenador del piloto, con gráficos de FPS y de temperatura.")],
+ ["pcalert","carro",_("Alerta del PC"),_("Verde mientras el ordenador del piloto está bien. Rojo, con el valor, cuando supera el límite.")],
+ ["pcwatch","carro",_("Avisos del PC"),_("Cuánto falta para el límite en cada dato del ordenador del piloto, y qué lo superó en esta sesión.")],
  ["fuel","estr",_("Combustible"),_("Media, vueltas restantes, autonomía, lo necesario hasta el final, cuánto repostar y ahorro para no parar.")],
  ["plan","estr",_("Plan de parada"),_("Combustible, neumáticos y presiones de la próxima parada.")],
  ["timeline","estr",_("Línea de tiempo hasta el final"),_("Ventana de parada, combustible y fin del stint hasta el final de la carrera.")],

@@ -2,6 +2,19 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.20.0",
+   "d": "2026-12-22",
+   "n": [
+    "VIRTUAL ENGINEER › PC ALERTS: the engineer warns you by voice when the FPS drops, the graphics card or processor gets hot, or the memory fills up. You choose the limit and the time for each item, and whether it warns by voice, on the pit wall or both. It only warns with ACC on track.",
+    "Pit wall, two new cards: PC ALERT is green when all is well and red when something goes over the limit. PC ALERTS shows how close each reading is to its limit and what already happened this session.",
+    "Race card: at the end of the race, an image with your position, best lap, average pace, stops and the position chart. Save it, copy it or send it to Discord, in landscape or portrait, with or without your name. You can also make one from a recording's report.",
+    "SETTINGS › GENERAL › DISCORD: the card can be sent by itself at the end of the race. Off by default.",
+    "The buttons that play an example now say a different line on each click. In SUMMARIES, with ACC open, you hear the real summary.",
+    "During the tour, overlays stay hidden so they don't cover the text.",
+    "Pit wall: fixed a full card stretching the page past the screen in short windows."
+   ]
+  },
+  {
    "v": "0.19.0",
    "d": "2026-12-22",
    "n": [
