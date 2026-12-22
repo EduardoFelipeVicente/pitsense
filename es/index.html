@@ -37,7 +37,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(11,14,19,.92);backdrop-f
 .tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
 .tabs button{background:none;border:0;color:var(--mut);font-size:14px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;padding:14px 12px 13px;border-bottom:3px solid transparent;cursor:pointer;white-space:nowrap}
-@media(max-width:1300px) and (min-width:561px){.tabs button{padding:14px 9px 13px;letter-spacing:.3px}}
+@media(min-width:561px){.tabs button{padding:14px 9px 13px;letter-spacing:.3px}}
 .tabs button:hover{color:var(--txt)}
 .tabs button.on{color:var(--txt);border-bottom-color:var(--acc)}
 .tabs button.cta{color:var(--acc)}
@@ -871,19 +871,6 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
       <div class="btns"><a class="btn pri" href="mailto:vicente.eduardofelipe@outlook.com?subject=Quiero%20ser%20tester%20de%20PitSense">Quiero ser tester</a></div>
     </div>
   </div></section>
-  <section id="privacidade"><div class="wrap">
-    <div class="center">
-      <span class="tag">Privacidad</span>
-      <h2>Tus datos se quedan <em>en tu PC</em></h2>
-      <p class="lead">Vueltas, grabaciones, setups y ajustes se guardan en tu ordenador, y solo salen cuando los envías o activas una función que comparte.</p>
-    </div>
-    <div class="grid3">
-      <div class="card"><h3>El código del PC es solo un identificador</h3><p>Windows genera un número al azar al instalarse. PitSense pasa ese número por un cálculo de un solo sentido (SHA-256), usa solo una parte del resultado y descarta el resto. De ahí salen las 12 letras y números del código.</p></div>
-      <div class="card"><h3>Nadie puede deshacerlo</h3><p>El código no guarda información suficiente para volver al número original. No contiene IP, ubicación, nombre, correo, piezas del PC, números de serie ni contraseñas.</p></div>
-      <div class="card"><h3>Lo que va por internet</h3><p>La licencia envía el código del PC y, al pedirla, el nombre, el contacto y el mensaje que escribas. Las actualizaciones vienen de GitHub, sin datos tuyos. Feedback, compartir y Discord solo funcionan cuando los usas.</p></div>
-    </div>
-    <p class="plans-all">PitSense no recopila tu IP ni tu ubicación. Como en cualquier sitio, el servidor que recibe una conexión ve la dirección de la que viene. La explicación completa está en la app, en Configuración › Acerca de.</p>
-  </div></section>
   <section class="alt"><div class="wrap center">
     <span class="tag">Dudas</span>
     <h2>Preguntas <em>frecuentes</em></h2>
@@ -919,13 +906,59 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
   </div></section>
 </main>
 
+<!-- ======================= PRIVACIDADE ======================= -->
+<main class="page" id="privacidade">
+  <div class="head"><div class="wrap">
+    <span class="tag">Privacidad</span>
+    <h1>Tus datos se quedan <em>en tu PC</em></h1>
+    <p class="lead">Vueltas, grabaciones, setups y ajustes se guardan en tu ordenador, y solo salen cuando los envías o activas una función que comparte.</p>
+  </div></div>
+  <section class="alt"><div class="wrap">
+    <div class="center">
+      <span class="tag">Código del PC</span>
+      <h2>Solo un <em>identificador</em></h2>
+      <p class="lead">El código del PC dice que la licencia o el feedback es de este ordenador, sin decir de quién es. Así se crea.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Windows genera un número al azar</h3><p>Al instalarse, Windows crea un número de identificación al azar. No se crea a partir de ti ni de las piezas del PC.</p></div>
+      <div class="step"><h3>PitSense mezcla ese número</h3><p>Pasa por un cálculo de un solo sentido, SHA-256, de la misma familia que protege sitios web y bancos. Es fácil hacerlo hacia delante; no existe un cálculo para volver.</p></div>
+      <div class="step"><h3>Casi todo se descarta</h3><p>Del resultado solo se usa una parte, que se convierte en las 12 letras y números del código. El resto se descarta y el número de Windows nunca sale de tu PC.</p></div>
+    </div>
+    <div class="grid2">
+      <div class="card"><h3>Por qué nadie puede deshacerlo</h3><p>El código no guarda información suficiente para volver al número original: la parte que falta se descartó, e innumerables números distintos darían el mismo código. Ni siquiera con ingeniería inversa se llegaría a ningún dato de tu PC, porque ninguno está ahí.</p><p>Si se reinstala Windows, se genera otro número y el código cambia.</p></div>
+      <div class="card"><h3>Lo que el código no contiene</h3><ul class="pts">
+        <li>Tu dirección de internet (IP) o la de tu red</li>
+        <li>Tu ubicación: país, ciudad o cualquier coordenada</li>
+        <li>Tu nombre, correo, cuenta de Windows o nombre del PC</li>
+        <li>Las piezas del ordenador y sus números de serie</li>
+        <li>Tus archivos, programas, contraseñas o lo que haces en el PC</li>
+      </ul></div>
+    </div>
+  </div></section>
+  <section><div class="wrap">
+    <div class="center">
+      <span class="tag">Internet</span>
+      <h2>Cuándo PitSense <em>usa internet</em></h2>
+    </div>
+    <div class="grid3">
+      <div class="card"><h3>Licencia</h3><p>Para comprobar y activar la licencia, envía solo el código del PC. Si pides una licencia, van también el nombre, el contacto y el mensaje que escribas, y la versión de PitSense.</p></div>
+      <div class="card"><h3>Actualizaciones</h3><p>Busca la versión nueva y descarga los archivos de GitHub. Ningún dato tuyo se envía.</p></div>
+      <div class="card"><h3>Feedback</h3><p>Solo cuando haces clic en Enviar: el texto, el código del PC, la versión, Windows, el circuito y el coche. La lista aparece antes en pantalla. Después, PitSense solo consulta si hay respuesta.</p></div>
+      <div class="card"><h3>Compartir</h3><p>Solo si lo activas: los datos de la carrera van a quien tenga tu código o enlace. Las páginas del pit wall usan las letras de Google Fonts.</p></div>
+      <div class="card"><h3>Discord</h3><p>Solo si pegas el enlace de tu canal: los mensajes van directo a él.</p></div>
+      <div class="card"><h3>¿Y la dirección de internet (IP)?</h3><p>PitSense no recopila tu IP ni tu ubicación. Como en cualquier sitio, el servidor que recibe una conexión ve la dirección de la que viene, porque así entrega internet la respuesta. PitSense no recibe, no guarda y no usa esa dirección.</p></div>
+    </div>
+    <p class="plans-all">La misma explicación está en la app, en Configuración › Acerca de.</p>
+  </div></section>
+</main>
+
 <div class="wrap" style="padding:0 28px 70px" id="nextWrap"></div>
 
 <footer><div class="wrap">
   <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">El ingeniero de carrera completo para ACC.</p></div>
   <div><h4>Funciones</h4><a data-go="overlays">Overlays</a><a data-go="virtual">Ingeniero virtual</a><a data-go="real">Ingeniero real</a><a data-go="pitwall">Pit wall</a><a data-go="inicio" data-to="mais">Y más</a></div>
   <div><h4>Después de la carrera</h4><a data-go="historico">Historial</a><a data-go="analise">Análisis</a><a data-go="estrategia">Estrategia</a></div>
-  <div><h4>Empezar</h4><a data-go="baixar">Descargar</a><a data-go="baixar">Licencia</a><a data-go="baixar" data-to="faq">Dudas</a><a data-go="versoes">Novedades</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contacto</a></div>
+  <div><h4>Empezar</h4><a data-go="baixar">Descargar</a><a data-go="baixar">Licencia</a><a data-go="baixar" data-to="faq">Dudas</a><a data-go="versoes">Novedades</a><a data-go="privacidade">Privacidad</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contacto</a></div>
 </div></footer>
 
 <div class="modal" id="modal"><div class="box">
@@ -949,7 +982,7 @@ const _=s=>s,f=(s,n)=>s.replace("{n}",n),LANG=document.documentElement.lang.slic
 const TABS=[
  ["inicio",_("Inicio"),_("Qué es PitSense")],["overlays",_("Overlays"),""],["virtual",_("Ingeniero virtual"),_("Él habla, tú pilotas")],
  ["real",_("Ingeniero real"),_("Una persona de verdad en la radio")],["pitwall",_("Pit wall"),_("El equipo viendo la carrera")],["estrategia",_("Estrategia"),_("Plan y resistencia")],
- ["historico",_("Historial"),_("Cada carrera guardada")],["analise",_("Análisis"),_("Dónde está tu tiempo")],["celular",_("Móvil"),_("Bolsillo y muñeca")],["versoes",_("Novedades"),_("Cada versión, con la fecha")],["baixar",_("Descargar"),_("14 días gratis y licencia")]];
+ ["historico",_("Historial"),_("Cada carrera guardada")],["analise",_("Análisis"),_("Dónde está tu tiempo")],["celular",_("Móvil"),_("Bolsillo y muñeca")],["versoes",_("Novedades"),_("Cada versión, con la fecha")],["baixar",_("Descargar"),_("14 días gratis y licencia")],["privacidade",_("Privacidad"),_("Lo que se queda en el PC y lo que sale de él")]];
 
 /* ---------- overlays (nomes e descrições do app) ---------- */
 const OV_CATS=[["pos",_("Posiciones")],["tempo",_("Tiempos")],["carro",_("Coche")],["trafego",_("Tráfico")],["pista",_("Pista")],["eng",_("Ingeniero y piloto")],["pc",_("Ordenador")]];
