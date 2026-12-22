@@ -1145,8 +1145,8 @@ function go(id){
   if(location.hash.slice(1)!==id)history.replaceState(null,"",location.pathname+location.search+"#"+id);
   document.querySelectorAll(".langs a").forEach(a=>a.href=a.getAttribute("href").split("#")[0]+"#"+id);
   if(id==="versoes")loadVersions();
-  window.scrollTo({top:0});
-  document.querySelector("#tabs button.on")?.scrollIntoView({inline:"center",block:"nearest"});
+  window.scrollTo({top:0,behavior:"instant"}); // na hora: a rolagem suave era cancelada pela do menu
+  {const m=$("#tabs"),b=m.querySelector("button.on");if(b)m.scrollTo({left:m.scrollLeft+b.getBoundingClientRect().left-m.getBoundingClientRect().left-(m.clientWidth-b.offsetWidth)/2})}
   fitShots();
 }
 document.addEventListener("click",e=>{const t=e.target.closest("[data-go]");if(t){e.preventDefault();go(t.dataset.go);if(t.dataset.to)document.getElementById(t.dataset.to)?.scrollIntoView({block:"start"})}});
