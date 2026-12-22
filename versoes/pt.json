@@ -2,6 +2,16 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.21.0",
+   "d": "2026-12-22",
+   "n": [
+    "FEEDBACK, no menu lateral: envie um erro, um dado errado, uma ideia, uma melhoria, uma dúvida ou um elogio direto do PitSense. Antes de enviar você vê tudo o que vai junto: o código deste PC, a versão, o Windows, a pista e o carro.",
+    "FEEDBACK › MEUS ENVIOS: acompanhe cada envio (pendente, aceita, realizada ou descartada, com o motivo) e responda quando faltar algum detalhe.",
+    "Um aviso aparece no PitSense quando chega uma resposta, nunca com o carro na pista. Erro corrigido só é avisado quando a versão nova já dá para baixar.",
+    "CONFIGURAÇÕES › SOBRE › USO DE DADOS E PRIVACIDADE: como o código do seu PC é gerado, por que ninguém consegue desfazê-lo e tudo o que o PitSense envia pela internet."
+   ]
+  },
+  {
    "v": "0.20.0",
    "d": "2026-12-22",
    "n": [
