@@ -2,6 +2,14 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.21.1",
+   "d": "2026-12-22",
+   "n": [
+    "Quem usava o RacePro: o PitSense apaga sozinho uma pasta de cache antiga que tinha ficado no computador (cerca de 60 MB). Suas configurações e gravações não mudam.",
+    "COMPARTILHAR › ENVIAR: texto atualizado. O app do celular 0.7.2 usa o mesmo código único; ID e senha separados são só para versões antigas."
+   ]
+  },
+  {
    "v": "0.21.0",
    "d": "2026-12-22",
    "n": [
@@ -974,6 +982,14 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.7.2",
+   "d": "2026-12-22",
+   "n": [
+    "Parear sem câmera ficou mais simples: DIGITAR CÓDIGO tem um campo só, para o código que aparece no PC em COMPARTILHAR › ENVIAR (ex.: 7K3M-QF8T2A).",
+    "Se o PC aparecer na lista da rede, basta digitar a senha. O QR code continua igual, e quem já está pareado não precisa fazer nada."
+   ]
+  },
   {
    "v": "0.7.1",
    "d": "2026-12-21",

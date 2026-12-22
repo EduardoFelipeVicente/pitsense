@@ -2,6 +2,14 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.21.1",
+   "d": "2026-12-22",
+   "n": [
+    "If you used RacePro: PitSense now deletes an old cache folder left on the computer (about 60 MB). Your settings and recordings don't change.",
+    "SHARE › SEND: updated text. Phone app 0.7.2 uses the same single code; separate ID and password are only for older versions."
+   ]
+  },
+  {
    "v": "0.21.0",
    "d": "2026-12-22",
    "n": [
@@ -974,6 +982,14 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.7.2",
+   "d": "2026-12-22",
+   "n": [
+    "Pairing without the camera is simpler: TYPE CODE has a single field, for the code shown on the PC in SHARE › SEND (e.g. 7K3M-QF8T2A).",
+    "If the PC shows up in the network list, just type the password. The QR code works as before, and phones already paired don't need to do anything."
+   ]
+  },
   {
    "v": "0.7.1",
    "d": "2026-12-21",

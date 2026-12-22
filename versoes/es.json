@@ -2,6 +2,14 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.21.1",
+   "d": "2026-12-22",
+   "n": [
+    "Si usabas RacePro: PitSense borra solo una carpeta de caché antigua que había quedado en el ordenador (unos 60 MB). Tus ajustes y grabaciones no cambian.",
+    "COMPARTIR › ENVIAR: texto actualizado. La app del móvil 0.7.2 usa el mismo código único; ID y contraseña separados son solo para versiones antiguas."
+   ]
+  },
+  {
    "v": "0.21.0",
    "d": "2026-12-22",
    "n": [
@@ -974,6 +982,14 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.7.2",
+   "d": "2026-12-22",
+   "n": [
+    "Emparejar sin cámara es más sencillo: ESCRIBIR CÓDIGO tiene un solo campo, para el código que aparece en el PC en COMPARTIR › ENVIAR (ej.: 7K3M-QF8T2A).",
+    "Si el PC aparece en la lista de la red, basta con escribir la contraseña. El código QR sigue igual, y los móviles ya emparejados no necesitan hacer nada."
+   ]
+  },
   {
    "v": "0.7.1",
    "d": "2026-12-21",
