@@ -2,6 +2,16 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.19.0",
+   "d": "2026-12-22",
+   "n": [
+    "PREPARE: pick the race from cards at the top of the page. There are five ready-made types: Quick race, Sprint, Endurance 3 hours, Endurance 6 hours and 24 hours. MY RACE creates your own from the chosen type.",
+    "The types you created or adjusted are still there. Only the old ready-made ones you never changed were replaced by the new ones.",
+    "ACC setups, new window: click one setup to see its settings, or two to see only what changes. You can copy to another track and import files, and an existing setup is never overwritten.",
+    "PC shut down suddenly: when it opens, PitSense tells you once, with the time, whether there was a blue screen and what it was recording. The list is in PC HISTORY › SESSIONS."
+   ]
+  },
+  {
    "v": "0.18.1",
    "d": "2026-12-22",
    "n": [

@@ -2,6 +2,16 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.19.0",
+   "d": "2026-12-22",
+   "n": [
+    "PREPARAR: escolha a corrida em cartões no alto da página. São cinco tipos prontos: Corrida rápida, Sprint, Endurance 3 horas, Endurance 6 horas e 24 horas. MINHA CORRIDA cria o seu a partir do tipo escolhido.",
+    "Os tipos que você criou ou ajustou continuam lá. Só os prontos antigos, que você nunca mudou, deram lugar aos novos.",
+    "Setups do ACC, janela nova: clique em um setup para ver os ajustes ou em dois para ver só o que muda. Dá para copiar para outra pista e importar arquivos, sem nunca apagar um setup que já existe.",
+    "PC desligou de repente: ao abrir, o PitSense avisa uma vez, com a hora, se houve tela azul e o que estava gravando. A lista fica em HISTÓRICO DO PC › SESSÕES."
+   ]
+  },
+  {
    "v": "0.18.1",
    "d": "2026-12-22",
    "n": [
