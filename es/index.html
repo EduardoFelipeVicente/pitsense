@@ -30,8 +30,9 @@ h1,h2,h3,.logo,.btn,.tabs button,.tag,.num{font-family:Bahnschrift,"Segoe UI",sy
 /* ---------- topo ---------- */
 header{position:sticky;top:0;z-index:30;background:rgba(11,14,19,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .top{display:flex;align-items:center;gap:24px;height:62px}
-.logo{font-weight:700;font-size:24px;letter-spacing:1px;cursor:pointer}
+.logo{font-weight:700;font-size:24px;letter-spacing:1px;cursor:pointer;white-space:nowrap}
 .logo b{color:var(--acc)}
+.logo::before{content:"";display:inline-block;width:1.4em;height:.96em;margin-right:.38em;vertical-align:-.1em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='4 4 48 32'%3E%3Cpath d='M4 36 20 4h12L16 36z' fill='%23FF6A1A'/%3E%3Cpath d='M24 36 40 4h12L36 36z' fill='%23fff'/%3E%3C/svg%3E") center/contain no-repeat}
 .top .sp{flex:1}
 .tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
@@ -260,7 +261,9 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
   .flow{grid-template-columns:1fr}.links{padding:18px 0}
   .phone.land{width:320px}
 }
-@media(max-width:560px){.facts{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px}.top{gap:10px}.logo{font-size:20px}.langs a{padding:6px 5px}.btn.dl-top{padding:8px 12px;font-size:12px;letter-spacing:.5px}}
+@media(max-width:560px){.facts{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px}.top{gap:8px}.logo{font-size:18px;letter-spacing:.5px}.top .logo::before{margin-right:.3em}.langs a{padding:6px 5px}.btn.dl-top{padding:8px 12px;font-size:12px;letter-spacing:.5px}}
+@media(max-width:374px){.wrap.top{padding-left:16px;padding-right:16px}}
+@media(max-width:345px){.top .dl-top{display:none}}
 </style>
 </head>
 <body>
