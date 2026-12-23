@@ -2,6 +2,21 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.24.4",
+   "d": "2026-12-23",
+   "n": [
+    "Fuel: a spin or an odd lap no longer goes fully into the average, and the radio only says \"no need to refuel\" once it has the numbers.",
+    "Pit stop: the suggested cold pressure starts from the right base after a stop, with or without a tyre change, and the suggested tyres no longer turn the change off when the app does not know the wear yet. Pit menu keys are not sent while the game is paused, in replay or on the setup screen.",
+    "Engineer: \"Box next lap, the window is closing.\" is also spoken at the two lowest talk levels.",
+    "Endurance: a plan left on by mistake no longer calls you in during a race of a very different length. To use it anyway, click USE ANYWAY.",
+    "Recording: after a PC crash, the resumed race continues in the same recording.",
+    "Phone: on the pairing page, a button creates a short code, valid for 10 minutes on your network, if you prefer not to use the QR code.",
+    "Sharing: new session passwords have 8 characters. Your 6-character one keeps working until you create a new code. The phone app and the engineer's PC now join without sending the password over the network.",
+    "Internet link: if it drops during a race, PitSense reconnects it by itself, and the engineer tells you when it drops and when it is back.",
+    "Pit wall on a TV, tablet or browser: the page notices a dead connection within seconds and reconnects by itself."
+   ]
+  },
+  {
    "v": "0.24.3",
    "d": "2026-12-23",
    "n": [
@@ -1066,6 +1081,17 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.3",
+   "d": "2026-12-23",
+   "n": [
+    "The connection comes back faster after a drop. Over the internet, it takes about 1 to 2 seconds.",
+    "PITWALL and PITWALL WEB come back by themselves when PitSense restarts on the PC, without asking for a password.",
+    "DASHBOARD: the RADAR shows cars on the correct side. Opened without a connection, it uses the last screens you built and loads the new ones when the PC answers.",
+    "Typing a code now checks it right away. With PC 0.24.4, use the short code created on the pairing page, and the BUTTONS work that way too.",
+    "With PC 0.24.4, the app joins without sending the password over the network."
+   ]
+  },
   {
    "v": "0.8.2",
    "d": "2026-12-23",

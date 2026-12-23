@@ -2,6 +2,21 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.24.4",
+   "d": "2026-12-23",
+   "n": [
+    "Combustible: un trompo o una vuelta rara ya no entra entera en la media, y la radio solo dice que no hace falta repostar cuando ya tiene la cuenta.",
+    "Parada: la presión en frío sugerida parte de la base correcta después de una parada, con o sin cambio de neumáticos, y los neumáticos sugeridos no desmarcan el cambio cuando la app aún no conoce el desgaste. Las teclas del menú de boxes no se envían con el juego en pausa, en repetición o en la pantalla de reglajes.",
+    "Ingeniero: el aviso de entrar a boxes en la próxima vuelta porque se cierra la ventana también se dice en los dos niveles más bajos.",
+    "Resistencia: un plan olvidado activo ya no llama a boxes en una carrera de duración muy distinta. Para usarlo igualmente hay un botón.",
+    "Grabación: tras una caída del PC, la carrera retomada continúa en la misma grabación.",
+    "Móvil: en la página de emparejar, un botón crea un código corto, válido 10 minutos en tu red, para quien no quiere usar el código QR.",
+    "Compartir: la contraseña nueva de la sesión tiene 8 caracteres. La tuya de 6 sigue valiendo hasta que crees un código nuevo. La app del móvil y el PC del ingeniero entran sin enviar la contraseña por la red.",
+    "Enlace de internet: si se cae en plena carrera, PitSense lo reconecta solo, y el ingeniero avisa cuando se cae y cuando vuelve.",
+    "Pit wall en la TV, la tablet o el navegador: la página nota en segundos que la conexión murió y se reconecta sola."
+   ]
+  },
+  {
    "v": "0.24.3",
    "d": "2026-12-23",
    "n": [
@@ -1066,6 +1081,17 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.3",
+   "d": "2026-12-23",
+   "n": [
+    "La conexión vuelve más rápido después de una caída. Por internet, tarda entre 1 y 2 segundos.",
+    "PITWALL y PITWALL WEB vuelven solos cuando PitSense se reinicia en el PC, sin pedir la contraseña.",
+    "DASHBOARD: el RADAR muestra los coches del lado correcto. Abierto sin conexión, usa las últimas pantallas que montaste y carga las nuevas cuando el PC responde.",
+    "Al escribir un código, se comprueba en el momento. Con el PC 0.24.4, usa el código corto de la página de emparejar, y los BOTONES también funcionan así.",
+    "Con el PC 0.24.4, la app entra sin enviar la contraseña por la red."
+   ]
+  },
   {
    "v": "0.8.2",
    "d": "2026-12-23",

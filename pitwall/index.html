@@ -25,6 +25,12 @@
     button:disabled { opacity: .6; }
     .msg { min-height: 24px; margin-top: 16px; font-size: 16px; line-height: 1.4; color: var(--muted); }
     .msg.err { color: var(--loss); }
+    .quiet { width: auto; margin: 14px 0 0; padding: 8px 0; font-size: 16px; letter-spacing: .5px; color: var(--muted); background: none; text-decoration: underline; }
+    #auto p { font-size: 24px; margin: 0; }
+    #auto button { background: none; color: var(--ink); border: 1px solid var(--line); }
+    .foot { margin: 26px 0 0; padding-top: 18px; border-top: 1px solid var(--line); font-size: 16px; }
+    .foot a { color: var(--muted); }
+    @media (max-width: 480px) { input[type=text], input[type=password] { font-size: 21px; letter-spacing: 1px; } }
     .hide { display: none; }
   </style>
 </head>
@@ -32,8 +38,13 @@
   <form id="form" autocomplete="off">
     <p class="logo">PIT<span>SENSE</span> · PIT WALL</p>
     <p class="sub" id="sub"></p>
+    <div id="auto" class="hide">
+      <p id="autoText"></p>
+      <button type="button" id="other"></button>
+    </div>
+    <div id="fields">
     <label for="code" id="lcode"></label>
-    <input type="text" id="code" placeholder="7K3M-QF8T2A" spellcheck="false" required>
+    <input type="text" id="code" placeholder="7K3M-QF8T-2ANX" spellcheck="false" autocapitalize="characters" autocorrect="off" required>
     <div id="passRow" class="hide">
       <label for="pass" id="lpass"></label>
       <input type="password" id="pass" spellcheck="false">
@@ -41,7 +52,11 @@
     <label class="check"><input type="checkbox" id="tv"> <span id="ltv"></span></label>
     <label class="check"><input type="checkbox" id="keep" checked> <span id="lkeep"></span></label>
     <button id="go" type="submit"></button>
-    <div class="msg" id="msg"></div>
+    <button type="button" id="forget" class="quiet hide"></button>
+    </div>
+    <div class="msg" id="msg" role="status"></div>
+    <button type="button" id="anyway" class="quiet hide"></button>
+    <p class="foot"><a id="about" target="_blank" rel="noopener"></a></p>
   </form>
   <script>
     (() => {
@@ -50,22 +65,30 @@
       const TXT = {
         pt: { sub: 'Digite o código que aparece no PitSense do piloto (COMPARTILHAR › ENVIAR).', code: 'CÓDIGO', pass: 'SENHA', tv: 'Abrir na página 4 · TV',
           keep: 'Lembrar neste aparelho', go: 'ENTRAR', wait: 'Procurando o pit wall…', none: 'Não achei esse código. Confira o código e se o PitSense do piloto está aberto com "Também pela internet" ligado.',
-          bad: 'Código errado: o piloto pode ter gerado um código novo.', net: 'Sem internet ou o serviço de aviso não respondeu. Tente de novo.', old: 'Achei, mas o link é antigo: o PitSense do piloto pode estar fechado.',
-          form: 'Esse código não parece certo. Ele tem este jeito: 7K3M-QF8T2A.', need: 'Só veio o ID. Digite o código inteiro (ex.: 7K3M-QF8T2A) ou a senha abaixo.' },
+          bad: 'Código errado: o piloto pode ter gerado um código novo.', net: 'Sem internet ou o serviço de aviso não respondeu. Tente de novo.', off: 'Achei o código, mas o PitSense do piloto parece fechado. Tente de novo quando ele abrir.', retry: 'TENTAR DE NOVO', anyway: 'Abrir mesmo assim',
+          auto: 'Entrando em {0}…', other: 'USAR OUTRO CÓDIGO', forget: 'Esquecer este código', about: 'O que é o PitSense?',
+          form: 'Esse código não parece certo. Ele tem este jeito: 7K3M-QF8T-2ANX.', need: 'Só veio o ID. Digite o código inteiro (ex.: 7K3M-QF8T-2ANX) ou a senha abaixo.' },
         en: { sub: "Type the code shown in the driver's PitSense (SHARE › SEND).", code: 'CODE', pass: 'PASSWORD', tv: 'Open on page 4 · TV',
           keep: 'Remember on this device', go: 'ENTER', wait: 'Looking for the pit wall…', none: 'Code not found. Check the code and that the driver\'s PitSense is open with "Also over the internet" on.',
-          bad: 'Wrong code: the driver may have made a new one.', net: 'No internet, or the relay did not answer. Try again.', old: 'Found it, but the link is old: the driver\'s PitSense may be closed.',
-          form: 'That does not look like a code. It looks like this: 7K3M-QF8T2A.', need: 'That is only the ID. Type the whole code (e.g. 7K3M-QF8T2A) or the password below.' },
+          bad: 'Wrong code: the driver may have made a new one.', net: 'No internet, or the relay did not answer. Try again.', off: 'The code is right, but the driver\'s PitSense seems to be closed. Try again when it is open.', retry: 'TRY AGAIN', anyway: 'Open anyway',
+          auto: 'Entering {0}…', other: 'USE ANOTHER CODE', forget: 'Forget this code', about: 'What is PitSense?',
+          form: 'That does not look like a code. It looks like this: 7K3M-QF8T-2ANX.', need: 'That is only the ID. Type the whole code (e.g. 7K3M-QF8T-2ANX) or the password below.' },
         es: { sub: 'Escribe el código que aparece en el PitSense del piloto (COMPARTIR › ENVIAR).', code: 'CÓDIGO', pass: 'CONTRASEÑA', tv: 'Abrir en la página 4 · TV',
           keep: 'Recordar en este aparato', go: 'ENTRAR', wait: 'Buscando el pit wall…', none: 'No encontré ese código. Revisa el código y que el PitSense del piloto esté abierto con "También por internet" activado.',
-          bad: 'Código incorrecto: el piloto puede haber generado uno nuevo.', net: 'Sin internet o el servicio de aviso no respondió. Inténtalo de nuevo.', old: 'Lo encontré, pero el enlace es antiguo: el PitSense del piloto puede estar cerrado.',
-          form: 'Ese código no parece correcto. Tiene esta forma: 7K3M-QF8T2A.', need: 'Solo vino el ID. Escribe el código entero (ej.: 7K3M-QF8T2A) o la contraseña abajo.' },
+          bad: 'Código incorrecto: el piloto puede haber generado uno nuevo.', net: 'Sin internet o el servicio de aviso no respondió. Inténtalo de nuevo.', off: 'Encontré el código, pero el PitSense del piloto parece cerrado. Inténtalo de nuevo cuando lo abra.', retry: 'INTENTAR DE NUEVO', anyway: 'Abrir de todos modos',
+          auto: 'Entrando en {0}…', other: 'USAR OTRO CÓDIGO', forget: 'Olvidar este código', about: '¿Qué es PitSense?',
+          form: 'Ese código no parece correcto. Tiene esta forma: 7K3M-QF8T-2ANX.', need: 'Solo vino el ID. Escribe el código entero (ej.: 7K3M-QF8T-2ANX) o la contraseña abajo.' },
       };
-      const lang = (navigator.language || 'pt').slice(0, 2);
-      const t = TXT[lang] || TXT.en;
+      const asked = (navigator.language || 'pt').slice(0, 2).toLowerCase();
+      const lang = TXT[asked] ? asked : 'en';
+      const t = TXT[lang];
+      document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
       const $ = (id) => document.getElementById(id);
       $('sub').textContent = t.sub; $('lcode').textContent = t.code; $('lpass').textContent = t.pass;
       $('ltv').textContent = t.tv; $('lkeep').textContent = t.keep; $('go').textContent = t.go;
+      $('other').textContent = t.other; $('forget').textContent = t.forget; $('anyway').textContent = t.anyway;
+      $('about').textContent = t.about + ' ›'; $('about').href = '../' + (lang === 'pt' ? '' : lang + '/');
+      const hide = (id, off) => $(id).classList.toggle('hide', off);
       const say = (text, err) => { $('msg').textContent = text; $('msg').className = err ? 'msg err' : 'msg'; };
 
       const enc = new TextEncoder();
@@ -85,11 +108,11 @@
         return JSON.parse(new TextDecoder().decode(plain));
       }
 
-      // O código único, o mesmo do ShareCode do PitSense: "7K3M-QF8T2A" = ID + senha; "7K3M-Q2WX-ABCD-EFGH" = convite de uma pessoa
+      // O código único, o mesmo do ShareCode do PitSense: "7K3M-QF8T-2ANX" = ID + senha (de 6 até o 0.24.3); "7K3M-Q2WX-ABCD-EFGH" = convite de uma pessoa
       // (ID + convite + chave). Aceita minúsculas, espaços, "PS-" e o link de convite colado.
       const clean = (v) => (v || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
       const body = (v) => { const s = clean(v); return s.length > 4 && /^(PS|RP)/.test(s) ? s.slice(2) : s; };
-      const fits = (n) => n === 0 || n === 6 || n === 12 || n === 20;
+      const fits = (n) => n === 0 || n === 6 || n === 8 || n === 12 || n === 20;
       function parse(text) {
         const v = (text || '').trim();
         if (!v) return null;
@@ -108,11 +131,11 @@
         if (tokens.length === 1 && /^(PS|RP)/.test(s) && fits(s.length - 6)) s = s.slice(2);
         if (s.length < 4 || !fits(s.length - 4)) return null;
         const id = 'PS-' + s.slice(0, 4), rest = s.slice(4);
-        return rest.length <= 6 ? { id, key: rest, link: null } : { id, link: rest.slice(0, 4), key: rest.slice(4) };
+        return rest.length <= 8 ? { id, key: rest, link: null } : { id, link: rest.slice(0, 4), key: rest.slice(4) };
       }
-      const show = (c) => [c.id.slice(3), c.link, ...(c.link ? c.key.match(/.{1,4}/g) : [c.key])].filter(Boolean).join('-');
-      function fill(c) { // senha fora do jeito de sempre (6): ID no código e a senha à parte
-        const odd = !c.link && c.key.length !== 6;
+      const show = (c) => [c.id.slice(3), c.link, ...(c.link || c.key.length === 8 ? c.key.match(/.{1,4}/g) : [c.key])].filter(Boolean).join('-');
+      function fill(c) { // senha fora do jeito de sempre (6 ou 8): ID no código e a senha à parte
+        const odd = !c.link && c.key.length !== 6 && c.key.length !== 8;
         $('code').value = odd ? c.id : show(c); $('pass').value = odd ? c.key : '';
         $('passRow').classList.toggle('hide', !odd || !c.key);
       }
@@ -123,6 +146,7 @@
         const c = saved.code ? parse(saved.code) : saved.id ? { id: 'PS-' + body(saved.id), key: clean(saved.pass), link: null } : null;
         if (c) fill(c);
         $('tv').checked = !!saved.tv;
+        hide('forget', false);
       }
 
       // Link de convite do PitSense: "#i=ID.CONVITE&k=CHAVE" entra sozinho, sem guardar nada por cima do que já estava lembrado.
@@ -135,8 +159,17 @@
         $('tv').checked = false;
       }
 
+      // O link do piloto muda e morre quando ele fecha o PitSense, mas o aviso fica 12 h: antes de sair daqui, busca um arquivo público dele.
+      const alive = (url) => new Promise((done) => {
+        const img = new Image(), late = setTimeout(() => done(false), 5000);
+        img.onload = () => { clearTimeout(late); done(true); };
+        img.onerror = () => { clearTimeout(late); done(false); };
+        img.src = `${url}/favicon.png?${Date.now()}`;
+      });
+
       async function enter() {
         const typed = $('code').value.trim();
+        hide('anyway', true); $('go').textContent = t.go;
         // Link da rede colado (http://IP:7300/entrar.html#p=...): vai direto.
         if (/^https?:\/\/[^#]+\/entrar\.html#p=/i.test(typed)) { location.href = typed; return; }
         const c = parse(typed);
@@ -163,14 +196,28 @@
           else if ($('keep').checked) localStorage.setItem('pitsense-relay', JSON.stringify({ id: c.id, pass, tv: $('tv').checked }));
           else localStorage.removeItem('pitsense-relay');
           if (!invited) localStorage.removeItem('racepro-relay'); // já passou para o nome novo
-          if (Date.now() / 1000 - info.t > 13 * 3600) say(t.old);
-          const go = $('tv').checked ? '&go=tv' : '';
-          location.href = `${info.url}/entrar.html#p=${encodeURIComponent(pass)}${go}`;
+          const to = `${info.url}/entrar.html#p=${encodeURIComponent(pass)}${$('tv').checked ? '&go=tv' : ''}`;
+          if (await alive(info.url)) { location.href = to; return; }
+          say(t.off, true); $('go').textContent = t.retry;
+          hide('anyway', false); $('anyway').onclick = () => { location.href = to; };
         } finally { $('go').disabled = false; }
       }
-      $('form').addEventListener('submit', (e) => { e.preventDefault(); enter(); });
-      // Já lembrado (TV): entra sozinho. "?trocar" na página mostra o formulário sem entrar.
-      if (invited || saved && !new URLSearchParams(location.search).has('trocar')) enter();
+      $('form').addEventListener('submit', (e) => { e.preventDefault(); if (!$('go').disabled) enter(); });
+      $('code').addEventListener('input', () => { $('go').textContent = t.go; hide('anyway', true); });
+      $('forget').onclick = () => {
+        localStorage.removeItem('pitsense-relay'); localStorage.removeItem('racepro-relay');
+        $('code').value = $('pass').value = ''; $('tv').checked = false; hide('passRow', true); hide('forget', true); hide('anyway', true);
+        $('go').textContent = t.go; say(''); $('code').focus();
+      };
+      // Já lembrado (TV): entra sozinho, com 3 s para trocar de código. "?trocar" mostra o formulário sem entrar.
+      if (invited) enter();
+      else if (saved && $('code').value && !new URLSearchParams(location.search).has('trocar')) {
+        const auto = (on) => { hide('auto', !on); hide('fields', on); hide('sub', on); };
+        $('autoText').textContent = t.auto.replace('{0}', body($('code').value).slice(0, 4));
+        auto(true);
+        const timer = setTimeout(() => { auto(false); enter(); }, 3000);
+        $('other').onclick = () => { clearTimeout(timer); auto(false); $('code').focus(); $('code').select(); };
+      }
       else $('code').focus();
     })();
   </script>

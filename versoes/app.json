@@ -1,17 +1,26 @@
 {
- "v": "0.8.2",
+ "v": "0.8.3",
  "n": {
   "pt": [
-   "As abas mudaram de nome: PAINEL agora é PITWALL, e PIT WALL agora é PITWALL WEB.",
-   "PITWALL abre o pit wall que você montou no PC, em DASHBOARD MOBILE › PITWALL MOBILE. PITWALL WEB é a mesma página que abre no navegador."
+   "A ligação volta mais rápido depois de uma queda. Pela internet, a volta leva cerca de 1 a 2 segundos.",
+   "PITWALL e PITWALL WEB voltam sozinhos quando o PitSense do PC reinicia, sem pedir senha.",
+   "DASHBOARD: o RADAR mostra os carros do lado certo. Aberto sem ligação, usa as últimas telas que você montou e pega as novas quando o PC responde.",
+   "DIGITAR CÓDIGO confere o código na hora. Com o PC 0.24.4, use o código curto de GERAR CÓDIGO, e os BOTÕES funcionam também assim.",
+   "Com o PC 0.24.4, o app entra sem mandar a senha pela rede."
   ],
   "en": [
-   "The tabs have new names: PANEL is now PITWALL, and PIT WALL is now PITWALL WEB.",
-   "PITWALL opens the pit wall you built on the PC, in MOBILE DASHBOARD › MOBILE PITWALL. PITWALL WEB is the same page that opens in the browser."
+   "The connection comes back faster after a drop. Over the internet, it takes about 1 to 2 seconds.",
+   "PITWALL and PITWALL WEB come back by themselves when PitSense restarts on the PC, without asking for a password.",
+   "DASHBOARD: the RADAR shows cars on the correct side. Opened without a connection, it uses the last screens you built and loads the new ones when the PC answers.",
+   "Typing a code now checks it right away. With PC 0.24.4, use the short code created on the pairing page, and the BUTTONS work that way too.",
+   "With PC 0.24.4, the app joins without sending the password over the network."
   ],
   "es": [
-   "Las pestañas cambiaron de nombre: PANEL ahora es PITWALL, y PIT WALL ahora es PITWALL WEB.",
-   "PITWALL abre el pit wall que montaste en el PC, en DASHBOARD MÓVIL › PITWALL MÓVIL. PITWALL WEB es la misma página que se abre en el navegador."
+   "La conexión vuelve más rápido después de una caída. Por internet, tarda entre 1 y 2 segundos.",
+   "PITWALL y PITWALL WEB vuelven solos cuando PitSense se reinicia en el PC, sin pedir la contraseña.",
+   "DASHBOARD: el RADAR muestra los coches del lado correcto. Abierto sin conexión, usa las últimas pantallas que montaste y carga las nuevas cuando el PC responde.",
+   "Al escribir un código, se comprueba en el momento. Con el PC 0.24.4, usa el código corto de la página de emparejar, y los BOTONES también funcionan así.",
+   "Con el PC 0.24.4, la app entra sin enviar la contraseña por la red."
   ]
  }
 }

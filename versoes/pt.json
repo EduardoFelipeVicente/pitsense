@@ -2,6 +2,21 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.24.4",
+   "d": "2026-12-23",
+   "n": [
+    "Combustível: uma rodada ou uma volta estranha não entra mais inteira na média, e o rádio só diz \"não precisa abastecer\" quando já tem a conta.",
+    "Parada: a pressão fria sugerida usa a base certa depois de uma parada, com ou sem troca de pneus, e os pneus sugeridos não desmarcam a troca quando o app ainda não sabe o desgaste. As teclas do menu de box não saem com o jogo em pausa, em replay ou na tela de setup.",
+    "Engenheiro: \"Box na próxima volta, a janela fecha.\" é falado também nos níveis POUCAS e MÍNIMO.",
+    "Endurance: um plano esquecido ligado não chama box numa corrida de duração muito diferente. Para usar assim mesmo, clique em USAR MESMO ASSIM.",
+    "Gravação: depois de uma queda do PC, a corrida retomada continua na mesma gravação.",
+    "Celular: em PAREAR, o botão GERAR CÓDIGO dá um código curto, que vale 10 minutos na sua rede, para quem não quer usar o QR code.",
+    "Compartilhar: a senha nova da sessão tem 8 caracteres. A sua de 6 continua valendo até você clicar em NOVO CÓDIGO. O app do celular e o PC do engenheiro entram sem mandar a senha pela rede.",
+    "Link da internet: se cair no meio da corrida, o PitSense religa sozinho, e o engenheiro avisa que caiu e que voltou.",
+    "Pit wall na TV, no tablet ou no navegador: a página percebe em segundos que a ligação morreu e religa sozinha."
+   ]
+  },
+  {
    "v": "0.24.3",
    "d": "2026-12-23",
    "n": [
@@ -1066,6 +1081,17 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.3",
+   "d": "2026-12-23",
+   "n": [
+    "A ligação volta mais rápido depois de uma queda. Pela internet, a volta leva cerca de 1 a 2 segundos.",
+    "PITWALL e PITWALL WEB voltam sozinhos quando o PitSense do PC reinicia, sem pedir senha.",
+    "DASHBOARD: o RADAR mostra os carros do lado certo. Aberto sem ligação, usa as últimas telas que você montou e pega as novas quando o PC responde.",
+    "DIGITAR CÓDIGO confere o código na hora. Com o PC 0.24.4, use o código curto de GERAR CÓDIGO, e os BOTÕES funcionam também assim.",
+    "Com o PC 0.24.4, o app entra sem mandar a senha pela rede."
+   ]
+  },
   {
    "v": "0.8.2",
    "d": "2026-12-23",
