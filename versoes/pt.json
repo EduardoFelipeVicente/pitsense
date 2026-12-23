@@ -2,6 +2,15 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.23.2",
+   "d": "2026-12-23",
+   "n": [
+    "Gasto de pneu por hora corrigido: ele subia demais quando havia voltas com corte de pista. Agora conta todo o tempo andando com o jogo de pneus.",
+    "A estimativa de desgaste considera também a temperatura do asfalto e a aderência: pista quente gasta mais, pista molhada gasta menos.",
+    "O ACC não informa o desgaste, então esses números continuam sendo uma estimativa do app."
+   ]
+  },
+  {
    "v": "0.23.1",
    "d": "2026-12-23",
    "n": [

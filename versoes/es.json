@@ -2,6 +2,15 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.23.2",
+   "d": "2026-12-23",
+   "n": [
+    "Desgaste de neumáticos por hora corregido: subía demasiado cuando había vueltas con corte de pista. Ahora cuenta todo el tiempo rodando con el juego.",
+    "La estimación de desgaste también tiene en cuenta la temperatura del asfalto y el agarre: la pista caliente gasta más y la mojada gasta menos.",
+    "ACC no informa del desgaste, así que estos números siguen siendo una estimación de la app."
+   ]
+  },
+  {
    "v": "0.23.1",
    "d": "2026-12-23",
    "n": [

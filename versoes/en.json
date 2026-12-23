@@ -2,6 +2,15 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.23.2",
+   "d": "2026-12-23",
+   "n": [
+    "Tyre wear per hour fixed: it went far too high when there were laps with track cuts. It now counts all the time driven on the set.",
+    "The wear estimate also takes track temperature and grip into account: a hot track wears more, a wet track wears less.",
+    "ACC does not report tyre wear, so these numbers are still an estimate by the app."
+   ]
+  },
+  {
    "v": "0.23.1",
    "d": "2026-12-23",
    "n": [
