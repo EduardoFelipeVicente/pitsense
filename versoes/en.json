@@ -2,6 +2,22 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.23.0",
+   "d": "2026-12-23",
+   "n": [
+    "Car alongside: Radar, Blind spot and the engineer had left and right swapped in ACC. All three now get the side right, and the invert option is gone.",
+    "Less repetition: the engineer no longer repeats the same side when a car moves back and forth next to you.",
+    "Blue flag: you are only told when a car a lap ahead is really catching you.",
+    "Rain: tyre advice looks at the track, not just the rain. You are only told to stop for wet tyres when the track is wet.",
+    "Weather forecast in real minutes: with the game's time sped up, \"10 min\" becomes \"12 s\", for example. This applies to the overlay, the engineer and the pit wall.",
+    "In Portuguese, the \"Greasy\" grip level has a clearer name.",
+    "Silverstone: the app now keeps all your laps and knows the corners. Braking beeps, tips and corner analysis work there, in old recordings too.",
+    "A new race is no longer joined to another one with a different length at the same track.",
+    "Overlays with outlined text are much lighter.",
+    "The virtual memory alert takes into account how much the page file can still grow."
+   ]
+  },
+  {
    "v": "0.22.0",
    "d": "2026-12-22",
    "n": [
@@ -993,6 +1009,13 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.1",
+   "d": "2026-12-23",
+   "n": [
+    "Rain forecast in real time: with the game's time sped up, \"10 min\" becomes \"12 s\", for example. Requires PitSense 0.23.0 on the PC."
+   ]
+  },
   {
    "v": "0.8.0",
    "d": "2026-12-22",

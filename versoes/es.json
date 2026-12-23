@@ -2,6 +2,22 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.23.0",
+   "d": "2026-12-23",
+   "n": [
+    "Coche al lado: el Radar, el Punto ciego y el ingeniero tenían los lados cambiados en ACC. Ahora los tres aciertan el lado, y la opción de invertir ya no existe.",
+    "Menos repetición: el ingeniero no repite el mismo lado cuando el coche oscila a tu lado.",
+    "Bandera azul: solo avisa cuando un coche con una vuelta más se te acerca de verdad.",
+    "Lluvia: el consejo de neumáticos mira la pista, no solo la lluvia. Solo te manda parar por neumáticos de lluvia con la pista mojada.",
+    "Pronóstico en minutos reales: con el tiempo del juego acelerado, \"10 min\" pasa a ser, por ejemplo, \"12 s\". Vale en el overlay, el ingeniero y el pit wall.",
+    "En portugués, el nivel de agarre \"Greasy\" tiene un nombre más claro.",
+    "Silverstone: la app ahora guarda todas tus vueltas y conoce las curvas. Los pitidos de frenada, los consejos y el análisis por curva funcionan allí, también en las grabaciones antiguas.",
+    "Una carrera nueva ya no se une a otra de distinta duración en la misma pista.",
+    "Los overlays con borde en el texto son mucho más ligeros.",
+    "La alerta de memoria virtual tiene en cuenta cuánto puede crecer todavía el archivo de paginación."
+   ]
+  },
+  {
    "v": "0.22.0",
    "d": "2026-12-22",
    "n": [
@@ -993,6 +1009,13 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.1",
+   "d": "2026-12-23",
+   "n": [
+    "Pronóstico de lluvia en tiempo real: con el tiempo del juego acelerado, \"10 min\" pasa a ser, por ejemplo, \"12 s\". Requiere PitSense 0.23.0 en el PC."
+   ]
+  },
   {
    "v": "0.8.0",
    "d": "2026-12-22",

@@ -2,6 +2,22 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.23.0",
+   "d": "2026-12-23",
+   "n": [
+    "Carro ao lado: o Radar, o Ponto cego e o engenheiro mostravam e falavam o lado trocado no ACC. Agora os três acertam o lado, e a opção de inverter saiu.",
+    "Menos repetição: o engenheiro não fala de novo o mesmo lado quando o carro oscila na sua lateral.",
+    "Bandeira azul: ele só avisa quando um carro com volta a mais está mesmo chegando em você.",
+    "Chuva: o conselho de pneu olha a pista, e não só a chuva. Ele só manda parar para pneu de chuva com a pista molhada.",
+    "Previsão do tempo em minutos de verdade: com o tempo do jogo acelerado, \"10 min\" vira, por exemplo, \"12 s\". Vale no overlay, no engenheiro e no pit wall.",
+    "A aderência \"Oleosa\" agora se chama \"Escorregadia\".",
+    "Silverstone: o app passa a guardar todas as suas voltas e a conhecer as curvas. Bipes de freada, dicas e análise por curva funcionam lá, também nas gravações antigas.",
+    "Uma corrida nova não é mais juntada com outra de duração diferente na mesma pista.",
+    "Overlays com borda no texto ficaram bem mais leves.",
+    "O alerta de memória virtual conta o espaço que o arquivo de paginação ainda pode crescer."
+   ]
+  },
+  {
    "v": "0.22.0",
    "d": "2026-12-22",
    "n": [
@@ -993,6 +1009,13 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.1",
+   "d": "2026-12-23",
+   "n": [
+    "Previsão de chuva em tempo real: com o tempo do jogo acelerado, \"10 min\" vira, por exemplo, \"12 s\". Precisa do PitSense 0.23.0 no PC."
+   ]
+  },
   {
    "v": "0.8.0",
    "d": "2026-12-22",
