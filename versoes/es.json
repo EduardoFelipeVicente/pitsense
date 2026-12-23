@@ -2,6 +2,18 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.24.5",
+   "d": "2026-12-23",
+   "n": [
+    "Pit wall más ligero y rápido: vueltas del motor, marcha, velocidad, pedales y delta llegan hasta 60 veces por segundo, en tu red y por el enlace de internet, y la página solo redibuja lo que cambió.",
+    "Internet lenta: en lugar de acumular retraso, PitSense envía menos veces por segundo y vuelve solo a la normalidad cuando internet mejora.",
+    "PC del ingeniero: tras una caída, los últimos datos siguen en pantalla hasta 15 segundos, con el aviso de su antigüedad, y la conexión vuelve más rápido.",
+    "Móvil: con la app 0.8.4, los datos gastan mucha menos red, y el PC rechaza un toque de botón que llega con más de 1,5 segundos de retraso.",
+    "OBS: la página usa el formato nuevo, más ligero.",
+    "Gráficos de pilotaje: muestran los últimos 20 segundos también por internet y en el móvil (mostraban 40)."
+   ]
+  },
+  {
    "v": "0.24.4",
    "d": "2026-12-23",
    "n": [
@@ -1081,6 +1093,16 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.4",
+   "d": "2026-12-23",
+   "n": [
+    "Con el PC 0.24.5, la app gasta mucha menos red: el PC envía solo lo que cambió y solo lo que muestra el móvil.",
+    "DASHBOARD: vueltas del motor, marcha, velocidad, pedales y delta cambian hasta 60 veces por segundo (con el PC 0.24.5).",
+    "BOTONES: el borde es gris mientras el toque viaja y naranja cuando el PC lo recibe. Si el toque no llega en 2 segundos, la app avisa, y el PC no hace nada fuera de tiempo (con el PC 0.24.5).",
+    "El aviso de sin conexión aparece también cuando los datos llegan con retraso."
+   ]
+  },
   {
    "v": "0.8.3",
    "d": "2026-12-23",

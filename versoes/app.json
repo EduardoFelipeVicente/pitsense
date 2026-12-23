@@ -1,26 +1,23 @@
 {
- "v": "0.8.3",
+ "v": "0.8.4",
  "n": {
   "pt": [
-   "A ligação volta mais rápido depois de uma queda. Pela internet, a volta leva cerca de 1 a 2 segundos.",
-   "PITWALL e PITWALL WEB voltam sozinhos quando o PitSense do PC reinicia, sem pedir senha.",
-   "DASHBOARD: o RADAR mostra os carros do lado certo. Aberto sem ligação, usa as últimas telas que você montou e pega as novas quando o PC responde.",
-   "DIGITAR CÓDIGO confere o código na hora. Com o PC 0.24.4, use o código curto de GERAR CÓDIGO, e os BOTÕES funcionam também assim.",
-   "Com o PC 0.24.4, o app entra sem mandar a senha pela rede."
+   "Com o PC 0.24.5, o app gasta muito menos rede: o PC manda só o que mudou e só o que o celular mostra.",
+   "DASHBOARD: giro, marcha, velocidade, pedais e delta mudam até 60 vezes por segundo (com o PC 0.24.5).",
+   "BOTÕES: a borda fica cinza enquanto o toque viaja e laranja quando o PC recebe. Se o toque não chegar em 2 segundos, o app avisa, e o PC não faz nada fora de hora (com o PC 0.24.5).",
+   "SEM CONEXÃO aparece também quando os dados chegam atrasados."
   ],
   "en": [
-   "The connection comes back faster after a drop. Over the internet, it takes about 1 to 2 seconds.",
-   "PITWALL and PITWALL WEB come back by themselves when PitSense restarts on the PC, without asking for a password.",
-   "DASHBOARD: the RADAR shows cars on the correct side. Opened without a connection, it uses the last screens you built and loads the new ones when the PC answers.",
-   "Typing a code now checks it right away. With PC 0.24.4, use the short code created on the pairing page, and the BUTTONS work that way too.",
-   "With PC 0.24.4, the app joins without sending the password over the network."
+   "With PC 0.24.5, the app uses far less network: the PC sends only what changed and only what the phone shows.",
+   "DASHBOARD: rpm, gear, speed, pedals and delta update up to 60 times per second (with PC 0.24.5).",
+   "BUTTONS: the border is grey while the tap travels and orange once the PC receives it. If the tap does not arrive within 2 seconds, the app tells you, and the PC does nothing late (with PC 0.24.5).",
+   "The \"no connection\" notice also shows when data arrives late."
   ],
   "es": [
-   "La conexión vuelve más rápido después de una caída. Por internet, tarda entre 1 y 2 segundos.",
-   "PITWALL y PITWALL WEB vuelven solos cuando PitSense se reinicia en el PC, sin pedir la contraseña.",
-   "DASHBOARD: el RADAR muestra los coches del lado correcto. Abierto sin conexión, usa las últimas pantallas que montaste y carga las nuevas cuando el PC responde.",
-   "Al escribir un código, se comprueba en el momento. Con el PC 0.24.4, usa el código corto de la página de emparejar, y los BOTONES también funcionan así.",
-   "Con el PC 0.24.4, la app entra sin enviar la contraseña por la red."
+   "Con el PC 0.24.5, la app gasta mucha menos red: el PC envía solo lo que cambió y solo lo que muestra el móvil.",
+   "DASHBOARD: vueltas del motor, marcha, velocidad, pedales y delta cambian hasta 60 veces por segundo (con el PC 0.24.5).",
+   "BOTONES: el borde es gris mientras el toque viaja y naranja cuando el PC lo recibe. Si el toque no llega en 2 segundos, la app avisa, y el PC no hace nada fuera de tiempo (con el PC 0.24.5).",
+   "El aviso de sin conexión aparece también cuando los datos llegan con retraso."
   ]
  }
 }

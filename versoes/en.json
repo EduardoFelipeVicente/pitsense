@@ -2,6 +2,18 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.24.5",
+   "d": "2026-12-23",
+   "n": [
+    "Lighter, faster pit wall: rpm, gear, speed, pedals and delta arrive up to 60 times per second, on your network and over the internet link, and the page only redraws what changed.",
+    "Slow internet: instead of building up delay, PitSense sends fewer updates per second and goes back to normal by itself when the internet improves.",
+    "Engineer's PC: after a drop, the last data stays on screen for up to 15 seconds, showing how old it is, and the connection comes back faster.",
+    "Phone: with app 0.8.4, live data uses far less network, and the PC refuses a button tap that arrives more than 1.5 seconds late.",
+    "OBS: the page uses the new, lighter format.",
+    "Driving charts: they show the last 20 seconds over the internet and on the phone too (it was 40)."
+   ]
+  },
+  {
    "v": "0.24.4",
    "d": "2026-12-23",
    "n": [
@@ -1081,6 +1093,16 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.4",
+   "d": "2026-12-23",
+   "n": [
+    "With PC 0.24.5, the app uses far less network: the PC sends only what changed and only what the phone shows.",
+    "DASHBOARD: rpm, gear, speed, pedals and delta update up to 60 times per second (with PC 0.24.5).",
+    "BUTTONS: the border is grey while the tap travels and orange once the PC receives it. If the tap does not arrive within 2 seconds, the app tells you, and the PC does nothing late (with PC 0.24.5).",
+    "The \"no connection\" notice also shows when data arrives late."
+   ]
+  },
   {
    "v": "0.8.3",
    "d": "2026-12-23",
