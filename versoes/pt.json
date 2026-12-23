@@ -2,6 +2,17 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.23.1",
+   "d": "2026-12-23",
+   "n": [
+    "QUANTO ELE FALA agora vale também para o carro ao lado: em MÍNIMO e POUCAS, sem o \"Limpo\", e o lado só quando chega um carro novo. \"Três lado a lado\" sai sempre.",
+    "Largada com franqueza: no verde, só \"Verde, verde, verde!\". No fim da primeira volta, o engenheiro diz se a largada foi boa ou ruim, com as posições, e no que se concentrar.",
+    "O aviso de largada não se repete mais durante a primeira volta.",
+    "Pneu superaquecendo sem parar, por exemplo depois de um toque: aviso urgente logo no começo, em qualquer frequência.",
+    "Limite de pista: aviso no primeiro corte, no terceiro e depois a cada três."
+   ]
+  },
+  {
    "v": "0.23.0",
    "d": "2026-12-23",
    "n": [

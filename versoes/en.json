@@ -2,6 +2,17 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.23.1",
+   "d": "2026-12-23",
+   "n": [
+    "HOW MUCH IT TALKS now also applies to cars alongside: on MINIMUM and FEW there is no \"Clear\", and the side is only called when a new car arrives. \"Three wide\" is always called.",
+    "An honest start: at the green light, just \"Green, green, green!\". At the end of the first lap, the engineer says whether the start was good or bad, with the positions, and what to focus on.",
+    "The start call no longer repeats during the first lap.",
+    "Tyre that keeps overheating, for example after contact: an urgent warning right at the beginning, at any frequency.",
+    "Track limits: called at the first cut, the third, and then every three."
+   ]
+  },
+  {
    "v": "0.23.0",
    "d": "2026-12-23",
    "n": [
