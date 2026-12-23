@@ -2,6 +2,15 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.24.1",
+   "d": "2026-12-23",
+   "n": [
+    "Pit wall: a tela TV do perfil Padrão tem uma montagem nova, com classificação, pneus, mapa, clima, combustível e os dados do PC numa tela só.",
+    "Celular, aba BOTÕES: os painéis PIT STOP e CARRO de fábrica foram refeitos, com cada botão num lugar pensado para a corrida. Entraram TC2, setas, modo chuva e recusar o plano de box.",
+    "Quem já montou os próprios painéis ou perfis continua com eles. Para usar os botões novos: DASHBOARD MOBILE › BOTÕES › VOLTAR AO PADRÃO, que substitui todos os seus painéis."
+   ]
+  },
+  {
    "v": "0.24.0",
    "d": "2026-12-23",
    "n": [

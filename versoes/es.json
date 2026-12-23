@@ -2,6 +2,15 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.24.1",
+   "d": "2026-12-23",
+   "n": [
+    "Pit wall: la pantalla TV del perfil predeterminado tiene un diseño nuevo, con clasificación, neumáticos, mapa, clima, combustible y los datos del PC en una sola pantalla.",
+    "Móvil, pestaña BOTONES: los paneles de fábrica PIT STOP y COCHE se rehicieron, con cada botón en un lugar pensado para la carrera. Se añadieron TC2, intermitentes, modo lluvia y rechazar el plan de box.",
+    "Quien ya montó sus propios paneles o perfiles los conserva. Para usar los botones nuevos, vuelve a los paneles predeterminados en la página BOTONES del dashboard móvil; esto sustituye todos tus paneles."
+   ]
+  },
+  {
    "v": "0.24.0",
    "d": "2026-12-23",
    "n": [

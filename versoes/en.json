@@ -2,6 +2,15 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.24.1",
+   "d": "2026-12-23",
+   "n": [
+    "Pit wall: the TV screen of the default profile has a new layout, with standings, tyres, map, weather, fuel and PC data on a single screen.",
+    "Phone, BUTTONS tab: the built-in PIT STOP and CAR panels were rebuilt, with every button placed with racing in mind. TC2, indicators, rain mode and rejecting the pit plan were added.",
+    "If you already made your own panels or profiles, you keep them. To use the new buttons, reset the panels to default in the BUTTONS page of the mobile dashboard; this replaces all your panels."
+   ]
+  },
+  {
    "v": "0.24.0",
    "d": "2026-12-23",
    "n": [
