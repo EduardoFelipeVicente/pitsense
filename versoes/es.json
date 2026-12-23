@@ -2,6 +2,15 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.24.2",
+   "d": "2026-12-23",
+   "n": [
+    "Móvil, DASHBOARD: la pantalla CARRERA de fábrica se rehízo y muestra 22 datos a la vez: marcha y delta en el centro, con TC, ABS, mapa, presiones, diferencias, tiempos, agua y daños alrededor.",
+    "Quien ya montó sus propias pantallas las conserva. Para usar la nueva, vuelve a las pantallas predeterminadas en la página DASHBOARD del dashboard móvil; esto sustituye todas tus pantallas del dashboard.",
+    "DASHBOARD MÓVIL: la página PANEL ahora se llama PITWALL MÓVIL. Ahí montas el pit wall del móvil o de la tablet. En la app del móvil sigue abriéndose en la pestaña PANEL."
+   ]
+  },
+  {
    "v": "0.24.1",
    "d": "2026-12-23",
    "n": [

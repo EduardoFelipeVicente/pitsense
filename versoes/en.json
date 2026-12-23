@@ -2,6 +2,15 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.24.2",
+   "d": "2026-12-23",
+   "n": [
+    "Phone, DASHBOARD: the built-in RACE screen was rebuilt and shows 22 items at once: gear and delta in the centre, with TC, ABS, map, pressures, gaps, lap times, water and damage around them.",
+    "If you already made your own screens, you keep them. To use the new one, reset the screens to default in the DASHBOARD page of the mobile dashboard; this replaces all your dashboard screens.",
+    "MOBILE DASHBOARD: the PANEL page is now called MOBILE PITWALL. That is where you build the pit wall for your phone or tablet. In the phone app it still opens in the PANEL tab."
+   ]
+  },
+  {
    "v": "0.24.1",
    "d": "2026-12-23",
    "n": [

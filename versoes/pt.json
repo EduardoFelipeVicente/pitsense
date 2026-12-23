@@ -2,6 +2,15 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.24.2",
+   "d": "2026-12-23",
+   "n": [
+    "Celular, DASHBOARD: a tela CORRIDA de fábrica foi refeita e mostra 22 informações de uma vez: marcha e delta no centro, com TC, ABS, mapa, pressões, diferenças, tempos, água e danos em volta.",
+    "Quem já montou as próprias telas continua com elas. Para usar a nova: DASHBOARD MOBILE › DASHBOARD › VOLTAR AO PADRÃO, que substitui todas as suas telas do dashboard.",
+    "DASHBOARD MOBILE: a página PAINEL agora se chama PITWALL MOBILE. É nela que você monta o pit wall do celular ou do tablet. No app do celular, ele continua abrindo na aba PAINEL."
+   ]
+  },
+  {
    "v": "0.24.1",
    "d": "2026-12-23",
    "n": [
