@@ -2,6 +2,22 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.25.0",
+   "d": "2026-12-23",
+   "n": [
+    "Faster engineer: the voice comes out almost at once, instead of waiting about 1 second. Urgent alerts are prepared in advance.",
+    "Instant spotter: the side is the first word and plays within milliseconds. In VIRTUAL ENGINEER, ALERTS, you choose how much he talks.",
+    "The engineer says the right thing: FEW, NORMAL and MANY levels that really differ, damage with its severity, and an end summary that is always spoken and includes the places you lost.",
+    "New phrases: the action comes first, and the most repeated alerts vary. You choose whether he calls rivals by number, by surname or by both.",
+    "ASK THE ENGINEER: in RADIO AND VOICE, WHEEL BUTTONS, one wheel button answers at once about fuel, tyres, rivals and more.",
+    "Fuel: fuel-only stops, the formation lap and what the app already learned in practice are now part of the numbers.",
+    "Rivals' stops: a drive-through no longer counts as a stop, and in a resumed race the stops already made come back.",
+    "COMPARE STOPS shows your position after everyone has stopped, and the PIT STOP PLAN shows the tyre sets already used.",
+    "Telemetry: recordings open in half the time. New SLIDE channel, and the replay map shows where the car is pointing.",
+    "Your files are protected against power cuts."
+   ]
+  },
+  {
    "v": "0.24.6",
    "d": "2026-12-23",
    "n": [

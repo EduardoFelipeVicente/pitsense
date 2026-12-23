@@ -2,6 +2,22 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.25.0",
+   "d": "2026-12-23",
+   "n": [
+    "Engenheiro mais rápido: a voz sai quase na hora, em vez de esperar cerca de 1 segundo. Avisos urgentes já ficam prontos antes.",
+    "Spotter imediato: o lado é a primeira palavra e toca em milésimos de segundo. Em ENGENHEIRO VIRTUAL, AVISOS, você escolhe quanto ele fala.",
+    "Engenheiro fala a coisa certa: níveis POUCAS, NORMAL e MUITAS de verdade diferentes, dano com a gravidade, resumo do fim sempre dito e com as posições perdidas.",
+    "Frases novas: a ação vem primeiro, e os avisos que mais se repetem variam. Você escolhe se ele chama os rivais pelo número, pelo sobrenome ou pelos dois.",
+    "PERGUNTAR AO ENGENHEIRO: em RÁDIO E VOZ, BOTÕES DO VOLANTE, um botão do volante responde na hora sobre combustível, pneus, rivais e mais.",
+    "Combustível: a parada só de combustível, a volta de apresentação e o que o app já sabe do treino entram na conta.",
+    "Paradas dos rivais: drive-through não conta mais como parada, e numa corrida retomada as paradas já feitas voltam.",
+    "COMPARAR PARADAS mostra a posição depois que todos pararem, e o PLANO DE PARADA mostra os jogos de pneus já usados.",
+    "Telemetria: gravações abrem na metade do tempo. Novo canal DERRAPAGEM, e o mapa da reprodução mostra para onde o carro aponta.",
+    "Seus arquivos ficam protegidos contra queda de energia."
+   ]
+  },
+  {
    "v": "0.24.6",
    "d": "2026-12-23",
    "n": [
