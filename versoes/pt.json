@@ -2,6 +2,20 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.24.6",
+   "d": "2026-12-23",
+   "n": [
+    "iPhone, iPad e qualquer navegador: DASHBOARD e BOTÕES abrem também por uma página do próprio PC, sem instalar app.",
+    "PITWALL MOBILE: a prévia do editor tem o tamanho da tela do seu celular, com o app 0.8.5.",
+    "Celular em tela cheia: com o app 0.8.5, as telas que você muda no PC aparecem sem reabrir.",
+    "Licença: a ativação e a renovação chegam mais rápido, dá para renovar no próprio aviso de vencimento, e um pedido recusado aparece no app com o motivo.",
+    "Feedback: você pode apagar o que enviou.",
+    "Nomes mais claros: DASHBOARD MOBILE agora é CELULAR, PLANEJADOR ENDURANCE é ENDURANCE, e as opções gerais dos overlays ficam em OVERLAYS, APARÊNCIA GERAL.",
+    "Privacidade: o quadro SEUS DIREITOS, em SOBRE, diz o que fica guardado, por quanto tempo e o que você pode pedir.",
+    "Atualização: o app procura a versão nova num endereço público e recusa um arquivo com assinatura errada."
+   ]
+  },
+  {
    "v": "0.24.5",
    "d": "2026-12-23",
    "n": [
@@ -1093,6 +1107,16 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.5",
+   "d": "2026-12-23",
+   "n": [
+    "Tela cheia: segure o dedo por 1 segundo para abrir um menu com modo noturno, brilho, texto grande e SAIR. O voltar do Android continua saindo direto.",
+    "DASHBOARD e BOTÕES: as telas que você muda no PC aparecem sem reabrir (com o PC 0.24.6).",
+    "PITWALL: o PC sabe o tamanho da sua tela e mostra a prévia igual (com o PC 0.24.6).",
+    "Uso de dados: o quadro SEUS DIREITOS diz o que fica guardado, por quanto tempo e o que você pode pedir."
+   ]
+  },
   {
    "v": "0.8.4",
    "d": "2026-12-23",

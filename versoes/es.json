@@ -2,6 +2,20 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.24.6",
+   "d": "2026-12-23",
+   "n": [
+    "iPhone, iPad y cualquier navegador: DASHBOARD y BOTONES se abren también desde una página de tu propio PC, sin instalar la app.",
+    "PITWALL MOBILE: la vista previa del editor tiene el tamaño de la pantalla de tu celular, con la app 0.8.5.",
+    "Celular en pantalla completa: con la app 0.8.5, las pantallas que cambias en el PC aparecen sin volver a abrir.",
+    "Licencia: la activación y la renovación llegan más rápido, puedes renovar en el propio aviso de vencimiento, y una solicitud rechazada aparece en la app con el motivo.",
+    "Feedback: puedes borrar lo que enviaste.",
+    "Nombres más claros: DASHBOARD MOBILE ahora es CELULAR, y las opciones generales de los overlays están en OVERLAYS, APARIENCIA GENERAL.",
+    "Privacidad: el cuadro TUS DERECHOS, en ACERCA DE, dice qué se guarda, por cuánto tiempo y qué puedes pedir.",
+    "Actualización: la app busca la versión nueva en una dirección pública y rechaza un archivo con la firma incorrecta."
+   ]
+  },
+  {
    "v": "0.24.5",
    "d": "2026-12-23",
    "n": [
@@ -1093,6 +1107,16 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.5",
+   "d": "2026-12-23",
+   "n": [
+    "Pantalla completa: mantén el dedo 1 segundo para abrir un menú con modo nocturno, brillo, texto grande y SALIR. El botón atrás de Android sigue saliendo al instante.",
+    "DASHBOARD y BOTONES: las pantallas que cambias en el PC aparecen sin volver a abrir (con el PC 0.24.6).",
+    "PITWALL: el PC conoce el tamaño de tu pantalla y muestra la vista previa igual (con el PC 0.24.6).",
+    "Uso de datos: el cuadro TUS DERECHOS dice qué se guarda, por cuánto tiempo y qué puedes pedir."
+   ]
+  },
   {
    "v": "0.8.4",
    "d": "2026-12-23",

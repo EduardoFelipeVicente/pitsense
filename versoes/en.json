@@ -2,6 +2,20 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.24.6",
+   "d": "2026-12-23",
+   "n": [
+    "iPhone, iPad and any browser: DASHBOARD and BUTTONS also open from a page served by your PC, with no app to install.",
+    "MOBILE PITWALL: the editor preview has the size of your phone's screen, with app 0.8.5.",
+    "Phone in full screen: with app 0.8.5, the screens you change on the PC show up without reopening.",
+    "License: activation and renewal arrive faster, you can renew from the expiry notice itself, and a refused request shows in the app with the reason.",
+    "Feedback: you can delete what you sent.",
+    "Clearer names: MOBILE DASHBOARD is now PHONE, ENDURANCE PLANNER is ENDURANCE, and the general overlay options are in OVERLAYS, OVERALL LOOK.",
+    "Privacy: the YOUR RIGHTS card, in ABOUT, says what is stored, for how long and what you can ask for.",
+    "Updates: the app looks for the new version at a public address and refuses a file with a wrong signature."
+   ]
+  },
+  {
    "v": "0.24.5",
    "d": "2026-12-23",
    "n": [
@@ -1093,6 +1107,16 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.5",
+   "d": "2026-12-23",
+   "n": [
+    "Full screen: hold your finger for 1 second to open a menu with night mode, brightness, large text and EXIT. Android back still leaves at once.",
+    "DASHBOARD and BUTTONS: the screens you change on the PC show up without reopening (with PC 0.24.6).",
+    "PITWALL: the PC knows your screen size and shows a matching preview (with PC 0.24.6).",
+    "Data use: the YOUR RIGHTS card says what is stored, for how long and what you can ask for."
+   ]
+  },
   {
    "v": "0.8.4",
    "d": "2026-12-23",

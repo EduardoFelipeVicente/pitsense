@@ -1,23 +1,23 @@
 {
- "v": "0.8.4",
+ "v": "0.8.5",
  "n": {
   "pt": [
-   "Com o PC 0.24.5, o app gasta muito menos rede: o PC manda só o que mudou e só o que o celular mostra.",
-   "DASHBOARD: giro, marcha, velocidade, pedais e delta mudam até 60 vezes por segundo (com o PC 0.24.5).",
-   "BOTÕES: a borda fica cinza enquanto o toque viaja e laranja quando o PC recebe. Se o toque não chegar em 2 segundos, o app avisa, e o PC não faz nada fora de hora (com o PC 0.24.5).",
-   "SEM CONEXÃO aparece também quando os dados chegam atrasados."
+   "Tela cheia: segure o dedo por 1 segundo para abrir um menu com modo noturno, brilho, texto grande e SAIR. O voltar do Android continua saindo direto.",
+   "DASHBOARD e BOTÕES: as telas que você muda no PC aparecem sem reabrir (com o PC 0.24.6).",
+   "PITWALL: o PC sabe o tamanho da sua tela e mostra a prévia igual (com o PC 0.24.6).",
+   "Uso de dados: o quadro SEUS DIREITOS diz o que fica guardado, por quanto tempo e o que você pode pedir."
   ],
   "en": [
-   "With PC 0.24.5, the app uses far less network: the PC sends only what changed and only what the phone shows.",
-   "DASHBOARD: rpm, gear, speed, pedals and delta update up to 60 times per second (with PC 0.24.5).",
-   "BUTTONS: the border is grey while the tap travels and orange once the PC receives it. If the tap does not arrive within 2 seconds, the app tells you, and the PC does nothing late (with PC 0.24.5).",
-   "The \"no connection\" notice also shows when data arrives late."
+   "Full screen: hold your finger for 1 second to open a menu with night mode, brightness, large text and EXIT. Android back still leaves at once.",
+   "DASHBOARD and BUTTONS: the screens you change on the PC show up without reopening (with PC 0.24.6).",
+   "PITWALL: the PC knows your screen size and shows a matching preview (with PC 0.24.6).",
+   "Data use: the YOUR RIGHTS card says what is stored, for how long and what you can ask for."
   ],
   "es": [
-   "Con el PC 0.24.5, la app gasta mucha menos red: el PC envía solo lo que cambió y solo lo que muestra el móvil.",
-   "DASHBOARD: vueltas del motor, marcha, velocidad, pedales y delta cambian hasta 60 veces por segundo (con el PC 0.24.5).",
-   "BOTONES: el borde es gris mientras el toque viaja y naranja cuando el PC lo recibe. Si el toque no llega en 2 segundos, la app avisa, y el PC no hace nada fuera de tiempo (con el PC 0.24.5).",
-   "El aviso de sin conexión aparece también cuando los datos llegan con retraso."
+   "Pantalla completa: mantén el dedo 1 segundo para abrir un menú con modo nocturno, brillo, texto grande y SALIR. El botón atrás de Android sigue saliendo al instante.",
+   "DASHBOARD y BOTONES: las pantallas que cambias en el PC aparecen sin volver a abrir (con el PC 0.24.6).",
+   "PITWALL: el PC conoce el tamaño de tu pantalla y muestra la vista previa igual (con el PC 0.24.6).",
+   "Uso de datos: el cuadro TUS DERECHOS dice qué se guarda, por cuánto tiempo y qué puedes pedir."
   ]
  }
 }
