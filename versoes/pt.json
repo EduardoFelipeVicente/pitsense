@@ -2,6 +2,18 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.24.0",
+   "d": "2026-12-23",
+   "n": [
+    "Modo Rage: o engenheiro solta um palavrão nos grandes momentos, no máximo 4 vezes por hora e sem repetir frase na mesma corrida. Só um acontecimento enorme passa disso, como 3 rodadas seguidas ou uma vitória.",
+    "Rage censurado: o mesmo, com bipe na voz e asteriscos no texto. Bom para transmissão.",
+    "Os dois vêm desligados. Para ligar: tela do engenheiro, opção HUMOR.",
+    "A análise agora diz qual foi o erro: rodada, freada perdida, saída do traçado ou corte, com a curva e o tempo perdido. Mostra também o erro que se repete na mesma curva.",
+    "O engenheiro avisa a rodada e o erro que se repete no mesmo lugar. Dá para desligar em AVISOS.",
+    "Freada perdida e saída do traçado precisam de 3 voltas inteiras para comparar. A rodada só é reconhecida nas gravações feitas a partir desta versão."
+   ]
+  },
+  {
    "v": "0.23.2",
    "d": "2026-12-23",
    "n": [

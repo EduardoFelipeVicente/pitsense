@@ -2,6 +2,18 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.24.0",
+   "d": "2026-12-23",
+   "n": [
+    "Modo Rage: el ingeniero suelta una palabrota en los grandes momentos, como máximo 4 veces por hora y sin repetir frase en la misma carrera. Solo algo enorme pasa de ahí, como 3 trompos seguidos o una victoria.",
+    "Rage censurado: lo mismo, con un pitido en la voz y asteriscos en el texto. Bueno para transmitir.",
+    "Los dos vienen desactivados. Para activarlos: pantalla del ingeniero, opción HUMOR.",
+    "El análisis ahora dice cuál fue el error: trompo, frenada pasada, salida de la trazada o corte, con la curva y el tiempo perdido. También muestra el error que se repite en la misma curva.",
+    "El ingeniero avisa del trompo y del error que se repite en el mismo sitio. Se puede desactivar en AVISOS.",
+    "La frenada pasada y la salida de la trazada necesitan 3 vueltas completas para comparar. Los trompos solo se reconocen en las grabaciones hechas desde esta versión."
+   ]
+  },
+  {
    "v": "0.23.2",
    "d": "2026-12-23",
    "n": [

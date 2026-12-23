@@ -2,6 +2,18 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.24.0",
+   "d": "2026-12-23",
+   "n": [
+    "Rage mode: the engineer swears at the big moments, at most 4 times an hour and never repeating a line in the same race. Only something huge goes over that, such as 3 spins in a row or a win.",
+    "Censored rage: the same, with a bleep over the voice and asterisks in the text. Good for streaming.",
+    "Both are off by default. To turn them on: engineer screen, MOOD option.",
+    "The analysis now names the error: spin, missed braking, off line or corner cut, with the corner and the time lost. It also shows errors repeated at the same corner.",
+    "The engineer calls out a spin and an error repeated in the same place. You can turn this off in ALERTS.",
+    "Missed braking and off line need 3 full laps to compare. Spins are only recognised in recordings made from this version on."
+   ]
+  },
+  {
    "v": "0.23.2",
    "d": "2026-12-23",
    "n": [
