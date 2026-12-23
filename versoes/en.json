@@ -2,6 +2,13 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.24.3",
+   "d": "2026-12-23",
+   "n": [
+    "The texts on the PC follow the new tab names in the phone app (version 0.8.2): PANEL is now PITWALL, and PIT WALL is now PITWALL WEB."
+   ]
+  },
+  {
    "v": "0.24.2",
    "d": "2026-12-23",
    "n": [
@@ -1059,6 +1066,14 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.2",
+   "d": "2026-12-23",
+   "n": [
+    "The tabs have new names: PANEL is now PITWALL, and PIT WALL is now PITWALL WEB.",
+    "PITWALL opens the pit wall you built on the PC, in MOBILE DASHBOARD › MOBILE PITWALL. PITWALL WEB is the same page that opens in the browser."
+   ]
+  },
   {
    "v": "0.8.1",
    "d": "2026-12-23",

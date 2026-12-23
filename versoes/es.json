@@ -2,6 +2,13 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.24.3",
+   "d": "2026-12-23",
+   "n": [
+    "Los textos del PC siguen los nombres nuevos de las pestañas de la app del móvil (versión 0.8.2): PANEL ahora es PITWALL, y PIT WALL ahora es PITWALL WEB."
+   ]
+  },
+  {
    "v": "0.24.2",
    "d": "2026-12-23",
    "n": [
@@ -1059,6 +1066,14 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.2",
+   "d": "2026-12-23",
+   "n": [
+    "Las pestañas cambiaron de nombre: PANEL ahora es PITWALL, y PIT WALL ahora es PITWALL WEB.",
+    "PITWALL abre el pit wall que montaste en el PC, en DASHBOARD MÓVIL › PITWALL MÓVIL. PITWALL WEB es la misma página que se abre en el navegador."
+   ]
+  },
   {
    "v": "0.8.1",
    "d": "2026-12-23",

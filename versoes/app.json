@@ -1,14 +1,17 @@
 {
- "v": "0.8.1",
+ "v": "0.8.2",
  "n": {
   "pt": [
-   "Previsão de chuva em tempo real: com o tempo do jogo acelerado, \"10 min\" vira, por exemplo, \"12 s\". Precisa do PitSense 0.23.0 no PC."
+   "As abas mudaram de nome: PAINEL agora é PITWALL, e PIT WALL agora é PITWALL WEB.",
+   "PITWALL abre o pit wall que você montou no PC, em DASHBOARD MOBILE › PITWALL MOBILE. PITWALL WEB é a mesma página que abre no navegador."
   ],
   "en": [
-   "Rain forecast in real time: with the game's time sped up, \"10 min\" becomes \"12 s\", for example. Requires PitSense 0.23.0 on the PC."
+   "The tabs have new names: PANEL is now PITWALL, and PIT WALL is now PITWALL WEB.",
+   "PITWALL opens the pit wall you built on the PC, in MOBILE DASHBOARD › MOBILE PITWALL. PITWALL WEB is the same page that opens in the browser."
   ],
   "es": [
-   "Pronóstico de lluvia en tiempo real: con el tiempo del juego acelerado, \"10 min\" pasa a ser, por ejemplo, \"12 s\". Requiere PitSense 0.23.0 en el PC."
+   "Las pestañas cambiaron de nombre: PANEL ahora es PITWALL, y PIT WALL ahora es PITWALL WEB.",
+   "PITWALL abre el pit wall que montaste en el PC, en DASHBOARD MÓVIL › PITWALL MÓVIL. PITWALL WEB es la misma página que se abre en el navegador."
   ]
  }
 }

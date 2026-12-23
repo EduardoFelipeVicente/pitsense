@@ -2,6 +2,13 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.24.3",
+   "d": "2026-12-23",
+   "n": [
+    "Os textos do PC acompanham os nomes novos das abas do app do celular (versão 0.8.2): PAINEL virou PITWALL, e PIT WALL virou PITWALL WEB."
+   ]
+  },
+  {
    "v": "0.24.2",
    "d": "2026-12-23",
    "n": [
@@ -1059,6 +1066,14 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.2",
+   "d": "2026-12-23",
+   "n": [
+    "As abas mudaram de nome: PAINEL agora é PITWALL, e PIT WALL agora é PITWALL WEB.",
+    "PITWALL abre o pit wall que você montou no PC, em DASHBOARD MOBILE › PITWALL MOBILE. PITWALL WEB é a mesma página que abre no navegador."
+   ]
+  },
   {
    "v": "0.8.1",
    "d": "2026-12-23",
