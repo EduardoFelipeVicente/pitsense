@@ -2,6 +2,15 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.46.0",
+   "d": "2026-12-24",
+   "n": [
+    "Na primeira abertura, o PitSense pergunta como o engenheiro deve te chamar. Dá para mudar depois em ENGENHEIRO VIRTUAL, e a chave \"Chamar pelo nome\" desliga isso.",
+    "ENDURANCE: o piloto 1 é sempre você. A chave \"Correr sozinho\" faz o plano só com você, sem apagar os outros pilotos.",
+    "Com mais de um piloto, o engenheiro chama quem está no carro, pela ordem dos stints. Ao abrir outro plano, os nomes na tela agora são os dele."
+   ]
+  },
+  {
    "v": "0.45.0",
    "d": "2026-12-24",
    "n": [

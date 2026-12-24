@@ -2,6 +2,15 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.46.0",
+   "d": "2026-12-24",
+   "n": [
+    "La primera vez que se abre, PitSense pregunta cómo debe llamarte el ingeniero. Puedes cambiarlo después en INGENIERO VIRTUAL, y el interruptor \"Llamar por el nombre\" lo apaga.",
+    "RESISTENCIA: el piloto 1 siempre eres tú. El interruptor \"Correr solo\" hace el plan solo contigo, sin borrar a los otros pilotos.",
+    "Con más de un piloto, el ingeniero llama a quien está en el coche, según el orden de los stints. Al abrir otro plan, los nombres en pantalla ahora son los suyos."
+   ]
+  },
+  {
    "v": "0.45.0",
    "d": "2026-12-24",
    "n": [

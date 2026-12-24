@@ -2,6 +2,15 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.46.0",
+   "d": "2026-12-24",
+   "n": [
+    "The first time it opens, PitSense asks what the engineer should call you. You can change it later in VIRTUAL ENGINEER, and the \"Call by name\" switch turns it off.",
+    "ENDURANCE: driver 1 is always you. The \"Race alone\" switch makes the plan with only you, without deleting the other drivers.",
+    "With more than one driver, the engineer calls whoever is in the car, following the stint order. When you open another plan, the names on screen are now that plan's."
+   ]
+  },
+  {
    "v": "0.45.0",
    "d": "2026-12-24",
    "n": [
