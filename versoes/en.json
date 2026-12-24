@@ -2,6 +2,18 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.31.0",
+   "d": "2026-12-24",
+   "n": [
+    "Puncture: the engineer warns you when one tyre loses pressure on its own and calls you in. In the TYRES overlay, that tyre's pressure turns red.",
+    "Drying track: on wets, he calls you in for slicks within 2 laps, or says a stop won't pay off. With sped-up weather, he reminds you it could get wet again.",
+    "Stint summary in the box: with the car stopped, he gives laps, average and best, plus what mattered most: fuel, pace loss or the difference to the previous stint. From the NORMAL level up.",
+    "Stopping before the rival: stuck behind a car for 3 laps with a mandatory stop still to make, he tells you that stopping now puts you back in clear air. From the NORMAL level up.",
+    "Sectors: when you ask about a rival, he also says in which sector you gain or lose the most.",
+    "Qualifying and practice: 5-minute warning. In qualifying, also last flying lap and last chance to leave the pits."
+   ]
+  },
+  {
    "v": "0.30.0",
    "d": "2026-12-24",
    "n": [

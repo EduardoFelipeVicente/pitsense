@@ -2,6 +2,18 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.31.0",
+   "d": "2026-12-24",
+   "n": [
+    "Furo: o engenheiro avisa quando um pneu perde pressão sozinho e pede box. No overlay PNEUS, a pressão desse pneu fica vermelha.",
+    "Pista secando: com pneu de chuva, ele chama para o slick em até 2 voltas, ou diz que não compensa parar. Com o tempo acelerado, lembra que pode molhar de novo.",
+    "Resumo do stint no box: com o carro parado, ele diz voltas, média e melhor, e o que mais pesou no stint: combustível, perda de ritmo ou a diferença para o stint anterior. Do nível NORMAL para cima.",
+    "Parar antes do rival: preso atrás de um carro há 3 voltas, com parada obrigatória por fazer, ele avisa que parando agora você volta com pista livre. Do nível NORMAL para cima.",
+    "Setores: ao perguntar sobre um rival, ele também diz em qual setor você ganha ou perde mais.",
+    "Classificação e treino: avisos de 5 minutos para o fim. Na classificação, também última volta rápida e última chance de sair do box."
+   ]
+  },
+  {
    "v": "0.30.0",
    "d": "2026-12-24",
    "n": [

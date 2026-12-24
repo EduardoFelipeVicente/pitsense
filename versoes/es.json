@@ -2,6 +2,18 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.31.0",
+   "d": "2026-12-24",
+   "n": [
+    "Pinchazo: el ingeniero avisa cuando un neumático pierde presión solo y te llama a boxes. En el overlay NEUMÁTICOS, la presión de ese neumático se pone en rojo.",
+    "Pista secándose: con neumáticos de lluvia, te llama por slicks en 2 vueltas como máximo, o dice que no compensa parar. Con el tiempo acelerado, recuerda que puede volver a mojarse.",
+    "Resumen del stint en boxes: con el coche parado, dice vueltas, media y mejor, y lo que más pesó: combustible, pérdida de ritmo o la diferencia con el stint anterior. Desde el nivel NORMAL.",
+    "Parar antes que el rival: atascado detrás de un coche durante 3 vueltas, con una parada obligatoria pendiente, avisa que si paras ahora vuelves con pista libre. Desde el nivel NORMAL.",
+    "Sectores: al preguntar por un rival, también dice en qué sector ganas o pierdes más.",
+    "Clasificación y práctica: aviso de 5 minutos. En clasificación, también última vuelta rápida y última oportunidad de salir de boxes."
+   ]
+  },
+  {
    "v": "0.30.0",
    "d": "2026-12-24",
    "n": [
