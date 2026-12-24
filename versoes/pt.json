@@ -2,6 +2,20 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.32.0",
+   "d": "2026-12-24",
+   "n": [
+    "REPRODUTOR: erros, paradas e trocas de posição marcados na barra. Clique numa marca ou use os botões EVENTO ANTERIOR e PRÓXIMO EVENTO para ir direto ao momento.",
+    "REPRODUTOR: atalhos do teclado para pausar, pular de evento e trocar de volta. A lista fica no botão MOSTRAR.",
+    "REPRODUTOR: a volta de apresentação conta desde que o carro começa a andar, e a primeira volta conta só depois da largada. O tempo parado no menu não entra mais.",
+    "RELATÓRIO: gráfico de ritmo com um ponto por volta. Clique num ponto e a volta abre no reprodutor.",
+    "RELATÓRIO: cada erro de pilotagem ganhou um botão que abre o reprodutor na hora em que aconteceu.",
+    "RELATÓRIO: botão PLANILHA, para salvar todas as voltas ou uma volta inteira e abrir no Excel.",
+    "ANÁLISE: a pista pintada por velocidade, freio ou tempo perdido. Clique na pista para ver o ponto no gráfico.",
+    "ANÁLISE: botão USAR COMO REFERÊNCIA, que faz de uma volta gravada a sua referência no delta."
+   ]
+  },
+  {
    "v": "0.31.0",
    "d": "2026-12-24",
    "n": [

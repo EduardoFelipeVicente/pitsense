@@ -2,6 +2,20 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.32.0",
+   "d": "2026-12-24",
+   "n": [
+    "REPRODUCTOR: errores, paradas y cambios de posición marcados en la barra. Haz clic en una marca o usa los botones de evento anterior y siguiente para ir directo al momento.",
+    "REPRODUCTOR: atajos de teclado para pausar, saltar de evento y cambiar de vuelta. La lista está en el botón MOSTRAR.",
+    "REPRODUCTOR: la vuelta de formación cuenta desde que el coche empieza a moverse, y la primera vuelta cuenta solo después de la salida. El tiempo parado en el menú ya no entra.",
+    "INFORME: gráfico de ritmo con un punto por vuelta. Haz clic en un punto y la vuelta se abre en el reproductor.",
+    "INFORME: cada error de pilotaje tiene un botón que abre el reproductor en el momento en que ocurrió.",
+    "INFORME: botón de hoja de cálculo, para guardar todas las vueltas o una vuelta entera y abrirla en Excel.",
+    "ANÁLISIS: la pista pintada por velocidad, freno o tiempo perdido. Haz clic en la pista para ver el punto en el gráfico.",
+    "ANÁLISIS: botón para usar una vuelta grabada como tu referencia en el delta."
+   ]
+  },
+  {
    "v": "0.31.0",
    "d": "2026-12-24",
    "n": [

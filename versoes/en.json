@@ -2,6 +2,20 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.32.0",
+   "d": "2026-12-24",
+   "n": [
+    "PLAYER: mistakes, stops and position changes marked on the bar. Click a mark or use the PREVIOUS EVENT and NEXT EVENT buttons to go straight to the moment.",
+    "PLAYER: keyboard shortcuts to pause, jump between events and change laps. The list is under the SHOW button.",
+    "PLAYER: the formation lap counts from when the car starts moving, and the first lap counts only after the start. Time spent stopped in the menu is no longer included.",
+    "REPORT: pace chart with one dot per lap. Click a dot and the lap opens in the player.",
+    "REPORT: each driving mistake now has a button that opens the player at the moment it happened.",
+    "REPORT: spreadsheet button, to save all laps or one whole lap and open it in Excel.",
+    "ANALYSIS: the track painted by speed, braking or time lost. Click the track to see that point on the chart.",
+    "ANALYSIS: a button to use a recorded lap as your reference in the delta."
+   ]
+  },
+  {
    "v": "0.31.0",
    "d": "2026-12-24",
    "n": [
