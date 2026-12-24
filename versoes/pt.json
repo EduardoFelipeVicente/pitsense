@@ -2,6 +2,15 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.48.0",
+   "d": "2026-12-24",
+   "n": [
+    "Guia de acertos completo: agora são 28 ajustes. Entraram composto, cambagem, convergência, cáster, relação da direção, TC2, molas, batentes, força do freio, amortecedores, splitter e combustível.",
+    "Dois casos novos em PELO CARRO: \"A frente demora a responder\" e \"O carro pula nas zebras\". Os outros ganharam mais opções do que mexer.",
+    "Em MEUS SETUPS, o \"?\" que explica o ajuste aparece também nestes novos."
+   ]
+  },
+  {
    "v": "0.47.0",
    "d": "2026-12-24",
    "n": [

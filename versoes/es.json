@@ -2,6 +2,15 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.48.0",
+   "d": "2026-12-24",
+   "n": [
+    "Guía de setups completa: ahora son 28 ajustes. Se suman compuesto, caída, convergencia, avance, relación de dirección, TC2, muelles, topes, fuerza de freno, amortiguadores, splitter y combustible.",
+    "Dos casos nuevos en POR EL COCHE: \"El morro tarda en responder\" y \"El coche salta en los pianos\". Los demás tienen más opciones para cambiar.",
+    "En MIS SETUPS, el \"?\" que explica el ajuste aparece también en los nuevos."
+   ]
+  },
+  {
    "v": "0.47.0",
    "d": "2026-12-24",
    "n": [
