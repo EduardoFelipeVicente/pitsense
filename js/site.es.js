@@ -91,24 +91,24 @@ const PW=[
 
 /* ---------- o que o engenheiro virtual fala: [ícone, assunto, explicação, áudio, fala] ---------- */
 const SAYS=[
- ["⛽",_("Combustible y paradas"),_("Consumo, vueltas que alcanza, cuánto repostar y qué hacer en cada parada."),"combustivel",_("Combustible para 7 vueltas. Planea la parada.")],
- ["🛞",_("Neumáticos y frenos"),_("Desgaste, temperatura, neumáticos fríos, presiones fuera de rango y freno demasiado caliente o frío."),"pneus",_("Presiones altas, 0,6 psi por encima. Quita en la próxima parada.")],
- ["🏁",_("Rivales y gaps"),_("A quién alcanzas, quién te alcanza, ritmo y rival entrando en boxes."),"rivais",_("Sacándole 3 décimas por vuelta al 44. Lo alcanzas en 5 vueltas.")],
+ ["⛽",_("Combustible y paradas"),_("Consumo, vueltas que alcanza, cuánto repostar y qué hacer en cada parada."),"combustivel",_("Combustible solo para 2 vueltas más. Para antes.")],
+ ["🛞",_("Neumáticos y frenos"),_("Desgaste, temperatura, neumáticos fríos, presiones fuera de rango y freno demasiado caliente o frío."),"pneus",_("Sobran 0,6 psi en caliente. En la parada, baja eso en frío.")],
+ ["🏁",_("Rivales y gaps"),_("A quién alcanzas, quién te alcanza, ritmo y rival entrando en boxes."),"rivais",_("Alcanzas al 44 en 5 vueltas. Le sacas 3 décimas por vuelta.")],
  ["🚩",_("Banderas, sanciones y daños"),_("Sanción con el motivo, limitador olvidado, coche parado delante y el coste del daño."),"bandeiras",_("Coche parado delante, a unos 300 metros. Cuidado.")],
  ["🌧️",_("Clima"),_("Lluvia en camino, pista secándose y el momento de cambiar a lluvia o a seco."),"clima",_("Llega lluvia en 10 minutos, revisa el compuesto.")],
- ["🏆",_("Final y resistencia"),_("Aviso antes del final del stint y un resumen hablado al final de la carrera."),"fim",_("Fin de carrera, P3. Ganaste 5 posiciones. Mejor vuelta 1 minuto y 48,4. Una parada. Carrera limpia, sin toques. Buen trabajo.")],
+ ["🏆",_("Final y resistencia"),_("Aviso antes del final del stint y un resumen hablado al final de la carrera."),"fim",_("Fin de carrera: P3. Saliste P8, ganaste 5 posiciones. Carrera limpia, sin toques. Mejor vuelta 1 minuto y 48,4. Gran carrera, enhorabuena.")],
 ];
-const FALA={spotter:_("Coche a la izquierda. Libre."),dica:_("Consejo: en Lesmo 1 pierdes 0,24 de media frente a tu mejor ahí. Frenas 12 metros antes que tu referencia. Puede ser la causa.")};
+const FALA={spotter:_("¡Izquierda! Izquierda libre."),dica:_("Consejo: en Lesmo 1 pierdes 0,24 de media frente a tu mejor ahí. Frenas 12 metros antes que tu referencia. Puede ser la causa.")};
 
 /* ---------- exemplo: uma corrida com o PitSense. As falas (aqui e no resto do site) são as frases do app, com números de exemplo;
    os áudios em audio/ foram feitos com as mesmas vozes e o mesmo efeito de rádio ---------- */
 const STORY=[
  [_("Antes de la carrera"),_("Todo listo en una pantalla"),_("En PREPARAR, elige el tipo de carrera. PitSense revisa el juego, los overlays, el ingeniero y el plan, y muestra solo lo que falta."),"passo-preparar"],
  [_("En la parrilla"),_("El briefing"),_("Duración, paradas, litros y a quién vigilar: en pantalla, en el celular o hablado solo antes de la salida."),"virtual-briefing",["briefing",_("Carrera de 60 minutos, unas 33 vueltas. 1 parada. Sal con 63 litros. Vigila al 44: sale detrás y fue 2 décimas más rápido.")],"virtual"],
- [_("Vuelta 1"),_("Alguien a tu lado"),_("En la salida no da tiempo a mirar el espejo. El spotter habla al instante, y el Radar y el Punto ciego muestran el mismo coche."),"virtual-spotter",["spotter",_("Coche a la izquierda. Libre.")],"virtual"],
- [_("Vuelta 13"),_("A la caza del coche de delante"),_("Los overlays muestran la diferencia. El ingeniero hace la cuenta: cuánto recortas por vuelta y cuándo lo alcanzas."),"inicio-abertura",["rivais",_("Sacándole 3 décimas por vuelta al 44. Lo alcanzas en 5 vueltas.")],"overlays"],
+ [_("Vuelta 1"),_("Alguien a tu lado"),_("En la salida no da tiempo a mirar el espejo. El spotter habla al instante, y el Radar y el Punto ciego muestran el mismo coche."),"virtual-spotter",["spotter",_("¡Izquierda! Izquierda libre.")],"virtual"],
+ [_("Vuelta 13"),_("A la caza del coche de delante"),_("Los overlays muestran la diferencia. El ingeniero hace la cuenta: cuánto recortas por vuelta y cuándo lo alcanzas."),"inicio-abertura",["rivais",_("Alcanzas al 44 en 5 vueltas. Le sacas 3 décimas por vuelta.")],"overlays"],
  [_("Vuelta 17"),_("La parada en boxes"),_("El ingeniero del equipo envía el plan, lo aceptas con un botón del volante y PitSense ajusta el MFD, la pantalla de boxes de ACC."),"real-plano",["boxpronto",_("Box listo: 48 litros.")],"real"],
- [_("Bandera a cuadros"),_("El resultado"),_("El resumen se oye en la radio, y la tarjeta de la carrera queda lista para guardar, copiar o enviar a Discord."),"mais-cartao",["fim",_("Fin de carrera, P3. Ganaste 5 posiciones. Mejor vuelta 1 minuto y 48,4. Una parada. Carrera limpia, sin toques. Buen trabajo.")]],
+ [_("Bandera a cuadros"),_("El resultado"),_("El resumen se oye en la radio, y la tarjeta de la carrera queda lista para guardar, copiar o enviar a Discord."),"mais-cartao",["fim",_("Fin de carrera: P3. Saliste P8, ganaste 5 posiciones. Carrera limpia, sin toques. Mejor vuelta 1 minuto y 48,4. Gran carrera, enhorabuena.")]],
  [_("Después"),_("Dónde quedó el tiempo"),_("El informe señala la curva, cuánto cuesta por vuelta y qué entrenar, con una meta en números."),"analise-relatorio",null,"analise"],
 ];
 

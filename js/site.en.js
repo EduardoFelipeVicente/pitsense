@@ -91,24 +91,24 @@ const PW=[
 
 /* ---------- o que o engenheiro virtual fala: [ícone, assunto, explicação, áudio, fala] ---------- */
 const SAYS=[
- ["⛽",_("Fuel and stops"),_("Consumption, laps left, how much to add and what to do at each stop."),"combustivel",_("Fuel for 7 laps. Plan the stop.")],
- ["🛞",_("Tyres and brakes"),_("Wear, temperature, cold tyres, pressures off target and brakes too hot or too cold."),"pneus",_("Pressures high, 0.6 psi over. Take some out at the next stop.")],
- ["🏁",_("Rivals and gaps"),_("Who you're catching, who's catching you, pace and a rival pitting."),"rivais",_("Gaining 3 tenths a lap on the 44. Catching in 5 laps.")],
+ ["⛽",_("Fuel and stops"),_("Consumption, laps left, how much to add and what to do at each stop."),"combustivel",_("Only 2 laps of fuel left. Pit before that.")],
+ ["🛞",_("Tyres and brakes"),_("Wear, temperature, cold tyres, pressures off target and brakes too hot or too cold."),"pneus",_("Hot pressures are 0.6 psi high. Take that off the cold pressure at the stop.")],
+ ["🏁",_("Rivals and gaps"),_("Who you're catching, who's catching you, pace and a rival pitting."),"rivais",_("You'll catch the 44 in 5 laps. Gaining 3 tenths a lap.")],
  ["🚩",_("Flags, penalties and damage"),_("Penalty with the reason, forgotten limiter, stopped car ahead and the cost of the damage."),"bandeiras",_("Stopped car ahead, about 300 meters. Careful.")],
  ["🌧️",_("Weather"),_("Rain coming, track drying and when to switch to wets or slicks."),"clima",_("Rain is coming in 10 minutes, check the compound.")],
- ["🏆",_("Finish and endurance"),_("A warning before the end of the stint and a spoken summary at the end of the race."),"fim",_("Race over, P3. You gained 5 positions. Best lap 1 minute 48.4. One stop. Clean race, no contact. Good job.")],
+ ["🏆",_("Finish and endurance"),_("A warning before the end of the stint and a spoken summary at the end of the race."),"fim",_("Race over: P3. Started P8, gained 5 positions. Clean race, no contact. Best lap 1 minute 48.4. Great race, congratulations.")],
 ];
-const FALA={spotter:_("Car left. Clear."),dica:_("Tip: in Lesmo 1 you lose 0.24 on average to your best there. You brake 12 metres earlier than your reference. That may be why.")};
+const FALA={spotter:_("Left! Left clear."),dica:_("Tip: in Lesmo 1 you lose 0.24 on average to your best there. You brake 12 metres earlier than your reference. That may be why.")};
 
 /* ---------- exemplo: uma corrida com o PitSense. As falas (aqui e no resto do site) são as frases do app, com números de exemplo;
    os áudios em audio/ foram feitos com as mesmas vozes e o mesmo efeito de rádio ---------- */
 const STORY=[
  [_("Before the race"),_("Everything ready on one screen"),_("In PREPARE, pick the type of race. PitSense checks the game, the overlays, the engineer and the plan, and shows only what is missing."),"passo-preparar"],
  [_("On the grid"),_("The briefing"),_("Duration, stops, litres and who to watch: on screen, on the phone or spoken by itself before the start."),"virtual-briefing",["briefing",_("Race of 60 minutes, about 33 laps. 1 stop. Start with 63 litres. Watch car 44: starts behind you and was 2 tenths faster.")],"virtual"],
- [_("Lap 1"),_("Someone beside you"),_("At the start there is no time to look in the mirror. The spotter speaks at once, and Radar and Blind spot show the same car."),"virtual-spotter",["spotter",_("Car left. Clear.")],"virtual"],
- [_("Lap 13"),_("Chasing the car ahead"),_("The overlays show the gap. The engineer does the math: how much you gain per lap and when you catch up."),"inicio-abertura",["rivais",_("Gaining 3 tenths a lap on the 44. Catching in 5 laps.")],"overlays"],
+ [_("Lap 1"),_("Someone beside you"),_("At the start there is no time to look in the mirror. The spotter speaks at once, and Radar and Blind spot show the same car."),"virtual-spotter",["spotter",_("Left! Left clear.")],"virtual"],
+ [_("Lap 13"),_("Chasing the car ahead"),_("The overlays show the gap. The engineer does the math: how much you gain per lap and when you catch up."),"inicio-abertura",["rivais",_("You'll catch the 44 in 5 laps. Gaining 3 tenths a lap.")],"overlays"],
  [_("Lap 17"),_("The pit stop"),_("The team's engineer sends the plan, you accept it with a wheel button and PitSense sets the MFD, ACC's pit stop screen."),"real-plano",["boxpronto",_("Pit stop ready: 48 litres.")],"real"],
- [_("Checkered flag"),_("The result"),_("The summary is spoken on the radio, and the race card is ready to save, copy or send to Discord."),"mais-cartao",["fim",_("Race over, P3. You gained 5 positions. Best lap 1 minute 48.4. One stop. Clean race, no contact. Good job.")]],
+ [_("Checkered flag"),_("The result"),_("The summary is spoken on the radio, and the race card is ready to save, copy or send to Discord."),"mais-cartao",["fim",_("Race over: P3. Started P8, gained 5 positions. Clean race, no contact. Best lap 1 minute 48.4. Great race, congratulations.")]],
  [_("Afterwards"),_("Where the time went"),_("The report points to the corner, how much it costs per lap and what to practise, with a goal in numbers."),"analise-relatorio",null,"analise"],
 ];
 
