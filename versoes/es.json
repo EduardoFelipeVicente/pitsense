@@ -2,6 +2,14 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.46.1",
+   "d": "2026-12-24",
+   "n": [
+    "Botón Encendido del celular: ahora enciende y apaga. Antes solo encendía. Con el coche en marcha, no apaga.",
+    "PitSense crea en ACC la tecla para apagar la próxima vez que se abra con el juego cerrado. Puedes cambiarla en CELULAR › BOTONES › TECLAS DEL COCHE."
+   ]
+  },
+  {
    "v": "0.46.0",
    "d": "2026-12-24",
    "n": [

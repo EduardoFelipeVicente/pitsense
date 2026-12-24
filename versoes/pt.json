@@ -2,6 +2,14 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.46.1",
+   "d": "2026-12-24",
+   "n": [
+    "Botão Ignição do celular: agora liga e desliga. Antes ele só ligava. Com o carro andando, ele não desliga.",
+    "O PitSense cria a tecla de desligar no ACC na próxima vez que abrir com o jogo fechado. Dá para trocar em CELULAR › BOTÕES › TECLAS DO CARRO."
+   ]
+  },
+  {
    "v": "0.46.0",
    "d": "2026-12-24",
    "n": [

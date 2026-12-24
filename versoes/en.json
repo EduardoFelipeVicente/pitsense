@@ -2,6 +2,14 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.46.1",
+   "d": "2026-12-24",
+   "n": [
+    "Phone Ignition button: it now turns the ignition on and off. Before, it only turned it on. It does not turn off while the car is moving.",
+    "PitSense creates the key to turn it off in ACC the next time it opens with the game closed. You can change it in PHONE › BUTTONS › CAR KEYS."
+   ]
+  },
+  {
    "v": "0.46.0",
    "d": "2026-12-24",
    "n": [
