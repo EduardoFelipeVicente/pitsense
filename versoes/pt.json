@@ -2,6 +2,15 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.29.1",
+   "d": "2026-12-24",
+   "n": [
+    "Pressão sugerida corrigida: ela partia do menu de pit, que é a pressão da próxima troca, e podia sair até 3 psi alta no primeiro stint. Agora parte da pressão com que os pneus do carro foram montados.",
+    "Se você abrir o app no meio do stint, ele mostra só quanto falta em cada pneu; a pressão nova volta na próxima troca.",
+    "PIT WALL: o tempo de conserto da carroceria aparecia quase dobrado. Agora é a mesma conta do engenheiro."
+   ]
+  },
+  {
    "v": "0.29.0",
    "d": "2026-12-24",
    "n": [

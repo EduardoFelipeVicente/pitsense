@@ -2,6 +2,15 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.29.1",
+   "d": "2026-12-24",
+   "n": [
+    "Suggested pressure fixed: it started from the pit menu, which is the pressure of the next change, and could be up to 3 psi too high in the first stint. Now it starts from the pressure the tyres on the car were fitted with.",
+    "If you open the app in the middle of a stint, it shows only how much each tyre is off; the new pressure comes back at the next change.",
+    "PIT WALL: the bodywork repair time was shown almost doubled. Now it uses the same calculation as the engineer."
+   ]
+  },
+  {
    "v": "0.29.0",
    "d": "2026-12-24",
    "n": [

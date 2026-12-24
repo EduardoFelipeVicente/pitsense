@@ -2,6 +2,15 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.29.1",
+   "d": "2026-12-24",
+   "n": [
+    "Presión sugerida corregida: partía del menú de boxes, que es la presión del próximo cambio, y podía salir hasta 3 psi alta en el primer stint. Ahora parte de la presión con la que se montaron los neumáticos del coche.",
+    "Si abres la app en mitad del stint, muestra solo cuánto falta en cada neumático; la presión nueva vuelve en el próximo cambio.",
+    "PIT WALL: el tiempo de reparación de la carrocería aparecía casi al doble. Ahora es el mismo cálculo del ingeniero."
+   ]
+  },
+  {
    "v": "0.29.0",
    "d": "2026-12-24",
    "n": [
