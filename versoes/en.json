@@ -2,6 +2,22 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.26.0",
+   "d": "2026-12-23",
+   "n": [
+    "Lighter, smoother overlays: each one runs at its own pace, and tables are no longer rebuilt on every update.",
+    "Live sectors, fuel for the lap and the faster-car warning now use the same numbers in the overlays and in the engineer.",
+    "Blue flag only when the lapping car is really closing in. If you prefer the old way, there is an option in the overlay.",
+    "Standings split by class: you choose how many cars from the other classes are shown.",
+    "Edit positions: overlays snap to each other and to the edges, with a guide line. Hold Alt to release.",
+    "Radar and spotter follow the real heading of the car, even when it slides.",
+    "PIT WALL and phone pit wall editors: swap blocks, undo and redo, full-size view, S, M or L text and compact spacing.",
+    "Pit wall in the browser: it fills any screen (ultrawide, tablet, phone on its side), the map moves smoothly and the screen stays on.",
+    "Voice radio: less delay, better sound with 5 times less data, and speech no longer stutters when the page is busy.",
+    "Heart rate: the team only sees yours, live included, if you turn on the option in ENDURANCE, PLANNER."
+   ]
+  },
+  {
    "v": "0.25.0",
    "d": "2026-12-23",
    "n": [

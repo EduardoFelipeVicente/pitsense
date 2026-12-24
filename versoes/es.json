@@ -2,6 +2,22 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.26.0",
+   "d": "2026-12-23",
+   "n": [
+    "Overlays más ligeros y suaves: cada uno tiene su propio ritmo, y las tablas ya no se rehacen en cada actualización.",
+    "Sectores en vivo, combustible de la vuelta y aviso de coche más rápido usan la misma cuenta en los overlays y en el ingeniero.",
+    "Bandera azul solo cuando el coche que te va a doblar se acerca de verdad. Si la prefieres como antes, hay una opción en el overlay.",
+    "Clasificación separada por clase: eliges cuántos coches de las otras clases aparecen.",
+    "Editar posiciones: los overlays se pegan entre sí y a los bordes, con línea de guía. Mantén Alt para soltar.",
+    "El radar y el spotter siguen el rumbo real del coche, también cuando derrapa.",
+    "Editores del PIT WALL y del pit wall del celular: cambiar bloques de lugar, deshacer y rehacer, vista ampliada, texto P, M o G y espacio compacto.",
+    "Pit wall en el navegador: llena cualquier pantalla (ultrawide, tablet, celular acostado), el mapa se mueve suave y la pantalla no se apaga.",
+    "Radio de voz: menos retraso, mejor sonido con 5 veces menos internet, y la voz no se corta cuando la página está ocupada.",
+    "Pulsaciones: el equipo solo ve las tuyas, también en vivo, si activas la opción en RESISTENCIA, PLANIFICADOR."
+   ]
+  },
+  {
    "v": "0.25.0",
    "d": "2026-12-23",
    "n": [

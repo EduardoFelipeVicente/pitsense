@@ -2,6 +2,22 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.26.0",
+   "d": "2026-12-23",
+   "n": [
+    "Overlays mais leves e suaves: cada um tem o próprio ritmo, e as tabelas não são mais refeitas a cada atualização.",
+    "Setores ao vivo, combustível da volta e aviso de carro mais rápido chegando usam a mesma conta nos overlays e no engenheiro.",
+    "Bandeira azul só quando o carro que vai dar volta está mesmo chegando. Se preferir como antes, há uma opção no overlay.",
+    "Classificação separada por classe: você escolhe quantos carros das outras classes aparecem.",
+    "Editar posições: os overlays encostam uns nos outros e nas bordas, com linha de guia. Segure Alt para soltar.",
+    "Radar e spotter acompanham o rumo real do carro, também quando ele escorrega.",
+    "Editores do PIT WALL e do PITWALL MOBILE: trocar blocos de lugar, desfazer e refazer, AMPLIAR, texto P, M ou G e espaço compacto.",
+    "Pit wall no navegador: enche qualquer tela (ultrawide, tablet, celular deitado), o mapa anda macio e a tela não apaga.",
+    "Rádio de voz: atraso menor, som melhor com 5 vezes menos internet, e a fala não trava quando a página está ocupada.",
+    "Batimentos: a equipe só vê os seus, também ao vivo, se você ligar a opção em ENDURANCE, PLANEJADOR."
+   ]
+  },
+  {
    "v": "0.25.0",
    "d": "2026-12-23",
    "n": [
