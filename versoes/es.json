@@ -1157,6 +1157,17 @@
  ],
  "cel": [
   {
+   "v": "0.8.6",
+   "d": "2026-12-23",
+   "n": [
+    "DASHBOARD: cuando el juego va al menú o cambia la sesión, la pantalla que elegiste sigue siendo la misma al volver. Antes volvía a la primera.",
+    "Con el ACC en el menú, PITWALL y DASHBOARD muestran \"Esperando al juego…\" en vez de los números de la última carrera.",
+    "BOTONES en pantalla completa: los avisos aparecen arriba y el toque pasa a través de ellos. Antes cubrían los botones de abajo hasta 3 segundos.",
+    "Tablet y celular plegable con Android 16: la pantalla completa se abre en horizontal.",
+    "Freno por rueda: los nombres de las ruedas siguen el idioma de la app."
+   ]
+  },
+  {
    "v": "0.8.5",
    "d": "2026-12-23",
    "n": [

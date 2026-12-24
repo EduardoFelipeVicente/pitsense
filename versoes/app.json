@@ -1,23 +1,26 @@
 {
- "v": "0.8.5",
+ "v": "0.8.6",
  "n": {
   "pt": [
-   "Tela cheia: segure o dedo por 1 segundo para abrir um menu com modo noturno, brilho, texto grande e SAIR. O voltar do Android continua saindo direto.",
-   "DASHBOARD e BOTÕES: as telas que você muda no PC aparecem sem reabrir (com o PC 0.24.6).",
-   "PITWALL: o PC sabe o tamanho da sua tela e mostra a prévia igual (com o PC 0.24.6).",
-   "Uso de dados: o quadro SEUS DIREITOS diz o que fica guardado, por quanto tempo e o que você pode pedir."
+   "DASHBOARD: quando o jogo vai ao menu ou a sessão troca, a tela que você escolheu continua a mesma na volta. Antes voltava para a primeira.",
+   "Com o ACC no menu, PITWALL e DASHBOARD mostram \"Aguardando o jogo…\" em vez dos números da última corrida.",
+   "BOTÕES em tela cheia: os avisos aparecem no alto e o toque passa por eles. Antes cobriam os botões de baixo por até 3 segundos.",
+   "Tablet e celular dobrável com Android 16: a tela cheia abre deitada.",
+   "Freio por roda: os nomes das rodas seguem o idioma do app."
   ],
   "en": [
-   "Full screen: hold your finger for 1 second to open a menu with night mode, brightness, large text and EXIT. Android back still leaves at once.",
-   "DASHBOARD and BUTTONS: the screens you change on the PC show up without reopening (with PC 0.24.6).",
-   "PITWALL: the PC knows your screen size and shows a matching preview (with PC 0.24.6).",
-   "Data use: the YOUR RIGHTS card says what is stored, for how long and what you can ask for."
+   "DASHBOARD: when the game goes to the menu or the session changes, the screen you chose is still there when it comes back. Before, it went back to the first one.",
+   "With ACC in the menu, PITWALL and DASHBOARD show \"Waiting for the game…\" instead of the numbers from the last race.",
+   "BUTTONS in full screen: notices show at the top and taps go through them. Before, they covered the bottom buttons for up to 3 seconds.",
+   "Tablets and foldable phones with Android 16: full screen opens in landscape.",
+   "Brake per wheel: the wheel names follow the app language."
   ],
   "es": [
-   "Pantalla completa: mantén el dedo 1 segundo para abrir un menú con modo nocturno, brillo, texto grande y SALIR. El botón atrás de Android sigue saliendo al instante.",
-   "DASHBOARD y BOTONES: las pantallas que cambias en el PC aparecen sin volver a abrir (con el PC 0.24.6).",
-   "PITWALL: el PC conoce el tamaño de tu pantalla y muestra la vista previa igual (con el PC 0.24.6).",
-   "Uso de datos: el cuadro TUS DERECHOS dice qué se guarda, por cuánto tiempo y qué puedes pedir."
+   "DASHBOARD: cuando el juego va al menú o cambia la sesión, la pantalla que elegiste sigue siendo la misma al volver. Antes volvía a la primera.",
+   "Con el ACC en el menú, PITWALL y DASHBOARD muestran \"Esperando al juego…\" en vez de los números de la última carrera.",
+   "BOTONES en pantalla completa: los avisos aparecen arriba y el toque pasa a través de ellos. Antes cubrían los botones de abajo hasta 3 segundos.",
+   "Tablet y celular plegable con Android 16: la pantalla completa se abre en horizontal.",
+   "Freno por rueda: los nombres de las ruedas siguen el idioma de la app."
   ]
  }
 }

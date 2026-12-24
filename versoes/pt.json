@@ -1157,6 +1157,17 @@
  ],
  "cel": [
   {
+   "v": "0.8.6",
+   "d": "2026-12-23",
+   "n": [
+    "DASHBOARD: quando o jogo vai ao menu ou a sessão troca, a tela que você escolheu continua a mesma na volta. Antes voltava para a primeira.",
+    "Com o ACC no menu, PITWALL e DASHBOARD mostram \"Aguardando o jogo…\" em vez dos números da última corrida.",
+    "BOTÕES em tela cheia: os avisos aparecem no alto e o toque passa por eles. Antes cobriam os botões de baixo por até 3 segundos.",
+    "Tablet e celular dobrável com Android 16: a tela cheia abre deitada.",
+    "Freio por roda: os nomes das rodas seguem o idioma do app."
+   ]
+  },
+  {
    "v": "0.8.5",
    "d": "2026-12-23",
    "n": [
