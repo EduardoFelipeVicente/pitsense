@@ -1157,6 +1157,18 @@
  ],
  "cel": [
   {
+   "v": "0.8.7",
+   "d": "2026-12-24",
+   "n": [
+    "EMPAREJAR DE NUEVO: ahora con las mismas opciones de la primera vez (PC en la red, código QR y código escrito). El PC actual solo se cambia cuando el nuevo responda.",
+    "PITWALL: la pestaña responde al instante. Con un perfil elegido en el PC, la app puede abrir directo en pantalla completa, y al salir queda el botón ABRIR PITWALL.",
+    "PITWALL en pantalla completa usa todo el ancho: la X queda junto a la cámara o se oculta después de 3 segundos. Un toque la trae de vuelta.",
+    "Al volver a la app, la conexión con el PC se rehace al instante. Con la app fuera de la pantalla, deja de recibir datos y ahorra batería.",
+    "PC no encontrado: el mensaje dice qué comprobar, en tres pasos, con el botón INTENTAR AHORA. La app vuelve a intentarlo en cuanto cambia la red del celular.",
+    "La pantalla puede apagarse tras 10 minutos sin juego y sin toques, y en AJUSTES sigue el tiempo de Android."
+   ]
+  },
+  {
    "v": "0.8.6",
    "d": "2026-12-23",
    "n": [

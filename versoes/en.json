@@ -1157,6 +1157,18 @@
  ],
  "cel": [
   {
+   "v": "0.8.7",
+   "d": "2026-12-24",
+   "n": [
+    "PAIR AGAIN: now with the same options as the first time (PC on the network, QR code and typed code). The current PC is only replaced when the new one answers.",
+    "PITWALL: the tab responds at once. With a profile chosen on the PC, the app can open straight to full screen, and when you leave it the OPEN PITWALL button stays there.",
+    "PITWALL in full screen uses the whole width: the X sits next to the camera or hides after 3 seconds. A touch brings it back.",
+    "When you come back to the app, the link to the PC is restored at once. While the app is off the screen, it stops receiving data and saves battery.",
+    "PC not found: the message says what to check, in three steps, with the TRY NOW button. The app tries again as soon as the phone's network changes.",
+    "The screen can turn off after 10 minutes with no game and no touch, and SETTINGS follows the Android timeout."
+   ]
+  },
+  {
    "v": "0.8.6",
    "d": "2026-12-23",
    "n": [

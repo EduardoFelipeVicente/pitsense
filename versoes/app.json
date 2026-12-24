@@ -1,26 +1,29 @@
 {
- "v": "0.8.6",
+ "v": "0.8.7",
  "n": {
   "pt": [
-   "DASHBOARD: quando o jogo vai ao menu ou a sessão troca, a tela que você escolheu continua a mesma na volta. Antes voltava para a primeira.",
-   "Com o ACC no menu, PITWALL e DASHBOARD mostram \"Aguardando o jogo…\" em vez dos números da última corrida.",
-   "BOTÕES em tela cheia: os avisos aparecem no alto e o toque passa por eles. Antes cobriam os botões de baixo por até 3 segundos.",
-   "Tablet e celular dobrável com Android 16: a tela cheia abre deitada.",
-   "Freio por roda: os nomes das rodas seguem o idioma do app."
+   "PAREAR DE NOVO: agora com as mesmas opções da primeira vez (PC na rede, QR code e código digitado). O PC atual só é trocado quando o novo responder.",
+   "PITWALL: o toque na aba responde na hora. Com um perfil escolhido no PC, o app pode abrir direto na tela cheia, e ao sair fica o botão ABRIR PITWALL.",
+   "PITWALL em tela cheia usa a largura toda: o X fica ao lado da câmera ou some depois de 3 segundos. Um toque traz de volta.",
+   "Ao voltar para o app, a ligação com o PC é refeita na hora. Com o app fora da tela, ele para de receber dados e poupa bateria.",
+   "PC não encontrado: a mensagem diz o que conferir, em três passos, com o botão TENTAR AGORA. O app tenta de novo assim que a rede do celular muda.",
+   "A tela pode apagar depois de 10 minutos sem jogo e sem toque, e em AJUSTES segue o tempo do Android."
   ],
   "en": [
-   "DASHBOARD: when the game goes to the menu or the session changes, the screen you chose is still there when it comes back. Before, it went back to the first one.",
-   "With ACC in the menu, PITWALL and DASHBOARD show \"Waiting for the game…\" instead of the numbers from the last race.",
-   "BUTTONS in full screen: notices show at the top and taps go through them. Before, they covered the bottom buttons for up to 3 seconds.",
-   "Tablets and foldable phones with Android 16: full screen opens in landscape.",
-   "Brake per wheel: the wheel names follow the app language."
+   "PAIR AGAIN: now with the same options as the first time (PC on the network, QR code and typed code). The current PC is only replaced when the new one answers.",
+   "PITWALL: the tab responds at once. With a profile chosen on the PC, the app can open straight to full screen, and when you leave it the OPEN PITWALL button stays there.",
+   "PITWALL in full screen uses the whole width: the X sits next to the camera or hides after 3 seconds. A touch brings it back.",
+   "When you come back to the app, the link to the PC is restored at once. While the app is off the screen, it stops receiving data and saves battery.",
+   "PC not found: the message says what to check, in three steps, with the TRY NOW button. The app tries again as soon as the phone's network changes.",
+   "The screen can turn off after 10 minutes with no game and no touch, and SETTINGS follows the Android timeout."
   ],
   "es": [
-   "DASHBOARD: cuando el juego va al menú o cambia la sesión, la pantalla que elegiste sigue siendo la misma al volver. Antes volvía a la primera.",
-   "Con el ACC en el menú, PITWALL y DASHBOARD muestran \"Esperando al juego…\" en vez de los números de la última carrera.",
-   "BOTONES en pantalla completa: los avisos aparecen arriba y el toque pasa a través de ellos. Antes cubrían los botones de abajo hasta 3 segundos.",
-   "Tablet y celular plegable con Android 16: la pantalla completa se abre en horizontal.",
-   "Freno por rueda: los nombres de las ruedas siguen el idioma de la app."
+   "EMPAREJAR DE NUEVO: ahora con las mismas opciones de la primera vez (PC en la red, código QR y código escrito). El PC actual solo se cambia cuando el nuevo responda.",
+   "PITWALL: la pestaña responde al instante. Con un perfil elegido en el PC, la app puede abrir directo en pantalla completa, y al salir queda el botón ABRIR PITWALL.",
+   "PITWALL en pantalla completa usa todo el ancho: la X queda junto a la cámara o se oculta después de 3 segundos. Un toque la trae de vuelta.",
+   "Al volver a la app, la conexión con el PC se rehace al instante. Con la app fuera de la pantalla, deja de recibir datos y ahorra batería.",
+   "PC no encontrado: el mensaje dice qué comprobar, en tres pasos, con el botón INTENTAR AHORA. La app vuelve a intentarlo en cuanto cambia la red del celular.",
+   "La pantalla puede apagarse tras 10 minutos sin juego y sin toques, y en AJUSTES sigue el tiempo de Android."
   ]
  }
 }
