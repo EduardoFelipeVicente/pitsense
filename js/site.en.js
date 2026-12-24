@@ -1,7 +1,7 @@
 /* ---------- textos: _(texto entre aspas) marca o que o installer/site-i18n.mjs traduz nas páginas en/ e es/ ---------- */
 const _=s=>s,f=(s,n)=>s.replace("{n}",n),LANG=document.documentElement.lang.slice(0,2);
 /* ---------- páginas: endereço de cada assunto (o gerador escreve) ---------- */
-const URLS=/*URLS*/{"inicio":"en/","overlays":"en/overlays/","virtual":"en/virtual-engineer/","equipe":"en/team/","estrategia":"en/strategy/","analise":"en/analysis/","celular":"en/phone/","baixar":"en/download/","versoes":"en/news/","privacidade":"en/privacy/"}/*FIM*/,PART={real:"equipe",pitwall:"equipe",cards:"equipe",historico:"analise",voltas:"analise",faq:"baixar",testadores:"baixar",precos:"baixar",mais:"inicio",corrida:"inicio",experimente:"overlays"};
+const URLS=/*URLS*/{"inicio":"en/","overlays":"en/overlays/","virtual":"en/virtual-engineer/","equipe":"en/team/","estrategia":"en/strategy/","analise":"en/analysis/","celular":"en/phone/","baixar":"en/download/","versoes":"en/news/","privacidade":"en/privacy/","termos":"en/terms/"}/*FIM*/,PART={real:"equipe",pitwall:"equipe",cards:"equipe",historico:"analise",voltas:"analise",faq:"baixar",testadores:"baixar",precos:"baixar",mais:"inicio",corrida:"inicio",experimente:"overlays"};
 const at=(go,to)=>PART[go]?URLS[PART[go]]+"#"+go:URLS[go]+(to?"#"+to:"");
 /* ---------- overlays (nomes e descrições do app) ---------- */
 const OV_CATS=[["pos",_("Positions")],["tempo",_("Times")],["carro",_("Car")],["trafego",_("Traffic")],["pista",_("Track")],["eng",_("Engineer and driver")],["pc",_("Computer")]];
