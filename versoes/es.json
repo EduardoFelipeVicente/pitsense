@@ -2,6 +2,14 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.40.0",
+   "d": "2026-12-24",
+   "n": [
+    "El celular emparejado se convierte en el micrófono del piloto: tu voz sale como si fuera del PC.",
+    "Si quieres, el equipo suena en el celular en vez del PC, y el botón del volante abre el micrófono del celular."
+   ]
+  },
+  {
    "v": "0.39.0",
    "d": "2026-12-24",
    "n": [

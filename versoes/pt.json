@@ -2,6 +2,14 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.40.0",
+   "d": "2026-12-24",
+   "n": [
+    "O celular pareado vira microfone do piloto: a sua voz sai dele como se fosse do PC.",
+    "Se quiser, a equipe toca no celular em vez do PC, e o botão do volante abre o microfone do celular."
+   ]
+  },
+  {
    "v": "0.39.0",
    "d": "2026-12-24",
    "n": [

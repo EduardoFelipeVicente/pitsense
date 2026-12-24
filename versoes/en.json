@@ -2,6 +2,14 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.40.0",
+   "d": "2026-12-24",
+   "n": [
+    "The paired phone becomes the driver's microphone: your voice goes out as if it came from the PC.",
+    "If you want, the team plays on the phone instead of the PC, and the wheel button opens the phone's microphone."
+   ]
+  },
+  {
    "v": "0.39.0",
    "d": "2026-12-24",
    "n": [
