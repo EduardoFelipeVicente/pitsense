@@ -2,6 +2,15 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.45.0",
+   "d": "2026-12-24",
+   "n": [
+    "SETUPS DO ACC: aba nova GUIA DE ACERTOS. Clique na parte da curva, diga o que o carro faz e veja o que mexer, em ordem.",
+    "Doze ajustes explicados, um por ficha: o que muda para cada lado, por onde começar no seco e na chuva e como saber que passou do ponto.",
+    "A ficha mostra também o valor que está nos seus setups. Em MEUS SETUPS, o \"?\" ao lado do ajuste abre a ficha dele."
+   ]
+  },
+  {
    "v": "0.44.0",
    "d": "2026-12-24",
    "n": [

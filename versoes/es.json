@@ -2,6 +2,15 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.45.0",
+   "d": "2026-12-24",
+   "n": [
+    "SETUPS DE ACC: pestaña nueva GUÍA DE SETUPS. Haz clic en la parte de la curva, di qué hace el coche y mira qué cambiar, en orden.",
+    "Doce ajustes explicados, uno por ficha: qué cambia hacia cada lado, por dónde empezar en seco y en lluvia y cómo saber que te pasaste.",
+    "La ficha también muestra el valor de tus propios setups. En MIS SETUPS, el \"?\" junto al ajuste abre su ficha."
+   ]
+  },
+  {
    "v": "0.44.0",
    "d": "2026-12-24",
    "n": [

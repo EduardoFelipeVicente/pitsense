@@ -2,6 +2,15 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.45.0",
+   "d": "2026-12-24",
+   "n": [
+    "ACC SETUPS: new SETUP GUIDE tab. Click the part of the corner, say what the car does and see what to change, in order.",
+    "Twelve settings explained, one sheet each: what changes each way, where to start in the dry and in the rain, and how to tell you went too far.",
+    "The sheet also shows the value in your own setups. In MY SETUPS, the \"?\" next to a setting opens its sheet."
+   ]
+  },
+  {
    "v": "0.44.0",
    "d": "2026-12-24",
    "n": [
