@@ -2,6 +2,16 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.33.0",
+   "d": "2026-12-24",
+   "n": [
+    "INFORME: la tabla TU CLASE muestra la mejor vuelta, la vuelta típica, las paradas y el tiempo de boxes de cada coche, y cuánto más rápido o más lento que tú es cada uno.",
+    "INFORME: en el gráfico de ritmo se puede mostrar la vuelta típica de tu clase. Viene desactivado.",
+    "ANÁLISIS: botón VUELTA DE FUERA, que pone en el gráfico una vuelta de otra grabación tuya o el archivo de un amigo en la misma pista. PitSense avisa cuando el coche o la condición de la pista es otra.",
+    "HISTORIAL DE VUELTAS: gráfico EVOLUCIÓN, con la mejor vuelta y la vuelta típica de cada día. Aparece con un coche y una condición de la pista elegidos."
+   ]
+  },
+  {
    "v": "0.32.0",
    "d": "2026-12-24",
    "n": [

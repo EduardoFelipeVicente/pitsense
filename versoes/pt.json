@@ -2,6 +2,16 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.33.0",
+   "d": "2026-12-24",
+   "n": [
+    "RELATÓRIO: a tabela A SUA CLASSE mostra a melhor volta, a volta típica, as paradas e o tempo de box de cada carro, e quanto cada um é mais rápido ou mais lento que você.",
+    "RELATÓRIO: no gráfico de ritmo dá para mostrar a volta típica da sua classe. Vem desligado.",
+    "ANÁLISE: botão VOLTA DE FORA, que põe no gráfico uma volta de outra gravação sua ou o arquivo de um amigo na mesma pista. O PitSense avisa quando o carro ou a condição da pista é outra.",
+    "HISTÓRICO DE VOLTAS: gráfico EVOLUÇÃO, com a melhor volta e a volta típica de cada dia. Aparece com um carro e uma condição da pista escolhidos."
+   ]
+  },
+  {
    "v": "0.32.0",
    "d": "2026-12-24",
    "n": [

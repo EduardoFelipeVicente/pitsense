@@ -2,6 +2,16 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.33.0",
+   "d": "2026-12-24",
+   "n": [
+    "REPORT: the YOUR CLASS table shows the best lap, typical lap, stops and pit time of every car, and how much faster or slower than you each one is.",
+    "REPORT: the pace chart can show your class's typical lap. Off by default.",
+    "ANALYSIS: OUTSIDE LAP button, which adds to the chart a lap from another recording of yours or a friend's file on the same track. PitSense warns you when the car or the track condition is different.",
+    "LAP HISTORY: PROGRESS chart, with the best lap and the typical lap of each day. It appears with one car and one track condition selected."
+   ]
+  },
+  {
    "v": "0.32.0",
    "d": "2026-12-24",
    "n": [
