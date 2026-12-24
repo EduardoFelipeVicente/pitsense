@@ -2,6 +2,18 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.28.0",
+   "d": "2026-12-24",
+   "n": [
+    "Menú nuevo, en el orden en que lo usas: ANTES, EN CARRERA, DESPUÉS y AJUSTES. Todo sigue en la app: INFORME, ANÁLISIS y REPRODUCTOR están en CARRERAS; ENVIAR, RECIBIR y RADIO DEL EQUIPO, en PIT WALL Y EQUIPO; TOUR y FEEDBACK, en AYUDA.",
+    "DIAGNÓSTICO PC ahora se llama MI PC. SETUPS DE ACC se abre dentro de la ventana de la app.",
+    "PREPARAR: la carrera puede tener cambio de neumáticos obligatorio. El briefing avisa y el ingeniero deja el cambio marcado en boxes hasta que lo hagas.",
+    "PREPARAR avisa cuando el plan de RESISTENCIA quedó activado en una carrera corta, con un botón para desactivarlo.",
+    "El nombre es PIT WALL en todas partes, igual en el móvil y en el sitio.",
+    "USO DE DATOS dice quién responde por los datos y cuánto tiempo se guarda cada cosa."
+   ]
+  },
+  {
    "v": "0.27.0",
    "d": "2026-12-23",
    "n": [
@@ -1156,6 +1168,15 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.9",
+   "d": "2026-12-24",
+   "n": [
+    "El nombre ahora es PIT WALL en todas partes, igual en el PC y en el sitio.",
+    "Las rutas del PC que aparecen en la ayuda siguen el menú nuevo de PitSense 0.28.0.",
+    "Privacidad: dice quién responde por los datos y cuánto tiempo se guarda cada cosa."
+   ]
+  },
   {
    "v": "0.8.8",
    "d": "2026-12-24",

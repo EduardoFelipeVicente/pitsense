@@ -2,6 +2,18 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.28.0",
+   "d": "2026-12-24",
+   "n": [
+    "New menu, in the order you use it: BEFORE, DURING, AFTER and APP. Everything is still in the app: REPORT, ANALYSIS and PLAYER are in RACES; SEND, RECEIVE and TEAM RADIO in PIT WALL AND TEAM; TOUR and FEEDBACK in HELP.",
+    "PC DIAGNOSTICS is now called MY PC. ACC SETUPS opens inside the app window.",
+    "PREPARE: a race can have a mandatory tyre change. The briefing tells you, and the engineer keeps the change selected for the pit stop until you do it.",
+    "PREPARE warns you when the ENDURANCE plan was left on for a short race, with a button to turn it off.",
+    "The name is PIT WALL everywhere, the same on the phone and on the site.",
+    "DATA USE says who is responsible for the data and how long each item is kept."
+   ]
+  },
+  {
    "v": "0.27.0",
    "d": "2026-12-23",
    "n": [
@@ -1156,6 +1168,15 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.8.9",
+   "d": "2026-12-24",
+   "n": [
+    "The name is now PIT WALL everywhere, the same on the PC and on the site.",
+    "The PC paths shown in the help follow the new menu of PitSense 0.28.0.",
+    "Privacy: says who is responsible for the data and how long each item is kept."
+   ]
+  },
   {
    "v": "0.8.8",
    "d": "2026-12-24",

@@ -1,32 +1,20 @@
 {
- "v": "0.8.8",
+ "v": "0.8.9",
  "n": {
   "pt": [
-   "BOTÕES em tela cheia: o dedo que escorrega em cima dos botões não troca mais de painel. Agora se troca na borda de baixo, deslizando ou tocando nos pontos, que ficaram maiores. Dá para voltar ao jeito antigo em AJUSTES.",
-   "Escorregar o dedo dentro do mesmo botão conta como toque.",
-   "Segurar um botão de + ou − repete 4 vezes por segundo, até soltar.",
-   "Botões de SEGURE: o botão vai enchendo enquanto o dedo está nele, e vibra quando valeu.",
-   "Vibração mais forte: curta no toque, dupla no erro e longa na bandeira. Em AJUSTES há três forças e o botão TESTAR.",
-   "DASHBOARD mais leve: só é refeito o bloco cujo número mudou.",
-   "App bem menor para baixar."
+   "O nome agora é PIT WALL em todo lugar, igual no PC e no site.",
+   "Os caminhos do PC que aparecem na ajuda seguem o menu novo do PitSense 0.28.0.",
+   "Privacidade: diz quem responde pelos dados e por quanto tempo cada coisa fica guardada."
   ],
   "en": [
-   "BUTTONS in full screen: a finger that slips over the buttons no longer changes the panel. Now you change it on the bottom edge, by swiping or tapping the dots, which are bigger. The old way is still available in SETTINGS.",
-   "Slipping your finger inside the same button counts as a tap.",
-   "Holding a + or − button repeats 4 times per second until you let go.",
-   "HOLD buttons: the button fills up while your finger is on it, and vibrates when it counts.",
-   "Stronger vibration: short on a tap, double on an error and long on a flag. SETTINGS has three strengths and a TEST button.",
-   "Lighter DASHBOARD: only the block whose number changed is redrawn.",
-   "Much smaller download."
+   "The name is now PIT WALL everywhere, the same on the PC and on the site.",
+   "The PC paths shown in the help follow the new menu of PitSense 0.28.0.",
+   "Privacy: says who is responsible for the data and how long each item is kept."
   ],
   "es": [
-   "BOTONES en pantalla completa: el dedo que resbala sobre los botones ya no cambia de panel. Ahora se cambia en el borde de abajo, deslizando o tocando los puntos, que son más grandes. La forma anterior sigue disponible en AJUSTES.",
-   "Resbalar el dedo dentro del mismo botón cuenta como toque.",
-   "Mantener pulsado un botón de + o − repite 4 veces por segundo hasta soltarlo.",
-   "Botones con MANTÉN: el botón se va llenando mientras el dedo está encima, y vibra cuando ya vale.",
-   "Vibración más fuerte: corta al tocar, doble en el error y larga en la bandera. En AJUSTES hay tres fuerzas y el botón PROBAR.",
-   "DASHBOARD más ligero: solo se rehace el bloque cuyo número cambió.",
-   "App mucho más pequeña para descargar."
+   "El nombre ahora es PIT WALL en todas partes, igual en el PC y en el sitio.",
+   "Las rutas del PC que aparecen en la ayuda siguen el menú nuevo de PitSense 0.28.0.",
+   "Privacidad: dice quién responde por los datos y cuánto tiempo se guarda cada cosa."
   ]
  }
 }
