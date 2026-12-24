@@ -2,6 +2,18 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.44.0",
+   "d": "2026-12-24",
+   "n": [
+    "Overlays: new option \"Hide in the pits\". The overlay disappears when you enter the pit lane and comes back when you leave. Only on for Delta at first.",
+    "New overlay COMMANDS: shows what PitSense is doing in the game, who asked for it and whether it worked. It can also show the keys and the recording time, so you can find the moment later. Off at first.",
+    "SESSION overlay: new WINDOW field, with the time until the mandatory stop window opens and closes. Also on the pit wall. Off at first.",
+    "WEATHER overlay: rain timeline in real minutes, with when it starts and stops. Off at first.",
+    "Engineer: with more than one driver in the ENDURANCE plan, calls whoever is in the car by name.",
+    "HISTORY: says how many laps the filter hid and why, with a button to show them."
+   ]
+  },
+  {
    "v": "0.43.1",
    "d": "2026-12-24",
    "n": [

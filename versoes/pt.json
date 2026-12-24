@@ -2,6 +2,18 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.44.0",
+   "d": "2026-12-24",
+   "n": [
+    "Overlays: opção nova \"Esconder no box\". O overlay some na entrada da pit lane e volta na saída. Vem ligada só no Delta.",
+    "Overlay novo COMANDOS: mostra o que o PitSense está fazendo no jogo, quem pediu e se deu certo. Dá para mostrar também as teclas e o tempo da gravação, para achar o momento depois. Vem desligado.",
+    "Overlay SESSÃO: campo novo JANELA, com o tempo para abrir e fechar a janela da parada obrigatória. Também no pit wall. Vem desligado.",
+    "Overlay CLIMA: linha do tempo da chuva, em minutos reais, com quando ela começa e para. Vem desligada.",
+    "Engenheiro: com mais de um piloto no plano de ENDURANCE, chama pelo nome quem está no carro.",
+    "HISTÓRICO: diz quantas voltas o filtro escondeu e por quê, com um botão para mostrar."
+   ]
+  },
+  {
    "v": "0.43.1",
    "d": "2026-12-24",
    "n": [
