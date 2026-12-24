@@ -139,25 +139,48 @@ const sayHtml=(id,text)=>`<div class="quote"><button class="play" type="button" 
 const NAMES={overlays:_("Overlays"),virtual:_("Engenheiro virtual"),real:_("Engenheiro real"),analise:_("Análise")};
 const PIL=[["overlays",_("Overlays"),f(_("{n} janelas por cima do jogo, cada uma explicada."),OV.length)],["virtual",_("Engenheiro virtual"),_("Rádio com voz, spotter e treino.")],["real",_("Engenheiro real"),_("Voz, mensagens e plano de box, mesmo de longe.")],["pitwall",_("Pit wall"),f(_("{n} cards para a equipe, até na TV."),PW.length)],["estrategia",_("Estratégia"),_("Combustível, pneus e endurance ao vivo.")],["historico",_("Histórico"),_("Cada corrida gravada, volta a volta.")],["analise",_("Análise"),_("Curva por curva, com relatório.")],["celular",_("Celular e relógio"),_("Box pelo celular e batimentos.")]];
 const VOICES=[["cadu",_("Português")],["claude",_("Espanhol")],["john",_("Inglês")],["norman",_("Inglês")],["bryce",_("Inglês")]];
-const listHtml=(list,prefix)=>list.map(o=>`<div class="item" tabindex="0" role="button" data-id="${o[0]}" data-c="${o[1]}">${shotHtml(prefix+o[0],o[2],"fit",SZ.thumb)}<div class="tx"><h4>${o[2]}${o[5]?' <span class="badge o">'+_("simples")+'</span>':""}</h4><p>${o[3]}</p></div></div>`).join("")+`<div class="idea" hidden><b>${_("Faltou algum?")}</b><span>${_("Mande a sua ideia pelo app, em Feedback. A resposta chega por lá.")}</span></div>`;
+const listHtml=(list,prefix)=>list.map(o=>`<div class="item" id="${prefix==="card-"?"card":"ov"}-${o[0]}" tabindex="0" role="button" data-id="${o[0]}" data-c="${o[1]}">${shotHtml(prefix+o[0],o[2],"fit",SZ.thumb)}<div class="tx"><h4>${o[2]}${o[5]?' <span class="badge o">'+_("simples")+'</span>':""}</h4><p>${o[3]}</p></div></div>`).join("")+`<div class="idea" hidden><b>${_("Faltou algum?")}</b><span>${_("Mande a sua ideia pelo app, em Feedback. A resposta chega por lá.")}</span></div>`;
 const filHtml=(list,cats)=>[["all",_("Todos")],...cats].map(c=>`<button type="button" data-c="${c[0]}" aria-pressed="${c[0]==="all"}"${c[0]==="all"?' class="on"':""}>${c[1]}<span>${c[0]==="all"?list.length:list.filter(o=>o[1]===c[0]).length}</span></button>`).join("");
 const ovName=id=>OV.find(o=>o[0]===id)[2];
 /* novidades: usado também na página aberta, para mostrar todas */
 const verDate=s=>{if(!s)return"";const [y,m,d]=s.split("-").map(Number);return new Intl.DateTimeFormat(document.documentElement.lang,{day:"numeric",month:"short",year:"numeric"}).format(new Date(y,m-1,d))};
-const verHtml=list=>list.map((x,i)=>`<div class="ver"><div class="vh"><b>${esc(x.v)}</b><span class="d">${verDate(x.d)}</span>${i?"":`<span class="badge o">${_("mais nova")}</span>`}</div><ul class="pts">${x.n.map(n=>`<li>${esc(n)}</li>`).join("")}</ul></div>`).join("");
+// kind: "pc" ou "cel". Cada versão tem o próprio endereço: novidades/#v0.29.0 no PC e novidades/#cel-v0.8.9 no celular.
+const verId=(v,kind)=>(kind==="cel"?"cel-v":"v")+v;
+const verHtml=(list,kind)=>list.map((x,i)=>`<div class="ver" id="${verId(x.v,kind)}"><div class="vh"><b>${esc(x.v)}</b><span class="d">${verDate(x.d)}</span>${i?"":`<span class="badge o">${_("mais nova")}</span>`}<a class="vlink" href="${at("versoes")}#${verId(x.v,kind)}" aria-live="polite">${_("Copiar link")}</a></div><ul class="pts">${x.n.map(n=>`<li>${esc(n)}</li>`).join("")}</ul></div>`).join("");
 const verMore=n=>f(_("Mostrar todas as {n} versões"),n);
+const KINDS={ov:_("Overlay"),pw:_("Card do pit wall"),say:_("Fala do engenheiro"),story:_("Exemplo de corrida"),faq:_("Dúvida")};
+/* busca: procura no índice que o installer/site-busca.mjs monta ({s: sinônimos, i: itens}), sem acento e no singular.
+   Todas as palavras escritas precisam estar no item: no nome vale mais, depois na descrição, depois no resto. Item com o 6º valor vai para depois. */
+const SKIP=new Set("a o e as os um uma de da do das dos no na nos nas em para por com que como meu minha pitsense the an of and to in on for with my how what is el la los las un una y en del por con mi que".split(" "));
+const words=s=>String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().split(/[^a-z0-9]+/).filter(Boolean).map(w=>w.length<4?w:w.replace(/(c|s|z)oes$/,"$1ao").replace(LANG==="en"?/ies$/:/$^/,"y").replace(/s$/,""));
+// Quanto uma palavra escrita combina com as palavras de um texto: igual 1, começo 0.8, plural diferente 0.7. Sinônimo curto só vale igual.
+const fits=(q,list,syn)=>{let best=0;for(const w of list){if(w===q)return 1;if(syn&&q.length<4)continue;if(w.startsWith(q))best=.8;else if(!best&&q.length>4&&w.length>3&&q.length-w.length<3&&q.startsWith(w))best=.7}return best};
+function procurar(index,text){
+  const all=words(text).filter(w=>w!=="pitsense"),some=all.filter(w=>!SKIP.has(w)),query=some.length?some:all;
+  if(!query.length||query.join("").length<2)return[];
+  index.w||=index.i.map(x=>[x[0],x[2],x[4].join(" ")].map(s=>words(s).filter(w=>w!=="pitsense")));
+  index.g||=index.s.map(g=>g.map(w=>words(w)[0]));
+  const same=query.map(q=>[...new Set(index.g.filter(g=>fits(q,g)===1).flat())].filter(w=>w!==q)),out=[];
+  index.i.forEach((item,n)=>{let sum=0;
+    for(let k=0;k<query.length;k++){let best=0;
+      index.w[n].forEach((list,part)=>{const v=[100,30,10][part];best=Math.max(best,v*fits(query[k],list));for(const w of same[k])best=Math.max(best,v*.6*fits(w,list,true))});
+      if(!best)return;sum+=best}
+    if(index.w[n][0].join(" ").startsWith(query.join(" ")))sum+=40;
+    out.push([item[5]?sum/2:sum,n,item])});
+  return out.sort((a,b)=>b[0]-a[0]||a[1]-b[1]).map(x=>x[2]);
+}
 const OUT=(ver,setup)=>({
  facts:[[OV.length,_("overlays")],[PW.length,_("cards de pit wall")],["5",_("vozes")],["3",_("idiomas")]].map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join(""),
  pillars:PIL.map(p=>`<a class="card link" href="${at(p[0])}">${shotHtml("inicio-"+p[0],p[1],"fit",SZ.thumb)}<h3>${p[1]}</h3><p>${p[2]}</p><span class="go">${_("Ver →")}</span></a>`).join(""),
- story:STORY.map((s,i)=>`<div class="st${i?"":" on"}"><button type="button" aria-expanded="${!i}"><span>${s[0]}</span><b>${s[1]}</b></button><div class="pn"><p>${s[2]}</p>${s[4]?sayHtml(...s[4]):""}${s[5]?`<a class="go" href="${at(s[5])}">${f(_("Ver em {n} →"),NAMES[s[5]])}</a>`:""}${shotHtml(s[3],s[1])}</div></div>`).join(""),
- saysList:SAYS.map(s=>`<div class="card"><h3><span class="ico">${s[0]}</span>${s[1]}</h3><p>${s[2]}</p>${sayHtml(s[3],s[4])}</div>`).join(""),
+ story:STORY.map((s,i)=>`<div class="st${i?"":" on"}" id="momento-${i+1}"><button type="button" aria-expanded="${!i}"><span>${s[0]}</span><b>${s[1]}</b></button><div class="pn"><p>${s[2]}</p>${s[4]?sayHtml(...s[4]):""}${s[5]?`<a class="go" href="${at(s[5])}">${f(_("Ver em {n} →"),NAMES[s[5]])}</a>`:""}${shotHtml(s[3],s[1])}</div></div>`).join(""),
+ saysList:SAYS.map(s=>`<div class="card" id="fala-${s[3]}"><h3><span class="ico">${s[0]}</span>${s[1]}</h3><p>${s[2]}</p>${sayHtml(s[3],s[4])}</div>`).join(""),
  voices:VOICES.map(v=>`<div class="voice"><button class="play" type="button" data-voz="voz-${v[0]}" aria-label="${_("Ouvir")}">▶</button><div><b>${v[0][0].toUpperCase()+v[0].slice(1)}</b><span>${v[1]}</span></div></div>`).join(""),
  ovFilters:filHtml(OV,OV_CATS),ovList:listHtml(OV,"overlay-"),pwFilters:filHtml(PW,PW_CATS),pwList:listHtml(PW,"card-"),
  stage:LAB.map(l=>`<img class="ov" data-ov="${l[0]}" alt="${ovName(l[0])}" title="${ovName(l[0])}" tabindex="0" draggable="false" loading="lazy" style="left:${l[1]}%;top:${l[2]}%;width:${l[3]}%"${l[4]?"":" hidden"} ${attrs("overlay-"+l[0],"30vw")}>`).join(""),
  labChips:LAB.map(l=>`<button type="button" data-ov="${l[0]}" aria-pressed="${!!l[4]}">${ovName(l[0])}</button>`).join("")+`<button type="button" class="back">${_("Voltar ao começo")}</button>`,
  verFacts:(all=>[[ver.pc.length,_("versões para Windows")],[ver.cel.length,_("versões do app de celular")],[verDate(all[all.length-1]),_("última versão")],[verDate(all[0]),_("primeira versão")]].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join(""))([...ver.pc,...ver.cel].map(x=>x.d).filter(Boolean).sort()),
  verKinds:`<button type="button" data-k="pc" class="on" aria-pressed="true">${_("PitSense para Windows")}<span>${ver.pc.length}</span></button><button type="button" data-k="cel" aria-pressed="false">${_("App de celular")}<span>${ver.cel.length}</span></button>`,
- verList:verHtml(ver.pc.slice(0,10)),
+ verList:verHtml(ver.pc.slice(0,10),"pc"),
  "#INSTALADOR":setup?f(_("Versão {n}"),setup.v)+" · "+verDate(setup.d)+" · "+f(_("cerca de {n} MB"),Math.round(setup.size/1e6))+". "+_("Depois de instalado, o PitSense se atualiza sozinho."):_("Sempre a versão mais recente. Depois de instalado, o PitSense se atualiza sozinho."),
  "#SHA":setup?.sha256?`<p class="sha">${_("Para quem quiser conferir o arquivo (SHA-256):")} <code>${setup.sha256}</code></p>`:"",
 });
@@ -181,6 +204,12 @@ function fitOne(el){
 const fillRow=l=>{const i=l.querySelector(".idea"),cols=getComputedStyle(l).gridTemplateColumns.split(" ").length,k=l.querySelectorAll(".item:not([hidden])").length%cols;if(!i)return;i.hidden=!k;i.style.gridColumn=k?`span ${cols-k}`:""};
 const fitShots=()=>{$$(".shot[data-r]").forEach(fitOne);$$(".catalog").forEach(fillRow)};
 addEventListener("resize",fitShots);fitShots();
+
+/* copiar o e-mail; sem permissão, a pessoa copia da janelinha */
+document.addEventListener("click",async e=>{const b=e.target.closest("[data-copy]");if(!b)return;const m=b.dataset.copy;
+ try{await navigator.clipboard.writeText(m)}catch{prompt(_("Copie o e-mail:"),m);return}
+ const was=b.dataset.was||=b.textContent;b.textContent=_("Copiado");b.classList.add("ok");clearTimeout(b.t);
+ b.t=setTimeout(()=>{b.textContent=was;b.classList.remove("ok")},2000)});
 
 /* falas com botão de ouvir */
 const AU=new Audio();AU.preload="none";let auBtn=null;
@@ -247,11 +276,49 @@ document.addEventListener("click",e=>{const img=e.target.closest(".shot img");if
 Z.onclick=()=>Z.close();
 
 /* novidades: as 10 primeiras já vêm na página; as outras, de versoes/IDIOMA.json (installer/site-versoes.mjs) */
+let openVer=()=>false;
 if($("#verList")){let kind="pc",all=false,data=null;const more=$("#verMore"),box=$("#verList");
- const draw=()=>{const l=data[kind];box.innerHTML=verHtml(all?l:l.slice(0,10));more.hidden=all||l.length<=10;more.textContent=verMore(l.length)};
- const load=()=>data?Promise.resolve(draw()):fetch(`versoes/${LANG}.json`).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{data=d;draw()}).catch(()=>{box.innerHTML=`<p class="vmsg">${_("Não foi possível carregar as versões agora. Tente de novo em instantes.")}</p>`});
- $("#verKinds").onclick=e=>{const b=e.target.closest("button");if(!b)return;kind=b.dataset.k;all=false;$$("#verKinds button").forEach(x=>{x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b)});load()};
- more.onclick=()=>{all=true;load()}}
+ const draw=()=>{const l=data[kind];box.innerHTML=verHtml(all?l:l.slice(0,10),kind);more.hidden=all||l.length<=10;more.textContent=verMore(l.length)};
+ const get=()=>data?Promise.resolve():fetch(`versoes/${LANG}.json`).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{data=d});
+ const load=()=>get().then(draw).catch(()=>{box.innerHTML=`<p class="vmsg">${_("Não foi possível carregar as versões agora. Tente de novo em instantes.")}</p>`});
+ const pick=k=>{kind=k;$$("#verKinds button").forEach(x=>{const on=x.dataset.k===k;x.classList.toggle("on",on);x.setAttribute("aria-pressed",on)})};
+ $("#verKinds").onclick=e=>{const b=e.target.closest("button");if(!b)return;all=false;pick(b.dataset.k);load()};
+ more.onclick=()=>{all=true;load()};
+ // #v0.29.0 ou #cel-v0.8.9: mostra a lista certa inteira e para na versão. Versão que não existe: a lista fica como está.
+ openVer=id=>{const m=/^(cel-)?v(\d+\.[\d.]+)$/.exec(id);if(!m)return false;
+  const show=()=>{const e=document.getElementById(id);if(e){e.classList.add("me");e.scrollIntoView({behavior:"instant"})}return !!e},k=m[1]?"cel":"pc";
+  if(!show())get().then(()=>{if(!data[k].some(x=>x.v===m[2]))return;pick(k);all=true;draw();show()}).catch(()=>{});
+  return true};
+ // Copiar link: o endereço da versão, no idioma da página. Sem acesso à área de transferência, ele aparece na barra de endereço.
+ box.addEventListener("click",e=>{const a=e.target.closest(".vlink");if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();
+  const done=()=>{a.textContent=_("Link copiado");a.classList.add("ok");clearTimeout(a.t);a.t=setTimeout(()=>{a.textContent=_("Copiar link");a.classList.remove("ok")},2000)},fail=()=>{location.href=a.href};
+  navigator.clipboard?navigator.clipboard.writeText(a.href).then(done,fail):fail()})}
+
+/* vídeo: a página só tem o botão; o arquivo é baixado no clique, e toca com som */
+{const F=$("#film"),v=F?.querySelector("video"),b=F?.querySelector(".play");
+ if(F){b.hidden=false;b.onclick=()=>{v.muted=false;v.play().catch(()=>{})};v.onplay=()=>{b.hidden=true;AU.pause()};v.onended=()=>{b.hidden=false};
+  AU.addEventListener("play",()=>v.pause())}}
+
+/* busca: o índice só é baixado quando a janela abre, e o que a pessoa escreve não sai da página */
+const B=$("#busca");
+{const q=$("#bCampo"),L=$("#bLista"),msg=$("#bAviso"),ideas=$("#bIdeias");let idx=null,wait=null,cur=-1;
+ const mark=i=>{const all=L.children;cur=all.length?(i+all.length)%all.length:-1;[...all].forEach((a,k)=>a.setAttribute("aria-selected",k===cur));if(cur<0)q.removeAttribute("aria-activedescendant");else{q.setAttribute("aria-activedescendant",all[cur].id);all[cur].scrollIntoView({block:"nearest",behavior:"instant"})}};
+ const draw=()=>{const text=q.value.trim(),list=idx&&text?procurar(idx,text).slice(0,30):[],none=idx&&text.length>1&&!list.length;
+  L.innerHTML=list.map((x,i)=>`<a role="option" id="bItem${i}" tabindex="-1" aria-selected="false" href="${esc(x[3])}"><b>${esc(x[0])}</b><span>${esc(x[1])}</span><small>${esc(x[2])}</small></a>`).join("");
+  L.scrollTop=0;q.setAttribute("aria-expanded",!!list.length);ideas.hidden=!!list.length;mark(list.length?0:-1);
+  msg.textContent=none?_("Nada encontrado. Tente outra palavra, ou uma destas:"):""};
+ const load=()=>{if(idx)return draw();wait||=fetch(`js/busca.${LANG}.json`,{cache:"no-cache"}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{idx=d;draw()}).catch(()=>{msg.textContent=_("Não foi possível abrir a busca agora. Tente de novo em instantes.")}).finally(()=>{wait=null})};
+ const open=()=>{if(B.open)return;menu(false);B.showModal();q.focus();q.select();load()};
+ $("#buscaBtn").onclick=$("#menuBusca").onclick=e=>{e.stopPropagation();open()};
+ q.oninput=load;
+ ideas.onclick=e=>{const b=e.target.closest("button");if(b){q.value=b.textContent;q.focus();load()}};
+ q.onkeydown=e=>{const d={ArrowDown:1,ArrowUp:-1}[e.key];
+  if(d){e.preventDefault();if(L.children.length)mark(cur+d)}
+  else if(e.key==="Enter"&&!e.isComposing){e.preventDefault();L.children[cur]?.click()}};
+ B.addEventListener("keydown",e=>{if(e.key==="Escape"){e.preventDefault();B.close()}});
+ B.onclick=e=>{if(e.target===B)B.close();const a=e.target.closest(".slist a");if(a&&!(e.ctrlKey||e.metaKey||e.shiftKey)){B.close();if(a.href===location.href)goHash()}};
+ $("#bFechar").onclick=()=>B.close();
+ document.addEventListener("keydown",e=>{if(e.key==="/"&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&!document.querySelector("dialog[open]")&&!e.target.closest?.("input,textarea,select")){e.preventDefault();open()}})}
 
 /* baixar: quem clica já vê o que o Windows vai perguntar */
 $("#dl")?.addEventListener("click",()=>{$("#aviso").open=true});
@@ -274,5 +341,16 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")menu(false)});
 const fitTabs=()=>{const r=$("#tabrow"),t=$("#tabs"),b=t.querySelector("[aria-current]");r.classList.remove("over");r.classList.toggle("over",t.scrollWidth>t.clientWidth+1);
  if(b)t.scrollLeft+=b.getBoundingClientRect().left-t.getBoundingClientRect().left-(t.clientWidth-b.offsetWidth)/2};
 addEventListener("resize",fitTabs);fitTabs();document.fonts?.ready.then(fitTabs);
-/* endereço com #parte: acerta o ponto depois de medir as imagens */
-{const e=location.hash.length>1&&document.getElementById(location.hash.slice(1));if(e){if(e.tagName==="DETAILS")e.open=true;e.scrollIntoView({behavior:"instant"})}}
+/* endereço com #parte, ao abrir a página e ao trocar: acerta o ponto depois de medir as imagens, e abre o que estiver fechado */
+function goHash(){
+  $$(".ver.me").forEach(x=>x.classList.remove("me"));
+  const id=location.hash.slice(1);if(!id||openVer(id))return;
+  const e=document.getElementById(id);if(!e)return;
+  if(e.tagName==="DETAILS")e.open=true;
+  if(e.closest(".few"))$("#maisAll")?.click();
+  if(e.matches(".st:not(.on)"))e.firstElementChild.click();
+  if(e.matches(".item[hidden]"))e.parentElement.previousElementSibling.querySelector("button").click();
+  e.scrollIntoView({behavior:"instant"});
+  if(e.matches(".item"))e.click();
+}
+addEventListener("hashchange",()=>{D.close();B.close();goHash()});goHash();

@@ -25,7 +25,7 @@
 <link rel="alternate" hreflang="es" href="https://eduardofelipevicente.github.io/pitsense/es/estrategia/">
 <link rel="alternate" hreflang="x-default" href="https://eduardofelipevicente.github.io/pitsense/estrategia/">
 <link rel="preload" as="image" href="img/w/estrategia-plano.webp" imagesrcset="img/w/estrategia-plano-m.webp 800w, img/w/estrategia-plano-g.webp 1280w, img/w/estrategia-plano.webp 2160w" imagesizes="(max-width:980px) 92vw, 620px" fetchpriority="high">
-<link rel="stylesheet" href="css/site.css?v=d5689aa1">
+<link rel="stylesheet" href="css/site.css?v=c9f8df67">
 </head>
 <body>
 
@@ -37,8 +37,9 @@
     <nav class="langs" aria-label="Idioma"><a href="estrategia/" hreflang="pt-BR" data-lang="pt">PT</a><a href="en/strategy/" hreflang="en" data-lang="en">EN</a><a href="es/estrategia/" hreflang="es" data-lang="es" aria-current="true">ES</a></nav>
     <a class="btn pri dl-top" href="es/descargar/">Descargar<span> y precios</span></a>
   </div>
-  <div class="wrap tabrow" id="tabrow"><nav class="tabs" id="tabs" aria-label="Páginas"><a href="es/">Inicio</a><a href="es/overlays/">Overlays</a><a href="es/ingeniero-virtual/">Ingeniero virtual</a><a href="es/equipo/">Equipo</a><a href="es/estrategia/" aria-current="page">Estrategia</a><a href="es/analisis/">Análisis</a><a href="es/celular/">Celular</a></nav><button class="mbtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menú</button></div>
+  <div class="wrap tabrow" id="tabrow"><nav class="tabs" id="tabs" aria-label="Páginas"><a href="es/">Inicio</a><a href="es/overlays/">Overlays</a><a href="es/ingeniero-virtual/">Ingeniero virtual</a><a href="es/equipo/">Equipo</a><a href="es/estrategia/" aria-current="page">Estrategia</a><a href="es/analisis/">Análisis</a><a href="es/celular/">Celular</a></nav><button class="sbtn" id="buscaBtn" type="button" aria-label="Buscar en el sitio"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><span>Buscar</span></button><button class="mbtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menú</button></div>
   <div class="mpanel" id="menu"><nav class="wrap" aria-label="Menú completo">
+    <button class="mfind" id="menuBusca" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><span>Buscar una función</span></button>
     <a href="es/">Inicio<small>Qué es PitSense</small></a>
     <a href="es/overlays/">Overlays<small>Ventanas sobre el juego</small></a>
     <a href="es/ingeniero-virtual/">Ingeniero virtual<small>Él habla, tú pilotas</small></a>
@@ -50,6 +51,7 @@
     <a href="es/descargar/#faq">Dudas<small>Preguntas frecuentes</small></a>
     <a href="es/novedades/">Novedades<small>Cada versión, con su fecha</small></a>
     <a href="es/privacidad/">Privacidad<small>Qué se queda en el PC y qué sale de él</small></a>
+   
   </nav></div>
 </header>
 
@@ -67,7 +69,7 @@
       <div class="media"><div class="shot" data-r="1.068"><div class="bar"><i></i><i></i><i></i></div><img alt="RESISTENCIA: la carrera y el reglamento" data-img="estrategia-config" decoding="async" loading="lazy" width="780" height="730" src="img/w/estrategia-config.webp"></div></div>
       <div>
         <span class="tag">Planificador</span>
-        <h2>Cuántas paradas, <em>cuánto repostar</em></h2>
+        <h2 id="planificador">Cuántas paradas, <em>cuánto repostar</em></h2>
         <ul class="pts">
           <li><b>Duración, pilotos</b>, paradas obligatorias y stint máximo.</li>
           <li><b>Tanque, consumo, tiempo de vuelta</b>, juegos de neumáticos y desgaste.</li>
@@ -84,7 +86,7 @@
         <div class="stack"><div class="shot" data-r="3.562"><div class="bar"><i></i><i></i><i></i></div><img alt="Comparar paradas" data-img="card-stops" decoding="async" loading="lazy" width="3184" height="894" sizes="auto, (max-width:980px) 92vw, 620px" srcset="img/w/card-stops-m.webp 800w, img/w/card-stops-g.webp 1280w, img/w/card-stops.webp 3184w" src="img/w/card-stops.webp"></div><div class="shot" data-r="3.405"><div class="bar"><i></i><i></i><i></i></div><img alt="Plan y pilotos" data-img="card-stints" decoding="async" loading="lazy" width="3184" height="935" sizes="auto, (max-width:980px) 92vw, 620px" srcset="img/w/card-stints-m.webp 800w, img/w/card-stints-g.webp 1280w, img/w/card-stints.webp 3184w" src="img/w/card-stints.webp"></div></div></div>
       <div>
         <span class="tag">En vivo</span>
-        <h2>El plan <em>cambia con la carrera</em></h2>
+        <h2 id="en-vivo">El plan <em>cambia con la carrera</em></h2>
         <ul class="pts">
           <li><b>Paradas reales junto al plan</b>, stint a stint.</li>
           <li><b>Comparar paradas:</b> dónde vuelves, con quién y con cuánto tráfico.</li>
@@ -95,15 +97,15 @@
       </div>
     </div>
     <div class="grid3">
-      <div class="card"><div class="num">⛽</div><h3>Combustible</h3><p>Consumo por vuelta, lo que queda, margen de seguridad y combustible repartido entre todas las paradas, incluidas las obligatorias.</p></div>
-      <div class="card"><div class="num">🛞</div><h3>Presión y neumáticos</h3><p>Presión en frío sugerida a partir de las vueltas que has dado. Con 3 vueltas buenas en la pista, PREPARAR ya dice con cuál empezar. Desgaste en % con gasto por hora, y el cambio a lluvia o seco en el momento justo.</p></div>
-      <div class="card"><div class="num">⏱️</div><h3>Ventana y ahorro</h3><p>Ventana de pit, dónde vuelves si paras ahora y cuánto ahorrar para llegar sin parar.</p></div>
+      <div id="combustible" class="card"><div class="num">⛽</div><h3>Combustible</h3><p>Consumo por vuelta, lo que queda, margen de seguridad y combustible repartido entre todas las paradas, incluidas las obligatorias.</p></div>
+      <div id="presion-y-neumaticos" class="card"><div class="num">🛞</div><h3>Presión y neumáticos</h3><p>Presión en frío sugerida a partir de las vueltas que has dado. Con 3 vueltas buenas en la pista, PREPARAR ya dice con cuál empezar. Desgaste en % con gasto por hora, y el cambio a lluvia o seco en el momento justo.</p></div>
+      <div id="ventana-y-ahorro" class="card"><div class="num">⏱️</div><h3>Ventana y ahorro</h3><p>Ventana de pit, dónde vuelves si paras ahora y cuánto ahorrar para llegar sin parar.</p></div>
     </div>
   </div></section>
   <section><div class="wrap">
     <div class="center">
       <span class="tag">Plan de ejemplo</span>
-      <h2>6 horas, 3 pilotos, <em>5 paradas</em></h2>
+      <h2 id="plan-de-ejemplo">6 horas, 3 pilotos, <em>5 paradas</em></h2>
       <p class="lead">Cálculo del planificador de PitSense, con vuelta de 2:18, 3,8 litros por vuelta, depósito de 120 litros, stint de hasta 65 minutos y 5 juegos de neumáticos.</p>
     </div>
     <div class="tl" aria-hidden="true"><i class="a">1<span> · Costa</span></i><i class="b">2<span> · Prado</span></i><i class="c">3<span> · Lima</span></i><i class="a">4<span> · Costa</span></i><i class="b">5<span> · Prado</span></i><i class="c">6<span> · Lima</span></i></div>
@@ -130,10 +132,10 @@
 <div class="wrap" style="padding:44px 28px 70px" id="nextWrap"><a class="next" href="es/analisis/"><div><span>A continuación</span><h3>Análisis <small>— Dónde está tu tiempo</small></h3></div><div class="arr">→</div></a></div>
 
 <footer><div class="wrap">
-  <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">El ingeniero de carrera completo para ACC.</p></div>
+  <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">El ingeniero de carrera completo para ACC.</p><p style="margin-top:10px">Programa independiente, sin relación con Kunos Simulazioni ni con Assetto Corsa Competizione.</p></div>
   <div><h4>En la carrera</h4><a href="es/overlays/">Overlays</a><a href="es/ingeniero-virtual/">Ingeniero virtual</a><a href="es/equipo/#real">Ingeniero real</a><a href="es/equipo/#pitwall">Pit wall</a><a href="es/celular/">Celular</a></div>
   <div><h4>Antes y después</h4><a href="es/estrategia/">Estrategia</a><a href="es/analisis/">Análisis</a><a href="es/analisis/#historico">Historial</a><a href="es/#mais">Y más</a></div>
-  <div><h4>Empezar</h4><a href="es/descargar/">Descargar</a><a href="es/descargar/#precos">Precios y licencia</a><a href="es/descargar/#faq">Dudas</a><a href="es/novedades/">Novedades</a><a href="es/privacidad/">Privacidad</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contacto</a></div>
+  <div><h4>Empezar</h4><a href="es/descargar/">Descargar</a><a href="es/descargar/#precos">Precios y licencia</a><a href="es/descargar/#faq">Dudas</a><a href="es/novedades/">Novedades</a><a href="es/privacidad/">Privacidad</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contacto</a><button class="copy" type="button" data-copy="vicente.eduardofelipe@outlook.com">Copiar correo</button></div>
 </div></footer>
 
 <dialog class="modal" id="modal" aria-labelledby="mName"><div class="box">
@@ -147,8 +149,14 @@
     <div class="nav2"><button id="mPrev" type="button">← Anterior</button><button id="mNext" type="button">Siguiente →</button></div>
   </div>
 </div></dialog>
+<dialog class="modal busca" id="busca" aria-label="Buscar en el sitio"><div class="sbox">
+  <div class="sfield"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><input id="bCampo" type="search" role="combobox" aria-expanded="false" aria-controls="bLista" aria-autocomplete="list" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="80" enterkeyhint="go" placeholder="¿Qué buscas?" aria-label="¿Qué buscas?"><button id="bFechar" type="button" aria-label="Cerrar">×</button></div>
+  <p class="smsg" id="bAviso" role="status"></p>
+  <div class="slist" id="bLista" role="listbox" aria-label="Resultados"></div>
+  <div class="chips" id="bIdeias"><button type="button">combustible</button><button type="button">box</button><button type="button">lluvia</button><button type="button">spotter</button><button type="button">celular</button><button type="button">licencia</button></div>
+</div></dialog>
 <dialog class="zoom" id="zoom" aria-label="Pantalla ampliada"><img alt=""><button class="x" type="button" aria-label="Cerrar">✕</button></dialog>
 
-<script src="js/site.es.js?v=0e5dcfc1"></script>
+<script src="js/site.es.js?v=73478eff"></script>
 </body>
 </html>

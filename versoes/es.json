@@ -2,6 +2,14 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.39.0",
+   "d": "2026-12-24",
+   "n": [
+    "CELULAR: bloque nuevo ÚLTIMO MENSAJE para las pantallas del celular, con lo que acaba de decir el ingeniero y a qué hora. Necesita la app Android 0.9.0.",
+    "LICENCIA: ¿cambiaste de PC o reinstalaste Windows? Marca \"Ya tengo licencia\" en la solicitud y escribe el nombre usado en la anterior. La nueva sale con la misma validez."
+   ]
+  },
+  {
    "v": "0.38.0",
    "d": "2026-12-24",
    "n": [
@@ -1312,6 +1320,16 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.9.0",
+   "d": "2026-12-24",
+   "n": [
+    "Avisos de box: cuando el equipo te llama a boxes o envía un plan, el celular vibra y muestra una franja grande en el DASHBOARD y en los BOTONES en pantalla completa. Viene activado; desactívalo en AJUSTES.",
+    "Bloque ÚLTIMO MENSAJE: lee lo que acaba de decir el ingeniero. Necesita el PC 0.39.0; pon el bloque en la pantalla desde el PC.",
+    "VER DEMOSTRACIÓN: en la pantalla de vincular, mira el DASHBOARD y los BOTONES con una vuelta inventada, sin PC.",
+    "REPETIR ahora dice cuándo el PC no tiene voz."
+   ]
+  },
   {
    "v": "0.8.9",
    "d": "2026-12-24",

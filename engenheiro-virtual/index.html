@@ -25,7 +25,7 @@
 <link rel="alternate" hreflang="es" href="https://eduardofelipevicente.github.io/pitsense/es/ingeniero-virtual/">
 <link rel="alternate" hreflang="x-default" href="https://eduardofelipevicente.github.io/pitsense/engenheiro-virtual/">
 <link rel="preload" as="image" href="img/w/virtual-tela.webp" imagesrcset="img/w/virtual-tela-m.webp 800w, img/w/virtual-tela-g.webp 1280w, img/w/virtual-tela.webp 2160w" imagesizes="(max-width:980px) 92vw, 620px" fetchpriority="high">
-<link rel="stylesheet" href="css/site.css?v=d5689aa1">
+<link rel="stylesheet" href="css/site.css?v=c9f8df67">
 </head>
 <body>
 
@@ -37,8 +37,9 @@
     <nav class="langs" aria-label="Idioma"><a href="engenheiro-virtual/" hreflang="pt-BR" data-lang="pt" aria-current="true">PT</a><a href="en/virtual-engineer/" hreflang="en" data-lang="en">EN</a><a href="es/ingeniero-virtual/" hreflang="es" data-lang="es">ES</a></nav>
     <a class="btn pri dl-top" href="baixar/">Baixar<span> e preços</span></a>
   </div>
-  <div class="wrap tabrow" id="tabrow"><nav class="tabs" id="tabs" aria-label="Páginas"><a href="./">Início</a><a href="overlays/">Overlays</a><a href="engenheiro-virtual/" aria-current="page">Engenheiro virtual</a><a href="equipe/">Equipe</a><a href="estrategia/">Estratégia</a><a href="analise/">Análise</a><a href="celular/">Celular</a></nav><button class="mbtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button></div>
+  <div class="wrap tabrow" id="tabrow"><nav class="tabs" id="tabs" aria-label="Páginas"><a href="./">Início</a><a href="overlays/">Overlays</a><a href="engenheiro-virtual/" aria-current="page">Engenheiro virtual</a><a href="equipe/">Equipe</a><a href="estrategia/">Estratégia</a><a href="analise/">Análise</a><a href="celular/">Celular</a></nav><button class="sbtn" id="buscaBtn" type="button" aria-label="Buscar no site"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><span>Buscar</span></button><button class="mbtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button></div>
   <div class="mpanel" id="menu"><nav class="wrap" aria-label="Menu completo">
+    <button class="mfind" id="menuBusca" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><span>Buscar uma função</span></button>
     <a href="./">Início<small>O que é o PitSense</small></a>
     <a href="overlays/">Overlays<small>Janelas por cima do jogo</small></a>
     <a href="engenheiro-virtual/" aria-current="page">Engenheiro virtual<small>Ele fala, você pilota</small></a>
@@ -50,6 +51,7 @@
     <a href="baixar/#faq">Dúvidas<small>Perguntas frequentes</small></a>
     <a href="novidades/">Novidades<small>Cada versão, com a data</small></a>
     <a href="privacidade/">Privacidade<small>O que fica no PC e o que sai dele</small></a>
+   
   </nav></div>
 </header>
 
@@ -67,9 +69,9 @@
 
   <section class="alt"><div class="wrap center">
     <span class="tag">O que ele fala</span>
-    <h2>Tudo o que um engenheiro <em>de verdade</em> diria</h2>
+    <h2 id="o-que-ele-fala">Tudo o que um engenheiro <em>de verdade</em> diria</h2>
     <p class="lead">Aperte ▶ para ouvir. Cada aviso pode ser ligado ou desligado, e na primeira volta ele fala só o essencial.</p>
-    <div class="say" style="text-align:left" id="saysList"><div class="card"><h3><span class="ico">⛽</span>Combustível e paradas</h3><p>Consumo, voltas que dá, quanto abastecer e o que fazer em cada parada.</p><div class="quote"><button class="play" type="button" data-voz="pt-combustivel" aria-label="Ouvir">▶</button><span>“Combustível só para mais 2 voltas. Para antes disso.”</span></div></div><div class="card"><h3><span class="ico">🛞</span>Pneus e freios</h3><p>Desgaste, temperatura, pneus frios, pressões fora do ponto e freio quente ou frio demais.</p><div class="quote"><button class="play" type="button" data-voz="pt-pneus" aria-label="Ouvir">▶</button><span>“Sobra 0,6 psi com o pneu quente. Na parada, baixa a pressão fria isso.”</span></div></div><div class="card"><h3><span class="ico">🏁</span>Rivais e gaps</h3><p>Quem você alcança, quem chega em você, ritmo e rival entrando no box.</p><div class="quote"><button class="play" type="button" data-voz="pt-rivais" aria-label="Ouvir">▶</button><span>“Você chega no 44 em 5 voltas. Tira 3 décimos por volta.”</span></div></div><div class="card"><h3><span class="ico">🚩</span>Bandeiras, punições e dano</h3><p>Punição com o motivo, limitador esquecido, carro parado à frente e o custo do dano.</p><div class="quote"><button class="play" type="button" data-voz="pt-bandeiras" aria-label="Ouvir">▶</button><span>“Carro parado à frente, uns 300 metros. Cuidado.”</span></div></div><div class="card"><h3><span class="ico">🌧️</span>Clima</h3><p>Chuva chegando, pista secando e a hora de trocar para chuva ou seco.</p><div class="quote"><button class="play" type="button" data-voz="pt-clima" aria-label="Ouvir">▶</button><span>“Tem chuva chegando em 10 minutos, confira o composto.”</span></div></div><div class="card"><h3><span class="ico">🏆</span>Fim e endurance</h3><p>Aviso antes do fim do stint e um resumo falado no fim da corrida.</p><div class="quote"><button class="play" type="button" data-voz="pt-fim" aria-label="Ouvir">▶</button><span>“Fim de corrida: P3. Largou em P8, ganhou 5 posições. Corrida limpa, sem toques. Melhor volta 1 minuto e 48,4. Grande corrida, parabéns.”</span></div></div></div>
+    <div class="say" style="text-align:left" id="saysList"><div class="card" id="fala-combustivel"><h3><span class="ico">⛽</span>Combustível e paradas</h3><p>Consumo, voltas que dá, quanto abastecer e o que fazer em cada parada.</p><div class="quote"><button class="play" type="button" data-voz="pt-combustivel" aria-label="Ouvir">▶</button><span>“Combustível só para mais 2 voltas. Para antes disso.”</span></div></div><div class="card" id="fala-pneus"><h3><span class="ico">🛞</span>Pneus e freios</h3><p>Desgaste, temperatura, pneus frios, pressões fora do ponto e freio quente ou frio demais.</p><div class="quote"><button class="play" type="button" data-voz="pt-pneus" aria-label="Ouvir">▶</button><span>“Sobra 0,6 psi com o pneu quente. Na parada, baixa a pressão fria isso.”</span></div></div><div class="card" id="fala-rivais"><h3><span class="ico">🏁</span>Rivais e gaps</h3><p>Quem você alcança, quem chega em você, ritmo e rival entrando no box.</p><div class="quote"><button class="play" type="button" data-voz="pt-rivais" aria-label="Ouvir">▶</button><span>“Você chega no 44 em 5 voltas. Tira 3 décimos por volta.”</span></div></div><div class="card" id="fala-bandeiras"><h3><span class="ico">🚩</span>Bandeiras, punições e dano</h3><p>Punição com o motivo, limitador esquecido, carro parado à frente e o custo do dano.</p><div class="quote"><button class="play" type="button" data-voz="pt-bandeiras" aria-label="Ouvir">▶</button><span>“Carro parado à frente, uns 300 metros. Cuidado.”</span></div></div><div class="card" id="fala-clima"><h3><span class="ico">🌧️</span>Clima</h3><p>Chuva chegando, pista secando e a hora de trocar para chuva ou seco.</p><div class="quote"><button class="play" type="button" data-voz="pt-clima" aria-label="Ouvir">▶</button><span>“Tem chuva chegando em 10 minutos, confira o composto.”</span></div></div><div class="card" id="fala-fim"><h3><span class="ico">🏆</span>Fim e endurance</h3><p>Aviso antes do fim do stint e um resumo falado no fim da corrida.</p><div class="quote"><button class="play" type="button" data-voz="pt-fim" aria-label="Ouvir">▶</button><span>“Fim de corrida: P3. Largou em P8, ganhou 5 posições. Corrida limpa, sem toques. Melhor volta 1 minuto e 48,4. Grande corrida, parabéns.”</span></div></div></div>
   </div></section>
 
   <section><div class="wrap">
@@ -77,7 +79,7 @@
       <div class="media"><div class="shot" data-r="1.600"><div class="bar"><i></i><i></i><i></i></div><img alt="Spotter: um carro do lado esquerdo, no Radar e no Ponto cego" data-img="virtual-spotter" decoding="async" loading="lazy" width="1600" height="1000" sizes="auto, (max-width:980px) 92vw, 620px" srcset="img/w/virtual-spotter-m.webp 800w, img/w/virtual-spotter.webp 1600w" src="img/w/virtual-spotter.webp"></div></div>
       <div>
         <span class="tag">Spotter</span>
-        <h2>Olhos <em>nas laterais</em></h2>
+        <h2 id="spotter">Olhos <em>nas laterais</em></h2>
         <p class="lead">O spotter fala na hora, sem esperar a fila das outras mensagens.</p>
         <ul class="pts">
           <li><b>"Esquerda!"</b>, <b>"Direita!"</b>, <b>"Três lado a lado."</b> e <b>"Esquerda livre."</b>: frases curtas.</li>
@@ -90,7 +92,7 @@
       <div class="media"><div class="shot" data-r="1.960"><div class="bar"><i></i><i></i><i></i></div><img alt="Dicas de treino por curva" data-img="virtual-treino" decoding="async" loading="lazy" width="980" height="500" src="img/w/virtual-treino.webp"></div></div>
       <div>
         <span class="tag">Treino</span>
-        <h2>Um treinador <em>em cada curva</em></h2>
+        <h2 id="treino">Um treinador <em>em cada curva</em></h2>
         <p class="lead">No treino, ele mostra onde você mais perde tempo e como melhorar.</p>
         <ul class="pts">
           <li><b>Até 3 dicas por curva</b> em cada sessão.</li>
@@ -107,7 +109,7 @@
       <div class="media"><div class="shot" data-r="1.826"><div class="bar"><i></i><i></i><i></i></div><img alt="Briefing antes da largada e conferência da parada" data-img="virtual-briefing" decoding="async" loading="lazy" width="1570" height="860" sizes="auto, (max-width:980px) 92vw, 620px" srcset="img/w/virtual-briefing-m.webp 800w, img/w/virtual-briefing.webp 1570w" src="img/w/virtual-briefing.webp"></div></div>
       <div>
         <span class="tag">Antes e durante</span>
-        <h2>Briefing, resumo e <em>conferência da parada</em></h2>
+        <h2 id="antes-e-durante">Briefing, resumo e <em>conferência da parada</em></h2>
         <ul class="pts">
           <li><b>Briefing</b> antes da largada, pela tela, pelo celular ou sozinho no grid.</li>
           <li><b>Resumo</b> por um botão do volante, teclado ou controle, ou a cada volta.</li>
@@ -120,7 +122,7 @@
       <div class="media"><div class="shot" data-r="1.600"><div class="bar"><i></i><i></i><i></i></div><img alt="Escolha de vozes e quantidade de mensagens" data-img="virtual-vozes" decoding="async" loading="lazy" width="2160" height="1350" sizes="auto, (max-width:980px) 92vw, 620px" srcset="img/w/virtual-vozes-m.webp 800w, img/w/virtual-vozes-g.webp 1280w, img/w/virtual-vozes.webp 2160w" src="img/w/virtual-vozes.webp"></div></div>
       <div>
         <span class="tag">Vozes e controle</span>
-        <h2>A voz e o ritmo <em>que você quiser</em></h2>
+        <h2 id="vozes-e-controle">A voz e o ritmo <em>que você quiser</em></h2>
         <div class="voices" id="voices"><div class="voice"><button class="play" type="button" data-voz="voz-cadu" aria-label="Ouvir">▶</button><div><b>Cadu</b><span>Português</span></div></div><div class="voice"><button class="play" type="button" data-voz="voz-claude" aria-label="Ouvir">▶</button><div><b>Claude</b><span>Espanhol</span></div></div><div class="voice"><button class="play" type="button" data-voz="voz-john" aria-label="Ouvir">▶</button><div><b>John</b><span>Inglês</span></div></div><div class="voice"><button class="play" type="button" data-voz="voz-norman" aria-label="Ouvir">▶</button><div><b>Norman</b><span>Inglês</span></div></div><div class="voice"><button class="play" type="button" data-voz="voz-bryce" aria-label="Ouvir">▶</button><div><b>Bryce</b><span>Inglês</span></div></div></div>
         <ul class="pts">
           <li><b>Efeito de rádio</b>, volume até 300 % e velocidade da fala.</li>
@@ -134,7 +136,7 @@
       <div class="media"><div class="shot" data-r="1.227"><div class="bar"><i></i><i></i><i></i></div><img alt="Engenheiro virtual › Avisos do PC" data-img="virtual-avisos-pc" decoding="async" loading="lazy" width="1104" height="900" sizes="auto, (max-width:980px) 92vw, 620px" srcset="img/w/virtual-avisos-pc-m.webp 800w, img/w/virtual-avisos-pc.webp 1104w" src="img/w/virtual-avisos-pc.webp"></div></div>
       <div>
         <span class="tag">Avisos do PC</span>
-        <h2>Ele também <em>cuida do seu PC</em></h2>
+        <h2 id="avisos-do-pc">Ele também <em>cuida do seu PC</em></h2>
         <p class="lead">FPS caindo, placa de vídeo quente ou memória cheia: ele avisa antes que estrague a corrida.</p>
         <ul class="pts">
           <li><b>Seis itens:</b> FPS, placa de vídeo, processador, RAM, memória virtual e memória da placa.</li>
@@ -149,10 +151,10 @@
 <div class="wrap" style="padding:44px 28px 70px" id="nextWrap"><a class="next" href="equipe/"><div><span>A seguir</span><h3>Equipe <small>— Engenheiro real e pit wall</small></h3></div><div class="arr">→</div></a></div>
 
 <footer><div class="wrap">
-  <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">O engenheiro de corrida completo para o ACC.</p></div>
+  <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">O engenheiro de corrida completo para o ACC.</p><p style="margin-top:10px">Programa independente, sem ligação com a Kunos Simulazioni ou com o Assetto Corsa Competizione.</p></div>
   <div><h4>Na corrida</h4><a href="overlays/">Overlays</a><a href="engenheiro-virtual/">Engenheiro virtual</a><a href="equipe/#real">Engenheiro real</a><a href="equipe/#pitwall">Pit wall</a><a href="celular/">Celular</a></div>
   <div><h4>Antes e depois</h4><a href="estrategia/">Estratégia</a><a href="analise/">Análise</a><a href="analise/#historico">Histórico</a><a href="./#mais">E mais</a></div>
-  <div><h4>Começar</h4><a href="baixar/">Baixar</a><a href="baixar/#precos">Preços e licença</a><a href="baixar/#faq">Dúvidas</a><a href="novidades/">Novidades</a><a href="privacidade/">Privacidade</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contato</a></div>
+  <div><h4>Começar</h4><a href="baixar/">Baixar</a><a href="baixar/#precos">Preços e licença</a><a href="baixar/#faq">Dúvidas</a><a href="novidades/">Novidades</a><a href="privacidade/">Privacidade</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contato</a><button class="copy" type="button" data-copy="vicente.eduardofelipe@outlook.com">Copiar e-mail</button></div>
 </div></footer>
 
 <dialog class="modal" id="modal" aria-labelledby="mName"><div class="box">
@@ -166,8 +168,14 @@
     <div class="nav2"><button id="mPrev" type="button">← Anterior</button><button id="mNext" type="button">Próximo →</button></div>
   </div>
 </div></dialog>
+<dialog class="modal busca" id="busca" aria-label="Buscar no site"><div class="sbox">
+  <div class="sfield"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><input id="bCampo" type="search" role="combobox" aria-expanded="false" aria-controls="bLista" aria-autocomplete="list" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="80" enterkeyhint="go" placeholder="O que você procura?" aria-label="O que você procura?"><button id="bFechar" type="button" aria-label="Fechar">×</button></div>
+  <p class="smsg" id="bAviso" role="status"></p>
+  <div class="slist" id="bLista" role="listbox" aria-label="Resultados"></div>
+  <div class="chips" id="bIdeias"><button type="button">combustível</button><button type="button">box</button><button type="button">chuva</button><button type="button">spotter</button><button type="button">celular</button><button type="button">licença</button></div>
+</div></dialog>
 <dialog class="zoom" id="zoom" aria-label="Tela ampliada"><img alt=""><button class="x" type="button" aria-label="Fechar">✕</button></dialog>
 
-<script src="js/site.pt.js?v=d652a4b7"></script>
+<script src="js/site.pt.js?v=ae3c61b7"></script>
 </body>
 </html>

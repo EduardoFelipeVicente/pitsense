@@ -25,7 +25,7 @@
 <link rel="alternate" hreflang="es" href="https://eduardofelipevicente.github.io/pitsense/es/analisis/">
 <link rel="alternate" hreflang="x-default" href="https://eduardofelipevicente.github.io/pitsense/analise/">
 <link rel="preload" as="image" href="img/w/analise-tela.webp" imagesrcset="img/w/analise-tela-m.webp 800w, img/w/analise-tela-g.webp 1280w, img/w/analise-tela.webp 2160w" imagesizes="(max-width:980px) 92vw, 620px" fetchpriority="high">
-<link rel="stylesheet" href="css/site.css?v=d5689aa1">
+<link rel="stylesheet" href="css/site.css?v=c9f8df67">
 </head>
 <body>
 
@@ -37,8 +37,9 @@
     <nav class="langs" aria-label="Idioma"><a href="analise/" hreflang="pt-BR" data-lang="pt" aria-current="true">PT</a><a href="en/analysis/" hreflang="en" data-lang="en">EN</a><a href="es/analisis/" hreflang="es" data-lang="es">ES</a></nav>
     <a class="btn pri dl-top" href="baixar/">Baixar<span> e preços</span></a>
   </div>
-  <div class="wrap tabrow" id="tabrow"><nav class="tabs" id="tabs" aria-label="Páginas"><a href="./">Início</a><a href="overlays/">Overlays</a><a href="engenheiro-virtual/">Engenheiro virtual</a><a href="equipe/">Equipe</a><a href="estrategia/">Estratégia</a><a href="analise/" aria-current="page">Análise</a><a href="celular/">Celular</a></nav><button class="mbtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button></div>
+  <div class="wrap tabrow" id="tabrow"><nav class="tabs" id="tabs" aria-label="Páginas"><a href="./">Início</a><a href="overlays/">Overlays</a><a href="engenheiro-virtual/">Engenheiro virtual</a><a href="equipe/">Equipe</a><a href="estrategia/">Estratégia</a><a href="analise/" aria-current="page">Análise</a><a href="celular/">Celular</a></nav><button class="sbtn" id="buscaBtn" type="button" aria-label="Buscar no site"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><span>Buscar</span></button><button class="mbtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button></div>
   <div class="mpanel" id="menu"><nav class="wrap" aria-label="Menu completo">
+    <button class="mfind" id="menuBusca" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><span>Buscar uma função</span></button>
     <a href="./">Início<small>O que é o PitSense</small></a>
     <a href="overlays/">Overlays<small>Janelas por cima do jogo</small></a>
     <a href="engenheiro-virtual/">Engenheiro virtual<small>Ele fala, você pilota</small></a>
@@ -50,6 +51,7 @@
     <a href="baixar/#faq">Dúvidas<small>Perguntas frequentes</small></a>
     <a href="novidades/">Novidades<small>Cada versão, com a data</small></a>
     <a href="privacidade/">Privacidade<small>O que fica no PC e o que sai dele</small></a>
+   
   </nav></div>
 </header>
 
@@ -84,7 +86,7 @@
       <div class="media"><div class="shot" data-r="2.493"><div class="bar"><i></i><i></i><i></i></div><img alt="Tabela de onde o tempo fica e ficha da curva" data-img="analise-curvas" decoding="async" loading="lazy" width="1720" height="690" sizes="auto, (max-width:980px) 92vw, 620px" srcset="img/w/analise-curvas-m.webp 800w, img/w/analise-curvas-g.webp 1280w, img/w/analise-curvas.webp 1720w" src="img/w/analise-curvas.webp"></div></div>
       <div>
         <span class="tag">Curva por curva</span>
-        <h2>Até 5 voltas <em>no mesmo gráfico</em></h2>
+        <h2 id="curva-por-curva">Até 5 voltas <em>no mesmo gráfico</em></h2>
         <ul class="pts">
           <li><b>Curvas reais</b> com nome, aprendidas com as suas voltas.</li>
           <li><b>Onde o tempo fica:</b> a soma das curvas fecha com a diferença da volta.</li>
@@ -99,7 +101,7 @@
       <div class="media"><div class="shot" data-r="1.600"><div class="bar"><i></i><i></i><i></i></div><img alt="RELATÓRIO da sessão" data-img="analise-relatorio" decoding="async" loading="lazy" width="2160" height="1350" sizes="auto, (max-width:980px) 92vw, 620px" srcset="img/w/analise-relatorio-m.webp 800w, img/w/analise-relatorio-g.webp 1280w, img/w/analise-relatorio.webp 2160w" src="img/w/analise-relatorio.webp"></div></div>
       <div>
         <span class="tag">Relatório</span>
-        <h2>O que treinar, <em>com número</em></h2>
+        <h2 id="relatorio">O que treinar, <em>com número</em></h2>
         <p class="lead">Cada achado vem separado em partes, para você saber o quanto confiar.</p>
         <ul class="pts">
           <li><b>Fato e custo</b> em tempo, com margem.</li>
@@ -128,7 +130,7 @@
       <div class="media"><div class="shot" data-r="1.600"><div class="bar"><i></i><i></i><i></i></div><img alt="RELATÓRIO › PC: o computador durante a sessão" data-img="analise-pc" decoding="async" loading="lazy" width="2160" height="1350" sizes="auto, (max-width:980px) 92vw, 620px" srcset="img/w/analise-pc-m.webp 800w, img/w/analise-pc-g.webp 1280w, img/w/analise-pc.webp 2160w" src="img/w/analise-pc.webp"></div></div>
       <div>
         <span class="tag">O PC na corrida</span>
-        <h2>Travou? <em>Veja em que volta.</em></h2>
+        <h2 id="o-pc-na-corrida">Travou? <em>Veja em que volta.</em></h2>
         <p class="lead">Os dados do computador ficam na mesma gravação da corrida. No relatório, escolha ver tudo, só a corrida ou só o PC.</p>
         <ul class="pts">
           <li><b>FPS, temperaturas, energia e memória</b>, com média e pior valor.</li>
@@ -138,9 +140,9 @@
       </div>
     </div>
     <div class="grid3">
-      <div class="card"><div class="shot" data-r="1.821"><div class="bar"><i></i><i></i><i></i></div><img alt="Comparação com a volta de referência" data-img="analise-minisetores" decoding="async" loading="lazy" width="1730" height="950" sizes="auto, (max-width:980px) 92vw, 380px" srcset="img/w/analise-minisetores-m.webp 800w, img/w/analise-minisetores-g.webp 1280w, img/w/analise-minisetores.webp 1730w" src="img/w/analise-minisetores.webp"></div><h3>Volta de referência</h3><p>Compare com a sua melhor de outra sessão, com uma volta gravada ou com a volta de um amigo, no delta e no mapa.</p></div>
-      <div class="card"><div class="shot" data-r="1.787"><div class="bar"><i></i><i></i><i></i></div><img alt="Equilíbrio por curva" data-img="card-balance" decoding="async" loading="lazy" width="1598" height="894" sizes="auto, (max-width:980px) 92vw, 380px" srcset="img/w/card-balance-m.webp 800w, img/w/card-balance.webp 1598w" src="img/w/card-balance.webp"></div><h3>Equilíbrio do carro</h3><p>Sub e sobre-esterço em cada curva, para acertar o carro onde ele precisa.</p></div>
-      <div class="card"><div class="shot" data-r="1.600"><div class="bar"><i></i><i></i><i></i></div><img alt="AJUDA › PROBLEMAS" data-img="analise-diagnostico" decoding="async" loading="lazy" width="2160" height="1350" sizes="auto, (max-width:980px) 92vw, 380px" srcset="img/w/analise-diagnostico-m.webp 800w, img/w/analise-diagnostico-g.webp 1280w, img/w/analise-diagnostico.webp 2160w" src="img/w/analise-diagnostico.webp"></div><h3>Diagnóstico</h3><p>Confere o app e o ACC antes da corrida e aponta o que está errado, com o botão para corrigir.</p></div>
+      <div id="volta-de-referencia" class="card"><div class="shot" data-r="1.821"><div class="bar"><i></i><i></i><i></i></div><img alt="Comparação com a volta de referência" data-img="analise-minisetores" decoding="async" loading="lazy" width="1730" height="950" sizes="auto, (max-width:980px) 92vw, 380px" srcset="img/w/analise-minisetores-m.webp 800w, img/w/analise-minisetores-g.webp 1280w, img/w/analise-minisetores.webp 1730w" src="img/w/analise-minisetores.webp"></div><h3>Volta de referência</h3><p>Compare com a sua melhor de outra sessão, com uma volta gravada ou com a volta de um amigo, no delta e no mapa.</p></div>
+      <div id="equilibrio-do-carro" class="card"><div class="shot" data-r="1.787"><div class="bar"><i></i><i></i><i></i></div><img alt="Equilíbrio por curva" data-img="card-balance" decoding="async" loading="lazy" width="1598" height="894" sizes="auto, (max-width:980px) 92vw, 380px" srcset="img/w/card-balance-m.webp 800w, img/w/card-balance.webp 1598w" src="img/w/card-balance.webp"></div><h3>Equilíbrio do carro</h3><p>Sub e sobre-esterço em cada curva, para acertar o carro onde ele precisa.</p></div>
+      <div id="diagnostico" class="card"><div class="shot" data-r="1.600"><div class="bar"><i></i><i></i><i></i></div><img alt="AJUDA › PROBLEMAS" data-img="analise-diagnostico" decoding="async" loading="lazy" width="2160" height="1350" sizes="auto, (max-width:980px) 92vw, 380px" srcset="img/w/analise-diagnostico-m.webp 800w, img/w/analise-diagnostico-g.webp 1280w, img/w/analise-diagnostico.webp 2160w" src="img/w/analise-diagnostico.webp"></div><h3>Diagnóstico</h3><p>Confere o app e o ACC antes da corrida e aponta o que está errado, com o botão para corrigir.</p></div>
     </div>
   </div></section>
 
@@ -158,7 +160,7 @@
       <div class="media"><div class="shot" data-r="2.859"><div class="bar"><i></i><i></i><i></i></div><img alt="Card HISTÓRICO DA CORRIDA: faixa e linha do tempo" data-img="historico-corrida" decoding="async" loading="lazy" width="1538" height="538" sizes="auto, (max-width:980px) 92vw, 620px" srcset="img/w/historico-corrida-m.webp 800w, img/w/historico-corrida.webp 1538w" src="img/w/historico-corrida.webp"></div></div>
       <div>
         <span class="tag">A sua corrida</span>
-        <h2>Tudo o que aconteceu, <em>na ordem</em></h2>
+        <h2 id="a-sua-corrida">Tudo o que aconteceu, <em>na ordem</em></h2>
         <ul class="pts">
           <li><b>Paradas no box</b>, com a volta de cada uma.</li>
           <li><b>Saldo de posições</b> ganhas e perdidas.</li>
@@ -171,7 +173,7 @@
       <div class="media"><div class="shot" data-r="1.600"><div class="bar"><i></i><i></i><i></i></div><img alt="CORRIDAS › GRAVAÇÕES: lista de corridas" data-img="historico-gravacoes" decoding="async" loading="lazy" width="2160" height="1350" sizes="auto, (max-width:980px) 92vw, 620px" srcset="img/w/historico-gravacoes-m.webp 800w, img/w/historico-gravacoes-g.webp 1280w, img/w/historico-gravacoes.webp 2160w" src="img/w/historico-gravacoes.webp"></div></div>
       <div>
         <span class="tag">Gravações</span>
-        <h2>Gravou, <em>está seguro</em></h2>
+        <h2 id="gravacoes">Gravou, <em>está seguro</em></h2>
         <ul class="pts">
           <li><b>Gravação automática</b> de cada sessão.</li>
           <li><b>Dados do PC junto</b> com a corrida, uma leitura por segundo. Dá para desligar.</li>
@@ -185,7 +187,7 @@
       <div class="media"><div class="shot" data-r="1.490"><div class="bar"><i></i><i></i><i></i></div><img alt="HISTÓRICO DE VOLTAS: voltas por pista, carro e condição" data-img="historico-voltas" decoding="async" loading="lazy" width="1430" height="960" sizes="auto, (max-width:980px) 92vw, 620px" srcset="img/w/historico-voltas-m.webp 800w, img/w/historico-voltas.webp 1430w" src="img/w/historico-voltas.webp"></div></div>
       <div>
         <span class="tag">Suas marcas</span>
-        <h2>Recordes por <em>pista, carro e condição</em></h2>
+        <h2 id="suas-marcas">Recordes por <em>pista, carro e condição</em></h2>
         <ul class="pts">
           <li><b>Melhor volta</b>, volta ideal e média das 5 melhores.</li>
           <li><b>Evolução dia a dia:</b> a melhor volta e a volta típica de cada dia, num gráfico.</li>
@@ -199,7 +201,7 @@
       <div class="media"><div class="shot" data-r="2.000"><div class="bar"><i></i><i></i><i></i></div><img alt="Pergunta de corrida retomada" data-img="historico-retomar" decoding="async" loading="lazy" width="1400" height="700" sizes="auto, (max-width:980px) 92vw, 620px" srcset="img/w/historico-retomar-m.webp 800w, img/w/historico-retomar.webp 1400w" src="img/w/historico-retomar.webp"></div></div>
       <div>
         <span class="tag">Retomar</span>
-        <h2>Salvou no ACC? <em>Continua igual.</em></h2>
+        <h2 id="retomar">Salvou no ACC? <em>Continua igual.</em></h2>
         <p class="lead">Ao carregar um save no meio da corrida, o PitSense continua a mesma gravação, junta as partes e mantém voltas, paradas e o plano de endurance.</p>
       </div>
     </div>
@@ -209,10 +211,10 @@
 <div class="wrap" style="padding:44px 28px 70px" id="nextWrap"><a class="next" href="celular/"><div><span>A seguir</span><h3>Celular <small>— Bolso e pulso</small></h3></div><div class="arr">→</div></a></div>
 
 <footer><div class="wrap">
-  <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">O engenheiro de corrida completo para o ACC.</p></div>
+  <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">O engenheiro de corrida completo para o ACC.</p><p style="margin-top:10px">Programa independente, sem ligação com a Kunos Simulazioni ou com o Assetto Corsa Competizione.</p></div>
   <div><h4>Na corrida</h4><a href="overlays/">Overlays</a><a href="engenheiro-virtual/">Engenheiro virtual</a><a href="equipe/#real">Engenheiro real</a><a href="equipe/#pitwall">Pit wall</a><a href="celular/">Celular</a></div>
   <div><h4>Antes e depois</h4><a href="estrategia/">Estratégia</a><a href="analise/">Análise</a><a href="analise/#historico">Histórico</a><a href="./#mais">E mais</a></div>
-  <div><h4>Começar</h4><a href="baixar/">Baixar</a><a href="baixar/#precos">Preços e licença</a><a href="baixar/#faq">Dúvidas</a><a href="novidades/">Novidades</a><a href="privacidade/">Privacidade</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contato</a></div>
+  <div><h4>Começar</h4><a href="baixar/">Baixar</a><a href="baixar/#precos">Preços e licença</a><a href="baixar/#faq">Dúvidas</a><a href="novidades/">Novidades</a><a href="privacidade/">Privacidade</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contato</a><button class="copy" type="button" data-copy="vicente.eduardofelipe@outlook.com">Copiar e-mail</button></div>
 </div></footer>
 
 <dialog class="modal" id="modal" aria-labelledby="mName"><div class="box">
@@ -226,8 +228,14 @@
     <div class="nav2"><button id="mPrev" type="button">← Anterior</button><button id="mNext" type="button">Próximo →</button></div>
   </div>
 </div></dialog>
+<dialog class="modal busca" id="busca" aria-label="Buscar no site"><div class="sbox">
+  <div class="sfield"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><input id="bCampo" type="search" role="combobox" aria-expanded="false" aria-controls="bLista" aria-autocomplete="list" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="80" enterkeyhint="go" placeholder="O que você procura?" aria-label="O que você procura?"><button id="bFechar" type="button" aria-label="Fechar">×</button></div>
+  <p class="smsg" id="bAviso" role="status"></p>
+  <div class="slist" id="bLista" role="listbox" aria-label="Resultados"></div>
+  <div class="chips" id="bIdeias"><button type="button">combustível</button><button type="button">box</button><button type="button">chuva</button><button type="button">spotter</button><button type="button">celular</button><button type="button">licença</button></div>
+</div></dialog>
 <dialog class="zoom" id="zoom" aria-label="Tela ampliada"><img alt=""><button class="x" type="button" aria-label="Fechar">✕</button></dialog>
 
-<script src="js/site.pt.js?v=d652a4b7"></script>
+<script src="js/site.pt.js?v=ae3c61b7"></script>
 </body>
 </html>

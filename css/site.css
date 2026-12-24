@@ -54,6 +54,10 @@ header{position:sticky;top:0;z-index:30;background:rgba(11,14,19,.92);backdrop-f
 .btn.pri:hover{background:var(--acc2)}
 .btn.sec{border:1px solid var(--line);color:var(--txt);background:rgba(255,255,255,.02)}
 .btn.sec:hover{border-color:var(--acc)}
+/* copiar o e-mail: em muito PC o link de e-mail não abre nada */
+.copy{font:inherit;font-size:13px;font-weight:600;color:var(--txt);background:none;border:1px solid var(--line);border-radius:6px;padding:6px 12px;cursor:pointer}
+.copy:hover,.copy.ok{border-color:var(--acc)}
+.faq .copy{margin:0 0 16px}footer .copy{margin-top:8px}
 .tag{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:1.6px;text-transform:uppercase;color:var(--acc);margin-bottom:12px}
 .tag::before{content:"";width:18px;height:2px;background:var(--acc)}
 h1{font-size:54px;line-height:1.05;font-weight:700;margin-bottom:18px;letter-spacing:-.5px}
@@ -117,6 +121,7 @@ ul.pts b{color:var(--txt)}
 .card.best{border-color:var(--acc)}
 .card.best h3::after{content:attr(data-best);margin-left:10px;font-size:11px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--acc);vertical-align:middle}
 .plans-all{color:var(--mut);font-size:14px;margin-top:16px;text-align:center}
+.soon{text-align:center;max-width:720px;margin:0 auto 26px;font-size:18px;color:var(--soft)}.soon b{color:var(--acc)}
 .testers{margin-top:28px;border-color:var(--acc);background:var(--accbg)}
 .testers p{color:var(--soft)}
 .testers .btns{margin-top:16px}
@@ -216,6 +221,9 @@ details p{color:var(--mut);margin-top:10px;font-size:15px}
 .ver .vh .d{color:var(--mut);font-size:14px}
 .ver ul.pts{margin-top:8px}
 .ver ul.pts li{font-size:15px;margin:6px 0}
+.vlink{margin-left:auto;color:var(--mut);font-size:13px;padding:6px 0}
+.vlink:hover{color:var(--acc)}
+.vlink.ok{color:var(--acc);font-weight:400}
 .vmsg{color:var(--mut);margin-top:20px}
 .vmore{margin-top:26px}
 
@@ -284,6 +292,43 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
 .voice .play{width:40px;height:40px;font-size:11px}
 .voice.on{border-color:var(--acc)}
 
+/* a parte que o link abriu */
+.card:target,.step:target,details:target,.ver.me{border-color:var(--acc)}
+.ver,main .card,.step{scroll-margin-top:14px}
+
+/* busca */
+.sbtn{display:flex;flex:none;align-items:center;gap:8px;background:none;border:0;color:var(--mut);font:600 14px Bahnschrift,"Segoe UI",system-ui,sans-serif;letter-spacing:.3px;text-transform:uppercase;padding:0 0 0 12px;cursor:pointer}
+.sbtn svg,.sfield svg,.mfind svg{width:17px;height:17px;flex:none;fill:none;stroke:var(--acc);stroke-width:2.4;stroke-linecap:round}
+.sbtn:hover{color:var(--txt)}
+.mfind{grid-column:1/-1;display:flex;align-items:center;gap:10px;background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:12px 13px;color:var(--mut);font:400 15px "Segoe UI",sans-serif;text-align:left;cursor:pointer}
+.mfind:hover{border-color:var(--acc)}
+.modal.busca{align-items:flex-start;padding:9vh 20px 20px}
+.sbox{background:var(--bg2);border:1px solid var(--line);border-radius:16px;width:100%;max-width:680px;max-height:82vh;display:flex;flex-direction:column;overflow:hidden}
+.sfield{display:flex;align-items:center;gap:12px;padding:0 6px 0 18px;border-bottom:1px solid var(--line);flex:none}
+.sfield input{flex:1;min-width:0;background:none;border:0;outline:0;color:var(--txt);font:400 18px "Segoe UI",sans-serif;padding:16px 0}
+.sfield input::placeholder{color:var(--mut)}
+.sfield input::-webkit-search-cancel-button{display:none}
+.sfield:focus-within{border-color:var(--acc)}
+.sfield button{width:44px;height:44px;background:none;border:0;color:var(--mut);font-size:26px;cursor:pointer}
+.sfield button:hover{color:var(--txt)}
+.slist{overflow:auto;scrollbar-width:thin;scrollbar-color:#3A4556 transparent;overscroll-behavior:contain}
+.slist a{display:grid;grid-template-columns:1fr auto;gap:2px 12px;padding:11px 18px;border-bottom:1px solid var(--line);scroll-margin:8px}
+.slist a b{font:600 16px/1.3 Bahnschrift,"Segoe UI",sans-serif}
+.slist a span{color:var(--acc);font-size:12px;line-height:21px;white-space:nowrap}
+.slist a small{grid-column:1/-1;color:var(--mut);font-size:13.5px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.slist a:hover,.slist a[aria-selected=true]{background:var(--accbg)}
+.slist a[aria-selected=true]{box-shadow:inset 3px 0 0 var(--acc)}
+.smsg{color:var(--mut);font-size:14px;padding:14px 18px 0}
+.smsg:empty{display:none}
+.sbox .chips{justify-content:flex-start;margin:0;padding:14px 18px 18px}
+.chips[hidden]{display:none}
+
+/* vídeo */
+.film{position:relative;max-width:1060px;margin:36px auto 0;aspect-ratio:16/9;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#000;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.film video{display:block;width:100%;height:100%}
+.film .play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;font-size:28px}
+.film .play:hover{background:var(--acc2)}
+
 /* exemplo: uma corrida com o PitSense (a imagem do momento aberto fica à direita; no celular, embaixo do texto) */
 .story{position:relative;margin-top:44px;--col:40%}
 .st{width:var(--col);border-left:2px solid var(--line);margin-left:6px}
@@ -342,7 +387,7 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
   .flow{grid-template-columns:1fr}.links{padding:18px 0}
   .phone.land{width:320px}
 }
-@media(max-width:560px){.facts{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px}.top{gap:8px}.logo{font-size:18px;letter-spacing:.5px}.top .logo::before{margin-right:.3em}.langs a{min-width:34px}.ask,.dl-top span{display:none}.btn.dl-top{padding:0 12px;font-size:12px;letter-spacing:.5px}}
+@media(max-width:560px){.facts{display:grid;grid-template-columns:1fr 1fr;gap:18px 24px}.top{gap:8px}.logo{font-size:18px;letter-spacing:.5px}.top .logo::before{margin-right:.3em}.langs a{min-width:34px}.ask,.dl-top span,.sbtn span{display:none}.btn.dl-top{padding:0 12px;font-size:12px;letter-spacing:.5px}}
 @media(max-width:374px){.wrap.top{padding-left:16px;padding-right:16px}}
 @media(max-width:345px){.top .dl-top{display:none}}
 @media(max-width:980px){

@@ -24,7 +24,7 @@
 <link rel="alternate" hreflang="en" href="https://eduardofelipevicente.github.io/pitsense/en/privacy/">
 <link rel="alternate" hreflang="es" href="https://eduardofelipevicente.github.io/pitsense/es/privacidad/">
 <link rel="alternate" hreflang="x-default" href="https://eduardofelipevicente.github.io/pitsense/privacidade/">
-<link rel="stylesheet" href="css/site.css?v=d5689aa1">
+<link rel="stylesheet" href="css/site.css?v=c9f8df67">
 </head>
 <body>
 
@@ -36,8 +36,9 @@
     <nav class="langs" aria-label="Idioma"><a href="privacidade/" hreflang="pt-BR" data-lang="pt">PT</a><a href="en/privacy/" hreflang="en" data-lang="en">EN</a><a href="es/privacidad/" hreflang="es" data-lang="es" aria-current="true">ES</a></nav>
     <a class="btn pri dl-top" href="es/descargar/">Descargar<span> y precios</span></a>
   </div>
-  <div class="wrap tabrow" id="tabrow"><nav class="tabs" id="tabs" aria-label="Páginas"><a href="es/">Inicio</a><a href="es/overlays/">Overlays</a><a href="es/ingeniero-virtual/">Ingeniero virtual</a><a href="es/equipo/">Equipo</a><a href="es/estrategia/">Estrategia</a><a href="es/analisis/">Análisis</a><a href="es/celular/">Celular</a></nav><button class="mbtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menú</button></div>
+  <div class="wrap tabrow" id="tabrow"><nav class="tabs" id="tabs" aria-label="Páginas"><a href="es/">Inicio</a><a href="es/overlays/">Overlays</a><a href="es/ingeniero-virtual/">Ingeniero virtual</a><a href="es/equipo/">Equipo</a><a href="es/estrategia/">Estrategia</a><a href="es/analisis/">Análisis</a><a href="es/celular/">Celular</a></nav><button class="sbtn" id="buscaBtn" type="button" aria-label="Buscar en el sitio"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><span>Buscar</span></button><button class="mbtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menú</button></div>
   <div class="mpanel" id="menu"><nav class="wrap" aria-label="Menú completo">
+    <button class="mfind" id="menuBusca" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><span>Buscar una función</span></button>
     <a href="es/">Inicio<small>Qué es PitSense</small></a>
     <a href="es/overlays/">Overlays<small>Ventanas sobre el juego</small></a>
     <a href="es/ingeniero-virtual/">Ingeniero virtual<small>Él habla, tú pilotas</small></a>
@@ -49,6 +50,7 @@
     <a href="es/descargar/#faq">Dudas<small>Preguntas frecuentes</small></a>
     <a href="es/novedades/">Novedades<small>Cada versión, con su fecha</small></a>
     <a href="es/privacidad/" aria-current="page">Privacidad<small>Qué se queda en el PC y qué sale de él</small></a>
+   
   </nav></div>
 </header>
 
@@ -61,17 +63,17 @@
   <section class="alt"><div class="wrap">
     <div class="center">
       <span class="tag">Código del PC</span>
-      <h2>Solo un <em>identificador</em></h2>
+      <h2 id="codigo-del-pc">Solo un <em>identificador</em></h2>
       <p class="lead">El código del PC dice que la licencia o el feedback es de este ordenador, sin decir de quién es. Así se crea.</p>
     </div>
     <div class="steps">
-      <div class="step"><h3>Windows genera un número al azar</h3><p>Al instalarse, Windows crea un número de identificación al azar. No se crea a partir de ti ni de las piezas del PC.</p></div>
-      <div class="step"><h3>PitSense mezcla ese número</h3><p>Pasa por un cálculo de un solo sentido, SHA-256, de la misma familia que protege sitios web y bancos. Es fácil hacerlo hacia delante; no existe un cálculo para volver.</p></div>
-      <div class="step"><h3>Casi todo se descarta</h3><p>Del resultado solo se usa una parte, que se convierte en las 12 letras y números del código. El resto se descarta y el número de Windows nunca sale de tu PC.</p></div>
+      <div id="windows-genera-un-numero-al-azar" class="step"><h3>Windows genera un número al azar</h3><p>Al instalarse, Windows crea un número de identificación al azar. No se crea a partir de ti ni de las piezas del PC.</p></div>
+      <div id="pitsense-mezcla-ese-numero" class="step"><h3>PitSense mezcla ese número</h3><p>Pasa por un cálculo de un solo sentido, SHA-256, de la misma familia que protege sitios web y bancos. Es fácil hacerlo hacia delante; no existe un cálculo para volver.</p></div>
+      <div id="casi-todo-se-descarta" class="step"><h3>Casi todo se descarta</h3><p>Del resultado solo se usa una parte, que se convierte en las 12 letras y números del código. El resto se descarta y el número de Windows nunca sale de tu PC.</p></div>
     </div>
     <div class="grid2">
-      <div class="card"><h3>Por qué nadie puede deshacerlo</h3><p>El código no guarda información suficiente para volver al número original: la parte que falta se descartó, e innumerables números distintos darían el mismo código. Ni siquiera con ingeniería inversa se llegaría a ningún dato de tu PC, porque ninguno está ahí.</p><p>Si se reinstala Windows, se genera otro número y el código cambia.</p></div>
-      <div class="card"><h3>Lo que el código no contiene</h3><ul class="pts">
+      <div id="por-que-nadie-puede-deshacerlo" class="card"><h3>Por qué nadie puede deshacerlo</h3><p>El código no guarda información suficiente para volver al número original: la parte que falta se descartó, e innumerables números distintos darían el mismo código. Ni siquiera con ingeniería inversa se llegaría a ningún dato de tu PC, porque ninguno está ahí.</p><p>Si se reinstala Windows, se genera otro número y el código cambia.</p></div>
+      <div id="lo-que-el-codigo-no-contiene" class="card"><h3>Lo que el código no contiene</h3><ul class="pts">
         <li>Tu dirección de internet (IP) o la de tu red</li>
         <li>Tu ubicación: país, ciudad o cualquier coordenada</li>
         <li>Tu nombre, correo, cuenta de Windows o nombre del PC</li>
@@ -83,29 +85,30 @@
   <section><div class="wrap">
     <div class="center">
       <span class="tag">Internet</span>
-      <h2>Cuándo PitSense <em>usa internet</em></h2>
+      <h2 id="internet">Cuándo PitSense <em>usa internet</em></h2>
     </div>
     <div class="grid3">
-      <div class="card"><h3>Licencia</h3><p>Para comprobar y activar la licencia, envía solo el código del PC. Si pides una licencia, van también el nombre, el contacto y el mensaje que escribas, y la versión de PitSense. La solicitud sale de la nube cuando se responde; la licencia queda en ella, solo con el nombre, el código y la validez.</p></div>
-      <div class="card"><h3>Actualizaciones</h3><p>Busca la versión nueva y descarga los archivos de GitHub. Ningún dato tuyo se envía.</p></div>
-      <div class="card"><h3>Feedback</h3><p>Solo cuando haces clic en Enviar: el texto, el código del PC, la versión, Windows, el circuito y el coche. La lista aparece antes en pantalla. Después, PitSense solo consulta si hay respuesta. Se guarda hasta que lo borres en Ayuda › Feedback › Mis envíos, o hasta 12 meses después de resuelto.</p></div>
-      <div class="card"><h3>Compartir</h3><p>Solo si lo activas: los datos de la carrera van a quien tenga tu código o enlace. Las páginas del pit wall usan las letras de Google Fonts.</p></div>
-      <div class="card"><h3>Discord</h3><p>Solo si pegas el enlace de tu canal: los mensajes van directo a él.</p></div>
-      <div class="card"><h3>¿Y la dirección de internet (IP)?</h3><p>PitSense no recopila tu IP ni tu ubicación. Como en cualquier sitio, el servidor que recibe una conexión ve la dirección de la que viene, porque así entrega internet la respuesta. PitSense no recibe, no guarda y no usa esa dirección.</p></div>
+      <div id="licencia" class="card"><h3>Licencia</h3><p>Para comprobar y activar la licencia, envía solo el código del PC. Si pides una licencia, van también el nombre, el contacto y el mensaje que escribas, y la versión de PitSense. Si marcas que cambiaste de PC, van además el nombre y el código del PC de la licencia anterior. La solicitud sale de la nube cuando la licencia se emite o se rechaza, o después de 90 días sin respuesta tuya; la licencia queda en ella, solo con el nombre, el código y la validez.</p></div>
+      <div id="actualizaciones" class="card"><h3>Actualizaciones</h3><p>Busca la versión nueva y descarga los archivos de GitHub. Ningún dato tuyo se envía.</p></div>
+      <div id="feedback" class="card"><h3>Feedback</h3><p>Solo cuando haces clic en Enviar: el texto, el código del PC, la versión, Windows, el circuito y el coche. La lista aparece antes en pantalla. Después, PitSense solo consulta si hay respuesta. Se guarda hasta que lo borres en Ayuda › Feedback › Mis envíos, o hasta 12 meses después de resuelto.</p></div>
+      <div id="compartir" class="card"><h3>Compartir</h3><p>Solo si lo activas: los datos de la carrera van a quien tenga tu código o enlace. Las páginas del pit wall usan las letras de Google Fonts.</p></div>
+      <div id="discord" class="card"><h3>Discord</h3><p>Solo si pegas el enlace de tu canal: los mensajes van directo a él.</p></div>
+      <div id="y-la-direccion-de-internet-ip" class="card"><h3>¿Y la dirección de internet (IP)?</h3><p>PitSense no recopila tu IP ni tu ubicación. Como en cualquier sitio, el servidor que recibe una conexión ve la dirección de la que viene, porque así entrega internet la respuesta. PitSense no recibe, no guarda y no usa esa dirección.</p></div>
     </div>
+    <!-- Liga junto com a contagem de visitas: "visitas" em installer/site-opcoes.json. -->
   </div></section>
   <!-- O mesmo texto está no app, em AJUSTES › Uso de dados (settings_screen.dart): mudar os dois juntos. -->
   <section class="alt"><div class="wrap">
     <div class="center">
       <span class="tag">Celular</span>
-      <h2>Lo que usa la <em>app de Android</em></h2>
+      <h2 id="celular-2">Lo que usa la <em>app de Android</em></h2>
       <p class="lead">La app habla con el PitSense de tu PC. No pide cuenta ni muestra anuncios.</p>
     </div>
     <div class="grid2">
-      <div class="card"><h3>En el celular</h3><p>Se guardan el emparejamiento (ID, contraseña y dirección del PC) y las opciones de AJUSTES. Con la copia de seguridad de Android activada, pueden ir también a tu cuenta de Google.</p></div>
-      <div class="card"><h3>Al PC</h3><p>Van los toques en los botones, el modelo y el tamaño de pantalla del celular y, si usas el reloj, tus latidos.</p></div>
-      <div class="card"><h3>Internet</h3><p>Si el PC no está en la misma red, la app busca el enlace que dejó en ntfy.sh, protegido con tu contraseña, y se conecta por él. Las páginas del pit wall usan las letras de Google Fonts.</p><p>Hasta dos veces al día, la app descarga del sitio de PitSense, en GitHub, el número de la versión más nueva. Nada tuyo va en la petición, pero GitHub ve la dirección de internet del celular, como en cualquier sitio.</p></div>
-      <div class="card"><h3>Cámara</h3><p>Solo sirve para leer el código QR, y la imagen no sale del celular. El lector es de Google (ML Kit) y le envía datos técnicos de uso, como el modelo del celular, la versión de la app y un identificador de la instalación.</p></div>
+      <div id="en-el-celular" class="card"><h3>En el celular</h3><p>Se guardan el emparejamiento (ID, contraseña y dirección del PC) y las opciones de AJUSTES. Con la copia de seguridad de Android activada, pueden ir también a tu cuenta de Google.</p></div>
+      <div id="al-pc" class="card"><h3>Al PC</h3><p>Van los toques en los botones, el modelo y el tamaño de pantalla del celular y, si usas el reloj, tus latidos.</p></div>
+      <div id="internet-2" class="card"><h3>Internet</h3><p>Si el PC no está en la misma red, la app busca el enlace que dejó en ntfy.sh, protegido con tu contraseña, y se conecta por él. Las páginas del pit wall usan las letras de Google Fonts.</p><p>Hasta dos veces al día, la app descarga del sitio de PitSense, en GitHub, el número de la versión más nueva. Nada tuyo va en la petición, pero GitHub ve la dirección de internet del celular, como en cualquier sitio.</p></div>
+      <div id="camara" class="card"><h3>Cámara</h3><p>Solo sirve para leer el código QR, y la imagen no sale del celular. El lector es de Google (ML Kit) y le envía datos técnicos de uso, como el modelo del celular, la versión de la app y un identificador de la instalación.</p></div>
     </div>
   </div></section>
   <section id="direitos"><div class="wrap">
@@ -115,10 +118,10 @@
       <p class="lead">Eduardo Felipe Vicente hace PitSense, responde por los datos que envías y te atiende en el correo de abajo.</p>
     </div>
     <div class="grid2">
-      <div class="card"><h3>Dónde queda</h3><p>La licencia y el feedback quedan en una base de datos de Google, en São Paulo. El nombre, el contacto y el mensaje de la solicitud de licencia quedan también en el PC de quien hace PitSense. El enlace de acceso por internet pasa por ntfy.sh, cerrado con tu contraseña, y desaparece de allí en 12 horas. Los nombres que marcas como rival, amigo o atención se quedan solo en tu PC, sin fecha ni pista, y los borras cuando quieras.</p></div>
-      <div class="card"><h3>Por cuánto tiempo</h3><p>La licencia se guarda hasta que pidas borrarla. La solicitud ya respondida, hasta 1 año. El feedback, hasta que lo borres en Ayuda › Feedback › Mis envíos o hasta 12 meses después de resuelto.</p></div>
-      <div class="card"><h3>Qué puedes pedir</h3><p>Ver, recibir una copia, corregir o borrar tus datos (LGPD, la ley brasileña de datos, art. 18). Borrar la licencia hace que el PC necesite otra.</p></div>
-      <div class="card"><h3>Cómo pedirlo</h3><p>Envía un correo a <a href="mailto:vicente.eduardofelipe@outlook.com">vicente.eduardofelipe@outlook.com</a> con el código del PC, que está en la app en Configuración › Acerca de › Uso de datos.</p></div>
+      <div id="donde-queda" class="card"><h3>Dónde queda</h3><p>La licencia y el feedback quedan en una base de datos de Google, en São Paulo. El nombre, el contacto y el mensaje de la solicitud de licencia quedan también en el PC de quien hace PitSense. El enlace de acceso por internet pasa por ntfy.sh, cerrado con tu contraseña, y desaparece de allí en 12 horas. Los nombres que marcas como rival, amigo o atención se quedan solo en tu PC, sin fecha ni pista, y los borras cuando quieras.</p></div>
+      <div id="por-cuanto-tiempo" class="card"><h3>Por cuánto tiempo</h3><p>La licencia se guarda hasta que pidas borrarla. La solicitud ya respondida, hasta 1 año. El feedback, hasta que lo borres en Ayuda › Feedback › Mis envíos o hasta 12 meses después de resuelto.</p></div>
+      <div id="que-puedes-pedir" class="card"><h3>Qué puedes pedir</h3><p>Ver, recibir una copia, corregir o borrar tus datos (LGPD, la ley brasileña de datos, art. 18). Borrar la licencia hace que el PC necesite otra.</p></div>
+      <div id="como-pedirlo" class="card"><h3>Cómo pedirlo</h3><p>Envía un correo a <a href="mailto:vicente.eduardofelipe@outlook.com">vicente.eduardofelipe@outlook.com</a> con el código del PC, que está en la app en Configuración › Acerca de › Uso de datos.</p></div>
     </div>
   </div></section>
 </main>
@@ -126,10 +129,10 @@
 <div class="wrap" style="padding:44px 28px 70px" id="nextWrap"><a class="next" href="es/"><div><span>A continuación</span><h3>Inicio <small>— Qué es PitSense</small></h3></div><div class="arr">→</div></a></div>
 
 <footer><div class="wrap">
-  <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">El ingeniero de carrera completo para ACC.</p></div>
+  <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">El ingeniero de carrera completo para ACC.</p><p style="margin-top:10px">Programa independiente, sin relación con Kunos Simulazioni ni con Assetto Corsa Competizione.</p></div>
   <div><h4>En la carrera</h4><a href="es/overlays/">Overlays</a><a href="es/ingeniero-virtual/">Ingeniero virtual</a><a href="es/equipo/#real">Ingeniero real</a><a href="es/equipo/#pitwall">Pit wall</a><a href="es/celular/">Celular</a></div>
   <div><h4>Antes y después</h4><a href="es/estrategia/">Estrategia</a><a href="es/analisis/">Análisis</a><a href="es/analisis/#historico">Historial</a><a href="es/#mais">Y más</a></div>
-  <div><h4>Empezar</h4><a href="es/descargar/">Descargar</a><a href="es/descargar/#precos">Precios y licencia</a><a href="es/descargar/#faq">Dudas</a><a href="es/novedades/">Novedades</a><a href="es/privacidad/">Privacidad</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contacto</a></div>
+  <div><h4>Empezar</h4><a href="es/descargar/">Descargar</a><a href="es/descargar/#precos">Precios y licencia</a><a href="es/descargar/#faq">Dudas</a><a href="es/novedades/">Novedades</a><a href="es/privacidad/">Privacidad</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contacto</a><button class="copy" type="button" data-copy="vicente.eduardofelipe@outlook.com">Copiar correo</button></div>
 </div></footer>
 
 <dialog class="modal" id="modal" aria-labelledby="mName"><div class="box">
@@ -143,8 +146,14 @@
     <div class="nav2"><button id="mPrev" type="button">← Anterior</button><button id="mNext" type="button">Siguiente →</button></div>
   </div>
 </div></dialog>
+<dialog class="modal busca" id="busca" aria-label="Buscar en el sitio"><div class="sbox">
+  <div class="sfield"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><input id="bCampo" type="search" role="combobox" aria-expanded="false" aria-controls="bLista" aria-autocomplete="list" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="80" enterkeyhint="go" placeholder="¿Qué buscas?" aria-label="¿Qué buscas?"><button id="bFechar" type="button" aria-label="Cerrar">×</button></div>
+  <p class="smsg" id="bAviso" role="status"></p>
+  <div class="slist" id="bLista" role="listbox" aria-label="Resultados"></div>
+  <div class="chips" id="bIdeias"><button type="button">combustible</button><button type="button">box</button><button type="button">lluvia</button><button type="button">spotter</button><button type="button">celular</button><button type="button">licencia</button></div>
+</div></dialog>
 <dialog class="zoom" id="zoom" aria-label="Pantalla ampliada"><img alt=""><button class="x" type="button" aria-label="Cerrar">✕</button></dialog>
 
-<script src="js/site.es.js?v=0e5dcfc1"></script>
+<script src="js/site.es.js?v=73478eff"></script>
 </body>
 </html>

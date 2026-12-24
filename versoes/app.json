@@ -1,20 +1,23 @@
 {
- "v": "0.8.9",
+ "v": "0.9.0",
  "n": {
   "pt": [
-   "O nome agora é PIT WALL em todo lugar, igual no PC e no site.",
-   "Os caminhos do PC que aparecem na ajuda seguem o menu novo do PitSense 0.28.0.",
-   "Privacidade: diz quem responde pelos dados e por quanto tempo cada coisa fica guardada."
+   "Avisos de box: quando a equipe chama para o box ou manda um plano, o celular vibra e mostra uma faixa grande no DASHBOARD e nos BOTÕES em tela cheia. Vem ligado; desligue em AJUSTES.",
+   "Bloco ÚLTIMA FALA: leia o que o engenheiro acabou de dizer. Precisa do PC 0.39.0; coloque o bloco na tela pelo PC.",
+   "VER DEMONSTRAÇÃO: na tela de parear, veja o DASHBOARD e os BOTÕES com uma volta inventada, sem PC.",
+   "REPETIR agora diz quando o PC está sem voz."
   ],
   "en": [
-   "The name is now PIT WALL everywhere, the same on the PC and on the site.",
-   "The PC paths shown in the help follow the new menu of PitSense 0.28.0.",
-   "Privacy: says who is responsible for the data and how long each item is kept."
+   "Pit alerts: when your team calls you to the pits or sends a plan, the phone vibrates and shows a large strip on the full-screen DASHBOARD and BUTTONS. On by default; turn it off in SETTINGS.",
+   "LAST MESSAGE block: read what the engineer just said. Needs PC 0.39.0; add the block to a screen from the PC.",
+   "SEE THE DEMO: on the pairing screen, see the DASHBOARD and the BUTTONS with a made-up lap, without a PC.",
+   "REPEAT now tells you when the PC has no voice."
   ],
   "es": [
-   "El nombre ahora es PIT WALL en todas partes, igual en el PC y en el sitio.",
-   "Las rutas del PC que aparecen en la ayuda siguen el menú nuevo de PitSense 0.28.0.",
-   "Privacidad: dice quién responde por los datos y cuánto tiempo se guarda cada cosa."
+   "Avisos de box: cuando el equipo te llama a boxes o envía un plan, el celular vibra y muestra una franja grande en el DASHBOARD y en los BOTONES en pantalla completa. Viene activado; desactívalo en AJUSTES.",
+   "Bloque ÚLTIMO MENSAJE: lee lo que acaba de decir el ingeniero. Necesita el PC 0.39.0; pon el bloque en la pantalla desde el PC.",
+   "VER DEMOSTRACIÓN: en la pantalla de vincular, mira el DASHBOARD y los BOTONES con una vuelta inventada, sin PC.",
+   "REPETIR ahora dice cuándo el PC no tiene voz."
   ]
  }
 }

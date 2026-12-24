@@ -2,6 +2,14 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.39.0",
+   "d": "2026-12-24",
+   "n": [
+    "CELULAR: bloco novo ÚLTIMA FALA para as telas do celular, com o que o engenheiro acabou de dizer e a que horas. Precisa do app Android 0.9.0.",
+    "LICENÇA: trocou de PC ou reinstalou o Windows? Marque \"Já tenho licença\" no pedido e escreva o nome usado na antiga. A nova sai com a mesma validade."
+   ]
+  },
+  {
    "v": "0.38.0",
    "d": "2026-12-24",
    "n": [
@@ -1312,6 +1320,16 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.9.0",
+   "d": "2026-12-24",
+   "n": [
+    "Avisos de box: quando a equipe chama para o box ou manda um plano, o celular vibra e mostra uma faixa grande no DASHBOARD e nos BOTÕES em tela cheia. Vem ligado; desligue em AJUSTES.",
+    "Bloco ÚLTIMA FALA: leia o que o engenheiro acabou de dizer. Precisa do PC 0.39.0; coloque o bloco na tela pelo PC.",
+    "VER DEMONSTRAÇÃO: na tela de parear, veja o DASHBOARD e os BOTÕES com uma volta inventada, sem PC.",
+    "REPETIR agora diz quando o PC está sem voz."
+   ]
+  },
   {
    "v": "0.8.9",
    "d": "2026-12-24",

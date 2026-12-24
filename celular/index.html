@@ -25,7 +25,7 @@
 <link rel="alternate" hreflang="es" href="https://eduardofelipevicente.github.io/pitsense/es/celular/">
 <link rel="alternate" hreflang="x-default" href="https://eduardofelipevicente.github.io/pitsense/celular/">
 <link rel="preload" as="image" href="img/w/celular-tela.webp" imagesrcset="img/w/celular-tela-m.webp 800w, img/w/celular-tela-g.webp 1280w, img/w/celular-tela.webp 2160w" imagesizes="(max-width:980px) 92vw, 620px" fetchpriority="high">
-<link rel="stylesheet" href="css/site.css?v=d5689aa1">
+<link rel="stylesheet" href="css/site.css?v=c9f8df67">
 </head>
 <body>
 
@@ -37,8 +37,9 @@
     <nav class="langs" aria-label="Idioma"><a href="celular/" hreflang="pt-BR" data-lang="pt" aria-current="true">PT</a><a href="en/phone/" hreflang="en" data-lang="en">EN</a><a href="es/celular/" hreflang="es" data-lang="es">ES</a></nav>
     <a class="btn pri dl-top" href="baixar/">Baixar<span> e preços</span></a>
   </div>
-  <div class="wrap tabrow" id="tabrow"><nav class="tabs" id="tabs" aria-label="Páginas"><a href="./">Início</a><a href="overlays/">Overlays</a><a href="engenheiro-virtual/">Engenheiro virtual</a><a href="equipe/">Equipe</a><a href="estrategia/">Estratégia</a><a href="analise/">Análise</a><a href="celular/" aria-current="page">Celular</a></nav><button class="mbtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button></div>
+  <div class="wrap tabrow" id="tabrow"><nav class="tabs" id="tabs" aria-label="Páginas"><a href="./">Início</a><a href="overlays/">Overlays</a><a href="engenheiro-virtual/">Engenheiro virtual</a><a href="equipe/">Equipe</a><a href="estrategia/">Estratégia</a><a href="analise/">Análise</a><a href="celular/" aria-current="page">Celular</a></nav><button class="sbtn" id="buscaBtn" type="button" aria-label="Buscar no site"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><span>Buscar</span></button><button class="mbtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button></div>
   <div class="mpanel" id="menu"><nav class="wrap" aria-label="Menu completo">
+    <button class="mfind" id="menuBusca" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><span>Buscar uma função</span></button>
     <a href="./">Início<small>O que é o PitSense</small></a>
     <a href="overlays/">Overlays<small>Janelas por cima do jogo</small></a>
     <a href="engenheiro-virtual/">Engenheiro virtual<small>Ele fala, você pilota</small></a>
@@ -50,6 +51,7 @@
     <a href="baixar/#faq">Dúvidas<small>Perguntas frequentes</small></a>
     <a href="novidades/">Novidades<small>Cada versão, com a data</small></a>
     <a href="privacidade/">Privacidade<small>O que fica no PC e o que sai dele</small></a>
+   
   </nav></div>
 </header>
 
@@ -64,7 +66,7 @@
   </div></div>
   <section class="alt"><div class="wrap center">
     <span class="tag">Box pelo celular</span>
-    <h2>Toque no celular. <em>O MFD se acerta sozinho.</em></h2>
+    <h2 id="box-pelo-celular">Toque no celular. <em>O MFD se acerta sozinho.</em></h2>
     <p class="lead">Escolha combustível, pneus e composto. O PitSense aperta as teclas do MFD, a tela de box do ACC, e o engenheiro confirma no rádio.</p>
     <div class="devices">
       <div><div class="phone"><div class="shot bare" data-r="0.452"><div class="bar"><i></i><i></i><i></i></div><img alt="Aba BOTÕES: o MFD, a sugestão do engenheiro e os painéis" data-img="celular-mfd" decoding="async" loading="lazy" width="768" height="1698" src="img/w/celular-mfd.webp"></div></div><div class="dlabel">O MFD e os painéis</div></div>
@@ -73,7 +75,7 @@
   </div></section>
   <section><div class="wrap center">
     <span class="tag">App Android e relógio</span>
-    <h2>Painel, pit wall <em>e batimentos</em></h2>
+    <h2 id="app-android-e-relogio">Painel, pit wall <em>e batimentos</em></h2>
     <div class="devices side">
       <div><div class="phone"><div class="shot bare" data-r="0.452"><div class="bar"><i></i><i></i><i></i></div><img alt="Aba PIT WALL: a corrida em números" data-img="celular-painel" decoding="async" loading="lazy" width="768" height="1698" src="img/w/celular-painel.webp"></div></div><div class="dlabel">Corrida em números</div></div>
       <div><div class="phone land"><div class="shot bare" data-r="2.216"><div class="bar"><i></i><i></i><i></i></div><img alt="Dashboard (marcha, delta, combustível)" data-img="celular-dash" decoding="async" loading="lazy" width="1629" height="735" sizes="auto, (max-width:980px) 92vw, 620px" srcset="img/w/celular-dash-m.webp 800w, img/w/celular-dash-g.webp 1280w, img/w/celular-dash.webp 1629w" src="img/w/celular-dash.webp"></div></div><div class="dlabel">Dashboard</div></div>
@@ -81,21 +83,23 @@
       <div><div class="phone land"><div class="shot bare" data-r="2.222"><div class="bar"><i></i><i></i><i></i></div><img alt="Pit wall no celular" data-img="celular-pitwall" decoding="async" loading="lazy" width="1600" height="720" sizes="auto, (max-width:980px) 92vw, 620px" srcset="img/w/celular-pitwall-m.webp 800w, img/w/celular-pitwall.webp 1600w" src="img/w/celular-pitwall.webp"></div></div><div class="dlabel">Pit wall</div></div>
       <div><div class="watch"><div class="shot bare" data-r="0.867"><div class="bar"><i></i><i></i><i></i></div><img alt="Batimentos no relógio" data-img="relogio" decoding="async" loading="lazy" width="780" height="900" src="img/w/relogio.webp"></div></div><div class="dlabel">Relógio (Zepp)</div></div>
     </div>
-    <div class="grid4" style="text-align:left">
-      <div class="card"><h3>Painéis do seu jeito</h3><p>Monte no PC as telas do celular com as informações que quiser, e deslize o dedo para passar de uma para a outra.</p></div>
-      <div class="card"><h3>O PC no celular</h3><p>FPS, placa de vídeo, processador e memória no dashboard, para acompanhar o computador sem cobrir o jogo.</p></div>
-      <div class="card"><h3>Teclas e macros</h3><p>Botões para luzes, limpador e as funções do PitSense, com aperto longo onde precisa. Abra direto no painel escolhido, ou faça o app já começar nos botões.</p></div>
-      <div class="card"><h3>Batimentos do piloto</h3><p>O relógio manda os batimentos para o overlay, o pit wall e o resumo de cada stint.</p></div>
+    <div class="grid3" style="text-align:left">
+      <div id="avisos-de-box" class="card"><h3>Avisos de box</h3><p>A equipe chamou para o box ou mandou um plano: o celular vibra e mostra uma faixa grande no dashboard ou nos botões em tela cheia. Dá para desligar em AJUSTES.</p></div>
+      <div id="a-ultima-fala-do-engenheiro" class="card"><h3>A última fala do engenheiro</h3><p>Um bloco para o dashboard do celular com o que ele acabou de dizer e a que horas. Quem não ouviu, lê.</p></div>
+      <div id="paineis-do-seu-jeito" class="card"><h3>Painéis do seu jeito</h3><p>Monte no PC as telas do celular com as informações que quiser, e deslize o dedo para passar de uma para a outra.</p></div>
+      <div id="o-pc-no-celular" class="card"><h3>O PC no celular</h3><p>FPS, placa de vídeo, processador e memória no dashboard, para acompanhar o computador sem cobrir o jogo.</p></div>
+      <div id="teclas-e-macros" class="card"><h3>Teclas e macros</h3><p>Botões para luzes, limpador e as funções do PitSense, com aperto longo onde precisa. Abra direto no painel escolhido, ou faça o app já começar nos botões.</p></div>
+      <div id="batimentos-do-piloto" class="card"><h3>Batimentos do piloto</h3><p>O relógio manda os batimentos para o overlay, o pit wall e o resumo de cada stint.</p></div>
     </div>
   </div></section>
 
   <section class="alt"><div class="wrap center">
     <span class="tag">Parear</span>
-    <h2>Do convite ao painel <em>em três passos</em></h2>
+    <h2 id="parear">Do convite ao painel <em>em três passos</em></h2>
     <div class="steps" style="text-align:left">
-      <div class="step"><h3>Peça o app</h3><p>O app Android ainda está em teste e vai por convite. Quando sai versão nova, ele mesmo avisa. Peça o seu pelo <a href="mailto:vicente.eduardofelipe@outlook.com?subject=Quero%20o%20app%20Android%20do%20PitSense" style="color:var(--acc)">contato</a>.</p></div>
-      <div class="step"><h3>Mostre o QR code</h3><p>No PC, abra CELULAR e clique em CONECTAR CELULAR.</p></div>
-      <div class="step"><h3>Aponte a câmera</h3><p>No celular, toque em ESCANEAR QR CODE. Os dois precisam estar no mesmo Wi-Fi, e o celular usa a licença do PC.</p></div>
+      <div id="peca-o-app" class="step"><h3>Peça o app</h3><p>O app Android ainda está em teste e vai por convite. Quando sai versão nova, ele mesmo avisa. Peça o seu pelo <a href="mailto:vicente.eduardofelipe@outlook.com?subject=Quero%20o%20app%20Android%20do%20PitSense" style="color:var(--acc)">contato</a>. Com o app instalado, VER DEMONSTRAÇÃO mostra as telas antes mesmo de parear.</p></div>
+      <div id="mostre-o-qr-code" class="step"><h3>Mostre o QR code</h3><p>No PC, abra CELULAR e clique em CONECTAR CELULAR.</p></div>
+      <div id="aponte-a-camera" class="step"><h3>Aponte a câmera</h3><p>No celular, toque em ESCANEAR QR CODE. Os dois precisam estar no mesmo Wi-Fi, e o celular usa a licença do PC.</p></div>
     </div>
     <p class="labnote">Tem iPhone? O pit wall abre no navegador dele, com o link ou o código do piloto.</p>
   </div></section>
@@ -104,10 +108,10 @@
 <div class="wrap" style="padding:44px 28px 70px" id="nextWrap"><a class="next" href="baixar/"><div><span>A seguir</span><h3>Baixar e preços <small>— 14 dias grátis e licença</small></h3></div><div class="arr">→</div></a></div>
 
 <footer><div class="wrap">
-  <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">O engenheiro de corrida completo para o ACC.</p></div>
+  <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">O engenheiro de corrida completo para o ACC.</p><p style="margin-top:10px">Programa independente, sem ligação com a Kunos Simulazioni ou com o Assetto Corsa Competizione.</p></div>
   <div><h4>Na corrida</h4><a href="overlays/">Overlays</a><a href="engenheiro-virtual/">Engenheiro virtual</a><a href="equipe/#real">Engenheiro real</a><a href="equipe/#pitwall">Pit wall</a><a href="celular/">Celular</a></div>
   <div><h4>Antes e depois</h4><a href="estrategia/">Estratégia</a><a href="analise/">Análise</a><a href="analise/#historico">Histórico</a><a href="./#mais">E mais</a></div>
-  <div><h4>Começar</h4><a href="baixar/">Baixar</a><a href="baixar/#precos">Preços e licença</a><a href="baixar/#faq">Dúvidas</a><a href="novidades/">Novidades</a><a href="privacidade/">Privacidade</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contato</a></div>
+  <div><h4>Começar</h4><a href="baixar/">Baixar</a><a href="baixar/#precos">Preços e licença</a><a href="baixar/#faq">Dúvidas</a><a href="novidades/">Novidades</a><a href="privacidade/">Privacidade</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contato</a><button class="copy" type="button" data-copy="vicente.eduardofelipe@outlook.com">Copiar e-mail</button></div>
 </div></footer>
 
 <dialog class="modal" id="modal" aria-labelledby="mName"><div class="box">
@@ -121,8 +125,14 @@
     <div class="nav2"><button id="mPrev" type="button">← Anterior</button><button id="mNext" type="button">Próximo →</button></div>
   </div>
 </div></dialog>
+<dialog class="modal busca" id="busca" aria-label="Buscar no site"><div class="sbox">
+  <div class="sfield"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><input id="bCampo" type="search" role="combobox" aria-expanded="false" aria-controls="bLista" aria-autocomplete="list" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="80" enterkeyhint="go" placeholder="O que você procura?" aria-label="O que você procura?"><button id="bFechar" type="button" aria-label="Fechar">×</button></div>
+  <p class="smsg" id="bAviso" role="status"></p>
+  <div class="slist" id="bLista" role="listbox" aria-label="Resultados"></div>
+  <div class="chips" id="bIdeias"><button type="button">combustível</button><button type="button">box</button><button type="button">chuva</button><button type="button">spotter</button><button type="button">celular</button><button type="button">licença</button></div>
+</div></dialog>
 <dialog class="zoom" id="zoom" aria-label="Tela ampliada"><img alt=""><button class="x" type="button" aria-label="Fechar">✕</button></dialog>
 
-<script src="js/site.pt.js?v=d652a4b7"></script>
+<script src="js/site.pt.js?v=ae3c61b7"></script>
 </body>
 </html>

@@ -25,7 +25,7 @@
 <link rel="alternate" hreflang="es" href="https://eduardofelipevicente.github.io/pitsense/es/descargar/">
 <link rel="alternate" hreflang="x-default" href="https://eduardofelipevicente.github.io/pitsense/baixar/">
 <link rel="preload" as="image" href="img/w/baixar-licenca.webp" imagesrcset="img/w/baixar-licenca-m.webp 800w, img/w/baixar-licenca.webp 1120w" imagesizes="(max-width:980px) 92vw, 620px" fetchpriority="high">
-<link rel="stylesheet" href="css/site.css?v=d5689aa1">
+<link rel="stylesheet" href="css/site.css?v=c9f8df67">
 </head>
 <body>
 
@@ -37,8 +37,9 @@
     <nav class="langs" aria-label="Idioma"><a href="baixar/" hreflang="pt-BR" data-lang="pt" aria-current="true">PT</a><a href="en/download/" hreflang="en" data-lang="en">EN</a><a href="es/descargar/" hreflang="es" data-lang="es">ES</a></nav>
     <a class="btn pri dl-top" href="baixar/">Baixar<span> e preços</span></a>
   </div>
-  <div class="wrap tabrow" id="tabrow"><nav class="tabs" id="tabs" aria-label="Páginas"><a href="./">Início</a><a href="overlays/">Overlays</a><a href="engenheiro-virtual/">Engenheiro virtual</a><a href="equipe/">Equipe</a><a href="estrategia/">Estratégia</a><a href="analise/">Análise</a><a href="celular/">Celular</a></nav><button class="mbtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button></div>
+  <div class="wrap tabrow" id="tabrow"><nav class="tabs" id="tabs" aria-label="Páginas"><a href="./">Início</a><a href="overlays/">Overlays</a><a href="engenheiro-virtual/">Engenheiro virtual</a><a href="equipe/">Equipe</a><a href="estrategia/">Estratégia</a><a href="analise/">Análise</a><a href="celular/">Celular</a></nav><button class="sbtn" id="buscaBtn" type="button" aria-label="Buscar no site"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><span>Buscar</span></button><button class="mbtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button></div>
   <div class="mpanel" id="menu"><nav class="wrap" aria-label="Menu completo">
+    <button class="mfind" id="menuBusca" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><span>Buscar uma função</span></button>
     <a href="./">Início<small>O que é o PitSense</small></a>
     <a href="overlays/">Overlays<small>Janelas por cima do jogo</small></a>
     <a href="engenheiro-virtual/">Engenheiro virtual<small>Ele fala, você pilota</small></a>
@@ -50,6 +51,7 @@
     <a href="baixar/#faq">Dúvidas<small>Perguntas frequentes</small></a>
     <a href="novidades/">Novidades<small>Cada versão, com a data</small></a>
     <a href="privacidade/">Privacidade<small>O que fica no PC e o que sai dele</small></a>
+   
   </nav></div>
 </header>
 
@@ -75,21 +77,22 @@
     <div class="shot" data-r="0.960"><div class="bar"><i></i><i></i><i></i></div><img alt="Tela de pedido de licença" data-img="baixar-licenca" decoding="async" fetchpriority="high" width="1120" height="1167" sizes="(max-width:980px) 92vw, 620px" srcset="img/w/baixar-licenca-m.webp 800w, img/w/baixar-licenca.webp 1120w" src="img/w/baixar-licenca.webp"></div>
   </div></div>
   <section class="alt" id="precos"><div class="wrap">
+    <p class="soon"><b>Vendas em breve.</b> Hoje a licença é de testador, de graça.</p>
     <div class="grid4">
-      <div class="card"><h3>Teste de 14 dias</h3><div class="price">Grátis</div><ul class="pts"><li>Todas as funções liberadas</li><li>Os 14 dias contam a partir da primeira sessão no ACC</li><li>Sem cadastro</li></ul></div>
-      <div class="card"><h3>Mensal</h3><div class="price">R$ 14,99</div><p>por mês</p></div>
-      <div class="card"><h3>Trimestral</h3><div class="price">R$ 34,99</div><p>a cada 3 meses, cerca de R$ 11,66 por mês</p></div>
-      <div class="card best"><h3 data-best="Mais vantajoso">Anual</h3><div class="price">R$ 99,99</div><p>por ano, cerca de R$ 8,33 por mês</p></div>
+      <div id="teste-de-14-dias" class="card"><h3>Teste de 14 dias</h3><div class="price">Grátis</div><ul class="pts"><li>Todas as funções liberadas</li><li>Os 14 dias contam a partir da primeira sessão no ACC</li><li>Sem cadastro</li></ul></div>
+      <div id="mensal" class="card"><h3>Mensal</h3><div class="price">R$ 14,99</div><p>por mês</p></div>
+      <div id="trimestral" class="card"><h3>Trimestral</h3><div class="price">R$ 34,99</div><p>a cada 3 meses, cerca de R$ 11,66 por mês</p></div>
+      <div id="anual" class="card best"><h3 data-best="Mais vantajoso">Anual</h3><div class="price">R$ 99,99</div><p>por ano, cerca de R$ 8,33 por mês</p></div>
     </div>
     <p class="plans-all">Em todos os planos: uma licença por PC, todas as funções, pedido e ativação pela nuvem, atualizações incluídas.</p>
     <div class="grid2">
-      <div class="card"><h3>O que você precisa</h3><ul class="pts">
+      <div id="o-que-voce-precisa" class="card"><h3>O que você precisa</h3><ul class="pts">
         <li><b>Windows 10 ou 11</b> e o Assetto Corsa Competizione no PC</li>
         <li><b>ACC em janela sem bordas</b>, para os overlays aparecerem por cima do jogo</li>
         <li><b>Internet</b> para baixar (uns 110 MB, mais uns 60 MB da voz) e para a licença</li>
         <li><b>Se quiser:</b> celular Android, relógio Zepp, Stream Deck ou outro PC para o engenheiro</li>
       </ul></div>
-      <div class="card"><h3>Depois de instalar</h3><ul class="pts">
+      <div id="depois-de-instalar" class="card"><h3>Depois de instalar</h3><ul class="pts">
         <li><b>Faça o tour:</b> ele mostra cada parte do app na primeira vez</li>
         <li><b>Siga os primeiros passos</b> no PREPARAR: overlays, engenheiro, gravação, celular e a janela do ACC</li>
         <li><b>Use a demonstração</b> para montar os overlays sem abrir o jogo</li>
@@ -100,41 +103,43 @@
       <h3>Estamos recrutando testadores</h3>
       <p>Neste momento, quem ajudar com feedback ganha a licença de graça. Use o PitSense nas suas corridas e conte o que funcionou, o que deu problema e o que falta.</p>
       <p>Contato: <b>vicente.eduardofelipe@outlook.com</b>, o mesmo que aparece em Feedback no app.</p>
-      <div class="btns"><a class="btn pri" href="mailto:vicente.eduardofelipe@outlook.com?subject=Quero%20ser%20testador%20do%20PitSense">Quero ser testador</a></div>
+      <div class="btns" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center"><a class="btn pri" href="mailto:vicente.eduardofelipe@outlook.com?subject=Quero%20ser%20testador%20do%20PitSense">Quero ser testador</a><button class="copy" type="button" data-copy="vicente.eduardofelipe@outlook.com">Copiar e-mail</button></div>
     </div>
   </div></section>
   <section><div class="wrap center">
     <span class="tag">Dúvidas</span>
-    <h2>Perguntas <em>frequentes</em></h2>
+    <h2 id="duvidas">Perguntas <em>frequentes</em></h2>
     <div class="faq" id="faq">
       <h3>Antes de instalar</h3>
-      <details><summary>O PitSense funciona com outros jogos ou em console?</summary><p>Não. Ele é feito só para o Assetto Corsa Competizione no PC, para ser completo nesse jogo.</p></details>
-      <details><summary>Funciona com o primeiro Assetto Corsa ou com o Assetto Corsa EVO?</summary><p>Não. Os nomes são parecidos, mas são jogos diferentes, e o PitSense lê só os dados do Assetto Corsa Competizione.</p></details>
-      <details><summary>Funciona em VR?</summary><p>Em parte. Os overlays não aparecem dentro dos óculos. O resto continua valendo: o engenheiro por voz, o pit wall, o celular, a gravação e a análise.</p></details>
-      <details><summary>Posso usar em corrida online e em ligas?</summary><p>Sim. O PitSense lê os dados que o jogo oferece para outros programas e, quando você pede, aperta por você as teclas da tela de box. Ele não muda nada no carro. Algumas ligas têm regra própria sobre programas de apoio: confira a da sua.</p></details>
-      <details><summary>Preciso de internet para usar?</summary><p>Só para baixar, ativar a licença, atualizar e compartilhar com quem está em outra casa. Na pista, overlays, engenheiro, gravação e análise funcionam no seu PC.</p></details>
-      <details><summary>Já uso outro spotter ou outros overlays. Vale trocar?</summary><p>O PitSense faz o básico de um spotter e de um conjunto de overlays, e junta o que costuma ficar em programas separados: pit wall para a equipe, box pelo celular, plano de endurance e análise, com voz em português. Ele não funciona em outros jogos nem mostra overlays em VR. Dá para instalar e comparar nos 14 dias grátis. Só não deixe dois engenheiros falando ao mesmo tempo.</p></details>
-      <details><summary>O Windows avisou sobre o instalador. É normal?</summary><p>Sim. O instalador ainda não tem assinatura digital, e por isso o Windows pode mostrar o aviso “O Windows protegeu o computador”. Se você baixou por este site, clique em Mais informações e depois em Executar assim mesmo. No alto desta página há o passo a passo.</p></details>
-      <details><summary>O PitSense mexe no jogo?</summary><p>Não mexe no carro nem nos arquivos do jogo. Ele lê os dados que o próprio ACC oferece para outros programas. Só duas configurações do ACC podem mudar, sempre com um clique seu: a que libera a classificação e as teclas do carro. Antes da primeira mudança, o PitSense guarda uma cópia.</p></details>
-      <details><summary>Ele pesa no PC?</summary><p>Dá para conferir no próprio app: Meu PC › Desempenho mostra, em gráfico, quanto o PitSense usa de memória, processador, disco e rede.</p></details>
-      <details><summary>Preciso de internet para o engenheiro virtual falar?</summary><p>Não. As vozes rodam no seu PC: a internet só é usada para baixar cada voz uma vez.</p></details>
+      <details id="o-pitsense-funciona-com-outros-jogos-ou-em"><summary>O PitSense funciona com outros jogos ou em console?</summary><p>Não. Ele é feito só para o Assetto Corsa Competizione no PC, para ser completo nesse jogo.</p></details>
+      <details id="funciona-com-o-primeiro-assetto-corsa-ou-com-o"><summary>Funciona com o primeiro Assetto Corsa ou com o Assetto Corsa EVO?</summary><p>Não. Os nomes são parecidos, mas são jogos diferentes, e o PitSense lê só os dados do Assetto Corsa Competizione.</p></details>
+      <details id="funciona-em-vr"><summary>Funciona em VR?</summary><p>Em parte. Os overlays não aparecem dentro dos óculos. O resto continua valendo: o engenheiro por voz, o pit wall, o celular, a gravação e a análise.</p></details>
+      <details id="posso-usar-em-corrida-online-e-em-ligas"><summary>Posso usar em corrida online e em ligas?</summary><p>Sim. O PitSense lê os dados que o jogo oferece para outros programas e, quando você pede, aperta por você as teclas da tela de box. Ele não muda nada no carro. Algumas ligas têm regra própria sobre programas de apoio: confira a da sua.</p></details>
+      <details id="preciso-de-internet-para-usar"><summary>Preciso de internet para usar?</summary><p>Só para baixar, ativar a licença, atualizar e compartilhar com quem está em outra casa. Na pista, overlays, engenheiro, gravação e análise funcionam no seu PC.</p></details>
+      <details id="ja-uso-outro-spotter-ou-outros-overlays-vale"><summary>Já uso outro spotter ou outros overlays. Vale trocar?</summary><p>O PitSense faz o básico de um spotter e de um conjunto de overlays, e junta o que costuma ficar em programas separados: pit wall para a equipe, box pelo celular, plano de endurance e análise, com voz em português. Ele não funciona em outros jogos nem mostra overlays em VR. Dá para instalar e comparar nos 14 dias grátis. Só não deixe dois engenheiros falando ao mesmo tempo.</p></details>
+      <details id="o-windows-avisou-sobre-o-instalador-e-normal"><summary>O Windows avisou sobre o instalador. É normal?</summary><p>Sim. O instalador ainda não tem assinatura digital, e por isso o Windows pode mostrar o aviso “O Windows protegeu o computador”. Se você baixou por este site, clique em Mais informações e depois em Executar assim mesmo. No alto desta página há o passo a passo.</p></details>
+      <details id="o-pitsense-mexe-no-jogo"><summary>O PitSense mexe no jogo?</summary><p>Não mexe no carro nem nos arquivos do jogo. Ele lê os dados que o próprio ACC oferece para outros programas. Só duas configurações do ACC podem mudar, sempre com um clique seu: a que libera a classificação e as teclas do carro. Antes da primeira mudança, o PitSense guarda uma cópia.</p></details>
+      <details id="ele-pesa-no-pc"><summary>Ele pesa no PC?</summary><p>Dá para conferir no próprio app: Meu PC › Desempenho mostra, em gráfico, quanto o PitSense usa de memória, processador, disco e rede.</p></details>
+      <details id="preciso-de-internet-para-o-engenheiro-virtual"><summary>Preciso de internet para o engenheiro virtual falar?</summary><p>Não. As vozes rodam no seu PC: a internet só é usada para baixar cada voz uma vez.</p></details>
       <h3>Na pista</h3>
-      <details><summary>Os overlays não aparecem por cima do jogo. O que faço?</summary><p>No ACC, use janela sem bordas. Em tela cheia exclusiva, o Windows não mostra outra janela por cima do jogo.</p></details>
-      <details><summary>Funciona com triple screen e 4K?</summary><p>Sim. Há layouts prontos para 1 tela Full HD, 3 telas e 4K.</p></details>
-      <details><summary>Como o PitSense acerta o MFD sozinho?</summary><p>O MFD é a tela de box do ACC. O PitSense usa as mesmas teclas que você usaria e confere o resultado nos dados do jogo.</p></details>
-      <details><summary>Funciona com Stream Deck?</summary><p>Sim. Em Celular › Botões › Stream Deck, o PitSense instala um plugin para o Stream Deck da Elgato. Cada tecla faz uma ação dos botões do celular, como box, macros e mensagens do rádio.</p></details>
-      <details><summary>Dá para testar sem abrir o ACC?</summary><p>Sim. O modo demonstração simula uma corrida, e uma captura do ACC toca de novo uma sessão gravada como se o jogo estivesse ao vivo.</p></details>
+      <details id="os-overlays-nao-aparecem-por-cima-do-jogo-o-que"><summary>Os overlays não aparecem por cima do jogo. O que faço?</summary><p>No ACC, use janela sem bordas. Em tela cheia exclusiva, o Windows não mostra outra janela por cima do jogo.</p></details>
+      <details id="funciona-com-triple-screen-e-4k"><summary>Funciona com triple screen e 4K?</summary><p>Sim. Há layouts prontos para 1 tela Full HD, 3 telas e 4K.</p></details>
+      <details id="como-o-pitsense-acerta-o-mfd-sozinho"><summary>Como o PitSense acerta o MFD sozinho?</summary><p>O MFD é a tela de box do ACC. O PitSense usa as mesmas teclas que você usaria e confere o resultado nos dados do jogo.</p></details>
+      <details id="funciona-com-stream-deck"><summary>Funciona com Stream Deck?</summary><p>Sim. Em Celular › Botões › Stream Deck, o PitSense instala um plugin para o Stream Deck da Elgato. Cada tecla faz uma ação dos botões do celular, como box, macros e mensagens do rádio.</p></details>
+      <details id="da-para-testar-sem-abrir-o-acc"><summary>Dá para testar sem abrir o ACC?</summary><p>Sim. O modo demonstração simula uma corrida, e uma captura do ACC toca de novo uma sessão gravada como se o jogo estivesse ao vivo.</p></details>
       <h3>Equipe e celular</h3>
-      <details><summary>O engenheiro real precisa instalar o PitSense?</summary><p>Não. Ele pode entrar pelo navegador com o link ou o código que você mandar. Com o PitSense instalado, ele usa os próprios perfis do pit wall.</p></details>
-      <details><summary>Funciona com o engenheiro em outra casa?</summary><p>Sim. O compartilhamento pela internet não precisa de configuração no roteador.</p></details>
-      <details><summary>Como consigo o app de celular?</summary><p>O app Android ainda está em teste e vai por convite. Escreva para vicente.eduardofelipe@outlook.com e diga o e-mail da conta Google do celular.</p></details>
-      <details><summary>E no iPhone?</summary><p>O app é só para Android. No iPhone, o pit wall abre no navegador, com o link ou o código do piloto.</p></details>
+      <details id="o-engenheiro-real-precisa-instalar-o-pitsense"><summary>O engenheiro real precisa instalar o PitSense?</summary><p>Não. Ele pode entrar pelo navegador com o link ou o código que você mandar. Com o PitSense instalado, ele usa os próprios perfis do pit wall.</p></details>
+      <details id="funciona-com-o-engenheiro-em-outra-casa"><summary>Funciona com o engenheiro em outra casa?</summary><p>Sim. O compartilhamento pela internet não precisa de configuração no roteador.</p></details>
+      <details id="como-consigo-o-app-de-celular"><summary>Como consigo o app de celular?</summary><p>O app Android ainda está em teste e vai por convite. Escreva para vicente.eduardofelipe@outlook.com e diga o e-mail da conta Google do celular.</p><button class="copy" type="button" data-copy="vicente.eduardofelipe@outlook.com">Copiar e-mail</button></details>
+      <details id="e-no-iphone"><summary>E no iPhone?</summary><p>O app é só para Android. No iPhone, o pit wall abre no navegador, com o link ou o código do piloto.</p></details>
       <h3>Licença e ajuda</h3>
-      <details><summary>Quanto tempo dura o teste?</summary><p>14 dias, com tudo liberado, num PC que nunca teve licença. A contagem começa na primeira sessão no ACC, e não na instalação: dá para instalar, montar os overlays e configurar o engenheiro antes. O app avisa quando faltam 3 dias.</p></details>
-      <details><summary>Como ganho a licença de graça?</summary><p>Estamos recrutando testadores: quem ajudar com feedback ganha a licença. Escreva para vicente.eduardofelipe@outlook.com, o mesmo contato que aparece em Feedback no app.</p></details>
-      <details><summary>Posso usar em mais de um PC?</summary><p>Cada licença vale para um PC. Peça outra pelo app para o segundo PC.</p></details>
-      <details><summary>E se uma versão nova der problema?</summary><p>Em Configurações › Atualização você volta à versão anterior com um clique. As suas configurações ficam guardadas. Se o PitSense fechar sozinho, ele avisa quando abrir de novo e mostra como mandar o diário.</p></details>
-      <details><summary>Como mando um erro ou uma ideia?</summary><p>Pelo próprio app, em Ajuda › Feedback. Escolha o tipo, escreva e envie. Em Meus envios você vê se foi aceito, realizado ou descartado, com o motivo, e um aviso aparece quando chega a resposta.</p></details>
+      <details id="quanto-tempo-dura-o-teste"><summary>Quanto tempo dura o teste?</summary><p>14 dias, com tudo liberado, num PC que nunca teve licença. A contagem começa na primeira sessão no ACC, e não na instalação: dá para instalar, montar os overlays e configurar o engenheiro antes. O app avisa quando faltam 3 dias.</p></details>
+      <details id="como-ganho-a-licenca-de-graca"><summary>Como ganho a licença de graça?</summary><p>Estamos recrutando testadores: quem ajudar com feedback ganha a licença. Escreva para vicente.eduardofelipe@outlook.com, o mesmo contato que aparece em Feedback no app.</p><button class="copy" type="button" data-copy="vicente.eduardofelipe@outlook.com">Copiar e-mail</button></details>
+      <details id="ja-da-para-comprar"><summary>Já dá para comprar?</summary><p>Ainda não: as vendas começam em breve. Hoje a licença é de testador, de graça.</p></details>
+      <details id="posso-usar-em-mais-de-um-pc"><summary>Posso usar em mais de um PC?</summary><p>Cada licença vale para um PC. Peça outra pelo app para o segundo PC.</p></details>
+      <details id="troquei-de-pc-ou-reinstalei-o-windows-e-a-licenca"><summary>Troquei de PC ou reinstalei o Windows. E a licença?</summary><p>No PC novo, peça a licença pelo app, marque “Já tenho licença: troquei de PC ou reinstalei o Windows” e escreva o nome usado na antiga. A nova sai com a mesma validade, e a do PC antigo deixa de valer.</p></details>
+      <details id="e-se-uma-versao-nova-der-problema"><summary>E se uma versão nova der problema?</summary><p>Em Configurações › Atualização você volta à versão anterior com um clique. As suas configurações ficam guardadas. Se o PitSense fechar sozinho, ele avisa quando abrir de novo e mostra como mandar o diário.</p></details>
+      <details id="como-mando-um-erro-ou-uma-ideia"><summary>Como mando um erro ou uma ideia?</summary><p>Pelo próprio app, em Ajuda › Feedback. Escolha o tipo, escreva e envie. Em Meus envios você vê se foi aceito, realizado ou descartado, com o motivo, e um aviso aparece quando chega a resposta.</p></details>
     </div>
   </div></section>
 </main>
@@ -142,10 +147,10 @@
 <div class="wrap" style="padding:44px 28px 70px" id="nextWrap"><a class="next" href="novidades/"><div><span>A seguir</span><h3>Novidades <small>— Cada versão, com a data</small></h3></div><div class="arr">→</div></a></div>
 
 <footer><div class="wrap">
-  <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">O engenheiro de corrida completo para o ACC.</p></div>
+  <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">O engenheiro de corrida completo para o ACC.</p><p style="margin-top:10px">Programa independente, sem ligação com a Kunos Simulazioni ou com o Assetto Corsa Competizione.</p></div>
   <div><h4>Na corrida</h4><a href="overlays/">Overlays</a><a href="engenheiro-virtual/">Engenheiro virtual</a><a href="equipe/#real">Engenheiro real</a><a href="equipe/#pitwall">Pit wall</a><a href="celular/">Celular</a></div>
   <div><h4>Antes e depois</h4><a href="estrategia/">Estratégia</a><a href="analise/">Análise</a><a href="analise/#historico">Histórico</a><a href="./#mais">E mais</a></div>
-  <div><h4>Começar</h4><a href="baixar/">Baixar</a><a href="baixar/#precos">Preços e licença</a><a href="baixar/#faq">Dúvidas</a><a href="novidades/">Novidades</a><a href="privacidade/">Privacidade</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contato</a></div>
+  <div><h4>Começar</h4><a href="baixar/">Baixar</a><a href="baixar/#precos">Preços e licença</a><a href="baixar/#faq">Dúvidas</a><a href="novidades/">Novidades</a><a href="privacidade/">Privacidade</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contato</a><button class="copy" type="button" data-copy="vicente.eduardofelipe@outlook.com">Copiar e-mail</button></div>
 </div></footer>
 
 <dialog class="modal" id="modal" aria-labelledby="mName"><div class="box">
@@ -159,8 +164,14 @@
     <div class="nav2"><button id="mPrev" type="button">← Anterior</button><button id="mNext" type="button">Próximo →</button></div>
   </div>
 </div></dialog>
+<dialog class="modal busca" id="busca" aria-label="Buscar no site"><div class="sbox">
+  <div class="sfield"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><input id="bCampo" type="search" role="combobox" aria-expanded="false" aria-controls="bLista" aria-autocomplete="list" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="80" enterkeyhint="go" placeholder="O que você procura?" aria-label="O que você procura?"><button id="bFechar" type="button" aria-label="Fechar">×</button></div>
+  <p class="smsg" id="bAviso" role="status"></p>
+  <div class="slist" id="bLista" role="listbox" aria-label="Resultados"></div>
+  <div class="chips" id="bIdeias"><button type="button">combustível</button><button type="button">box</button><button type="button">chuva</button><button type="button">spotter</button><button type="button">celular</button><button type="button">licença</button></div>
+</div></dialog>
 <dialog class="zoom" id="zoom" aria-label="Tela ampliada"><img alt=""><button class="x" type="button" aria-label="Fechar">✕</button></dialog>
 
-<script src="js/site.pt.js?v=d652a4b7"></script>
+<script src="js/site.pt.js?v=ae3c61b7"></script>
 </body>
 </html>

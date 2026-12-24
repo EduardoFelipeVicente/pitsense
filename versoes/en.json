@@ -2,6 +2,14 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.39.0",
+   "d": "2026-12-24",
+   "n": [
+    "PHONE: new LAST MESSAGE block for the phone screens, with what the engineer just said and at what time. Needs Android app 0.9.0.",
+    "LICENSE: changed PCs or reinstalled Windows? Tick \"I already have a license\" in the request and enter the name used on the old one. The new one keeps the same expiry date."
+   ]
+  },
+  {
    "v": "0.38.0",
    "d": "2026-12-24",
    "n": [
@@ -1312,6 +1320,16 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.9.0",
+   "d": "2026-12-24",
+   "n": [
+    "Pit alerts: when your team calls you to the pits or sends a plan, the phone vibrates and shows a large strip on the full-screen DASHBOARD and BUTTONS. On by default; turn it off in SETTINGS.",
+    "LAST MESSAGE block: read what the engineer just said. Needs PC 0.39.0; add the block to a screen from the PC.",
+    "SEE THE DEMO: on the pairing screen, see the DASHBOARD and the BUTTONS with a made-up lap, without a PC.",
+    "REPEAT now tells you when the PC has no voice."
+   ]
+  },
   {
    "v": "0.8.9",
    "d": "2026-12-24",
