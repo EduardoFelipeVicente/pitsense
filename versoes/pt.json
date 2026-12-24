@@ -2,6 +2,19 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.30.0",
+   "d": "2026-12-24",
+   "n": [
+    "CLASSIFICAÇÃO e RELATIVOS ganharam duas colunas: voltas desde a última parada e tempo da última passagem no box de cada carro. Vêm desligadas: ligue nas opções do overlay.",
+    "Tendência da disputa: quanto a diferença para o carro da frente e o de trás muda a cada volta, nos painéis e no overlay SETORES (opção para ligar). No SETORES aparece também em quantas voltas alcança.",
+    "ASSISTENTE DE BOX: metros até a sua vaga, depois de parar nela uma vez, e cronômetro da parada, com quanto falta.",
+    "Perda no box: o PitSense mede o tempo dos outros carros quando eles param. A previsão de onde você volta já vale antes da sua primeira parada.",
+    "Economia: o pit wall e o engenheiro dizem quantos litros por volta gastar para ganhar mais uma volta.",
+    "PIT WALL: o card BATALHA mostra há quantas voltas cada rival parou, e os eventos mostram quanto tempo cada um ficou no box.",
+    "Ritmo dos rivais: as voltas com passagem no box não entram mais na conta."
+   ]
+  },
+  {
    "v": "0.29.2",
    "d": "2026-12-24",
    "n": [

@@ -2,6 +2,19 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.30.0",
+   "d": "2026-12-24",
+   "n": [
+    "STANDINGS and RELATIVE have two new columns: laps since the last stop and time of the last pit visit of each car. They come switched off: turn them on in the overlay options.",
+    "Battle trend: how much the gap to the car ahead and behind changes each lap, on the dashboards and in the SECTORS overlay (optional). SECTORS also shows how many laps it takes to catch.",
+    "PIT ASSISTANT: metres to your pit box, after you have stopped in it once, and a stop timer with the time left.",
+    "Pit loss: PitSense times the other cars when they stop. The forecast of where you rejoin works even before your first stop.",
+    "Saving: the pit wall and the engineer tell you how many litres per lap to use to gain one more lap.",
+    "PIT WALL: the BATTLE card shows how many laps ago each rival stopped, and the events show how long each one stayed in the pits.",
+    "Rivals pace: laps with a pit visit no longer count."
+   ]
+  },
+  {
    "v": "0.29.2",
    "d": "2026-12-24",
    "n": [

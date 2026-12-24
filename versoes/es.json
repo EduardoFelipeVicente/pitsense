@@ -2,6 +2,19 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.30.0",
+   "d": "2026-12-24",
+   "n": [
+    "CLASIFICACIÓN y RELATIVOS tienen dos columnas nuevas: vueltas desde la última parada y tiempo del último paso por boxes de cada coche. Vienen apagadas: actívalas en las opciones del overlay.",
+    "Tendencia de la pelea: cuánto cambia por vuelta la diferencia con el coche de delante y el de detrás, en los paneles y en el overlay SECTORES (opcional). En SECTORES se ve también en cuántas vueltas alcanza.",
+    "ASISTENTE DE BOXES: metros hasta tu plaza, después de parar en ella una vez, y cronómetro de la parada, con lo que falta.",
+    "Pérdida en boxes: PitSense mide el tiempo de los demás coches cuando paran. La previsión de dónde vuelves ya sirve antes de tu primera parada.",
+    "Ahorro: el pit wall y el ingeniero dicen cuántos litros por vuelta gastar para ganar una vuelta más.",
+    "PIT WALL: la tarjeta BATALLA muestra hace cuántas vueltas paró cada rival, y los eventos muestran cuánto tiempo estuvo cada uno en boxes.",
+    "Ritmo de los rivales: las vueltas con paso por boxes ya no cuentan."
+   ]
+  },
+  {
    "v": "0.29.2",
    "d": "2026-12-24",
    "n": [
