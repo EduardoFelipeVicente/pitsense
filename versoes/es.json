@@ -2,6 +2,16 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.42.0",
+   "d": "2026-12-24",
+   "n": [
+    "Conexión directa entre los PC, en PIT WALL Y EQUIPO: la voz y los datos rápidos van de un PC al otro, con menos retraso por internet.",
+    "Viene desactivada: actívala en los dos PC, en las páginas de enviar y de recibir.",
+    "Cada lado ve la dirección de internet (IP) del otro. Actívala solo con quien confías.",
+    "Si no se abre o se cae, todo sigue por el enlace de internet, por sí solo."
+   ]
+  },
+  {
    "v": "0.41.0",
    "d": "2026-12-24",
    "n": [
@@ -1336,6 +1346,13 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.10.1",
+   "d": "2026-12-24",
+   "n": [
+    "Cuando el celular no encuentra el PC, la app dice dónde ver el motivo: en el PC, en AYUDA › PROBLEMAS › Entrada por la red (PC 0.41 o más nuevo)."
+   ]
+  },
   {
    "v": "0.10.0",
    "d": "2026-12-24",

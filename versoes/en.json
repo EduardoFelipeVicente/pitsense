@@ -2,6 +2,16 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.42.0",
+   "d": "2026-12-24",
+   "n": [
+    "Direct link between the PCs, in PIT WALL AND TEAM: voice and fast data go from one PC to the other, with less delay over the internet.",
+    "It comes turned off: turn it on in both PCs, in the send and receive pages.",
+    "Each side sees the other's internet address (IP). Turn it on only with people you trust.",
+    "If it does not open or drops, everything keeps going through the internet link, by itself."
+   ]
+  },
+  {
    "v": "0.41.0",
    "d": "2026-12-24",
    "n": [
@@ -1336,6 +1346,13 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.10.1",
+   "d": "2026-12-24",
+   "n": [
+    "When the phone cannot find the PC, the app tells you where to see why: on the PC, in HELP › PROBLEMS › Incoming connections (PC 0.41 or newer)."
+   ]
+  },
   {
    "v": "0.10.0",
    "d": "2026-12-24",

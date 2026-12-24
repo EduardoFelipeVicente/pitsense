@@ -1,23 +1,14 @@
 {
- "v": "0.10.0",
+ "v": "0.10.1",
  "n": {
   "pt": [
-   "Rádio de voz no app: toque no microfone, no alto da tela, e segure FALAR.",
-   "Funciona para o engenheiro (com o código da sessão) e para o piloto (com o celular pareado).",
-   "O microfone só abre enquanto você segura, e um aviso vermelho mostra que ele está aberto.",
-   "No celular do piloto, precisa do PitSense do PC 0.40 ou mais novo."
+   "Quando o celular não acha o PC, o app diz onde ver o motivo: no PC, em AJUDA › PROBLEMAS › Entrada pela rede (PC 0.41 ou mais novo)."
   ],
   "en": [
-   "Voice radio in the app: tap the microphone at the top of the screen and hold TALK.",
-   "Works for the engineer (with the session code) and for the driver (with the paired phone).",
-   "The microphone is only open while you hold, and a red notice shows that it is on.",
-   "The driver's phone needs PitSense 0.40 or newer on the PC."
+   "When the phone cannot find the PC, the app tells you where to see why: on the PC, in HELP › PROBLEMS › Incoming connections (PC 0.41 or newer)."
   ],
   "es": [
-   "Radio de voz en la app: toca el micrófono, arriba en la pantalla, y mantén HABLAR.",
-   "Sirve para el ingeniero (con el código de la sesión) y para el piloto (con el celular emparejado).",
-   "El micrófono solo se abre mientras mantienes, y un aviso rojo muestra que está abierto.",
-   "El celular del piloto necesita PitSense 0.40 o más nuevo en el PC."
+   "Cuando el celular no encuentra el PC, la app dice dónde ver el motivo: en el PC, en AYUDA › PROBLEMAS › Entrada por la red (PC 0.41 o más nuevo)."
   ]
  }
 }
