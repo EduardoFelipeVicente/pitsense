@@ -1157,6 +1157,19 @@
  ],
  "cel": [
   {
+   "v": "0.8.8",
+   "d": "2026-12-24",
+   "n": [
+    "BUTTONS in full screen: a finger that slips over the buttons no longer changes the panel. Now you change it on the bottom edge, by swiping or tapping the dots, which are bigger. The old way is still available in SETTINGS.",
+    "Slipping your finger inside the same button counts as a tap.",
+    "Holding a + or − button repeats 4 times per second until you let go.",
+    "HOLD buttons: the button fills up while your finger is on it, and vibrates when it counts.",
+    "Stronger vibration: short on a tap, double on an error and long on a flag. SETTINGS has three strengths and a TEST button.",
+    "Lighter DASHBOARD: only the block whose number changed is redrawn.",
+    "Much smaller download."
+   ]
+  },
+  {
    "v": "0.8.7",
    "d": "2026-12-24",
    "n": [

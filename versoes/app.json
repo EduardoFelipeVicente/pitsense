@@ -1,29 +1,32 @@
 {
- "v": "0.8.7",
+ "v": "0.8.8",
  "n": {
   "pt": [
-   "PAREAR DE NOVO: agora com as mesmas opções da primeira vez (PC na rede, QR code e código digitado). O PC atual só é trocado quando o novo responder.",
-   "PITWALL: o toque na aba responde na hora. Com um perfil escolhido no PC, o app pode abrir direto na tela cheia, e ao sair fica o botão ABRIR PITWALL.",
-   "PITWALL em tela cheia usa a largura toda: o X fica ao lado da câmera ou some depois de 3 segundos. Um toque traz de volta.",
-   "Ao voltar para o app, a ligação com o PC é refeita na hora. Com o app fora da tela, ele para de receber dados e poupa bateria.",
-   "PC não encontrado: a mensagem diz o que conferir, em três passos, com o botão TENTAR AGORA. O app tenta de novo assim que a rede do celular muda.",
-   "A tela pode apagar depois de 10 minutos sem jogo e sem toque, e em AJUSTES segue o tempo do Android."
+   "BOTÕES em tela cheia: o dedo que escorrega em cima dos botões não troca mais de painel. Agora se troca na borda de baixo, deslizando ou tocando nos pontos, que ficaram maiores. Dá para voltar ao jeito antigo em AJUSTES.",
+   "Escorregar o dedo dentro do mesmo botão conta como toque.",
+   "Segurar um botão de + ou − repete 4 vezes por segundo, até soltar.",
+   "Botões de SEGURE: o botão vai enchendo enquanto o dedo está nele, e vibra quando valeu.",
+   "Vibração mais forte: curta no toque, dupla no erro e longa na bandeira. Em AJUSTES há três forças e o botão TESTAR.",
+   "DASHBOARD mais leve: só é refeito o bloco cujo número mudou.",
+   "App bem menor para baixar."
   ],
   "en": [
-   "PAIR AGAIN: now with the same options as the first time (PC on the network, QR code and typed code). The current PC is only replaced when the new one answers.",
-   "PITWALL: the tab responds at once. With a profile chosen on the PC, the app can open straight to full screen, and when you leave it the OPEN PITWALL button stays there.",
-   "PITWALL in full screen uses the whole width: the X sits next to the camera or hides after 3 seconds. A touch brings it back.",
-   "When you come back to the app, the link to the PC is restored at once. While the app is off the screen, it stops receiving data and saves battery.",
-   "PC not found: the message says what to check, in three steps, with the TRY NOW button. The app tries again as soon as the phone's network changes.",
-   "The screen can turn off after 10 minutes with no game and no touch, and SETTINGS follows the Android timeout."
+   "BUTTONS in full screen: a finger that slips over the buttons no longer changes the panel. Now you change it on the bottom edge, by swiping or tapping the dots, which are bigger. The old way is still available in SETTINGS.",
+   "Slipping your finger inside the same button counts as a tap.",
+   "Holding a + or − button repeats 4 times per second until you let go.",
+   "HOLD buttons: the button fills up while your finger is on it, and vibrates when it counts.",
+   "Stronger vibration: short on a tap, double on an error and long on a flag. SETTINGS has three strengths and a TEST button.",
+   "Lighter DASHBOARD: only the block whose number changed is redrawn.",
+   "Much smaller download."
   ],
   "es": [
-   "EMPAREJAR DE NUEVO: ahora con las mismas opciones de la primera vez (PC en la red, código QR y código escrito). El PC actual solo se cambia cuando el nuevo responda.",
-   "PITWALL: la pestaña responde al instante. Con un perfil elegido en el PC, la app puede abrir directo en pantalla completa, y al salir queda el botón ABRIR PITWALL.",
-   "PITWALL en pantalla completa usa todo el ancho: la X queda junto a la cámara o se oculta después de 3 segundos. Un toque la trae de vuelta.",
-   "Al volver a la app, la conexión con el PC se rehace al instante. Con la app fuera de la pantalla, deja de recibir datos y ahorra batería.",
-   "PC no encontrado: el mensaje dice qué comprobar, en tres pasos, con el botón INTENTAR AHORA. La app vuelve a intentarlo en cuanto cambia la red del celular.",
-   "La pantalla puede apagarse tras 10 minutos sin juego y sin toques, y en AJUSTES sigue el tiempo de Android."
+   "BOTONES en pantalla completa: el dedo que resbala sobre los botones ya no cambia de panel. Ahora se cambia en el borde de abajo, deslizando o tocando los puntos, que son más grandes. La forma anterior sigue disponible en AJUSTES.",
+   "Resbalar el dedo dentro del mismo botón cuenta como toque.",
+   "Mantener pulsado un botón de + o − repite 4 veces por segundo hasta soltarlo.",
+   "Botones con MANTÉN: el botón se va llenando mientras el dedo está encima, y vibra cuando ya vale.",
+   "Vibración más fuerte: corta al tocar, doble en el error y larga en la bandera. En AJUSTES hay tres fuerzas y el botón PROBAR.",
+   "DASHBOARD más ligero: solo se rehace el bloque cuyo número cambió.",
+   "App mucho más pequeña para descargar."
   ]
  }
 }

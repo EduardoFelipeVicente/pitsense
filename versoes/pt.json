@@ -1157,6 +1157,19 @@
  ],
  "cel": [
   {
+   "v": "0.8.8",
+   "d": "2026-12-24",
+   "n": [
+    "BOTÕES em tela cheia: o dedo que escorrega em cima dos botões não troca mais de painel. Agora se troca na borda de baixo, deslizando ou tocando nos pontos, que ficaram maiores. Dá para voltar ao jeito antigo em AJUSTES.",
+    "Escorregar o dedo dentro do mesmo botão conta como toque.",
+    "Segurar um botão de + ou − repete 4 vezes por segundo, até soltar.",
+    "Botões de SEGURE: o botão vai enchendo enquanto o dedo está nele, e vibra quando valeu.",
+    "Vibração mais forte: curta no toque, dupla no erro e longa na bandeira. Em AJUSTES há três forças e o botão TESTAR.",
+    "DASHBOARD mais leve: só é refeito o bloco cujo número mudou.",
+    "App bem menor para baixar."
+   ]
+  },
+  {
    "v": "0.8.7",
    "d": "2026-12-24",
    "n": [

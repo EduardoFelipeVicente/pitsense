@@ -1157,6 +1157,19 @@
  ],
  "cel": [
   {
+   "v": "0.8.8",
+   "d": "2026-12-24",
+   "n": [
+    "BOTONES en pantalla completa: el dedo que resbala sobre los botones ya no cambia de panel. Ahora se cambia en el borde de abajo, deslizando o tocando los puntos, que son más grandes. La forma anterior sigue disponible en AJUSTES.",
+    "Resbalar el dedo dentro del mismo botón cuenta como toque.",
+    "Mantener pulsado un botón de + o − repite 4 veces por segundo hasta soltarlo.",
+    "Botones con MANTÉN: el botón se va llenando mientras el dedo está encima, y vibra cuando ya vale.",
+    "Vibración más fuerte: corta al tocar, doble en el error y larga en la bandera. En AJUSTES hay tres fuerzas y el botón PROBAR.",
+    "DASHBOARD más ligero: solo se rehace el bloque cuyo número cambió.",
+    "App mucho más pequeña para descargar."
+   ]
+  },
+  {
    "v": "0.8.7",
    "d": "2026-12-24",
    "n": [
