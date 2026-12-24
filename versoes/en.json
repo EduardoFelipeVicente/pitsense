@@ -2,6 +2,20 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.34.0",
+   "d": "2026-12-24",
+   "n": [
+    "OVERLAYS: each overlay remembers its place and size for each set of screens. Turning a monitor or the TV on or off no longer moves anything.",
+    "OVERLAYS: when you switch layouts with unsaved changes, PitSense asks whether to save them first.",
+    "OVERLAYS: new DAMAGE panel, with the car seen from above, the damaged parts in color and the repair time. Off by default, and it only shows when there is something to repair.",
+    "RELATIVE: in practice and qualifying you can see who is on an out lap, on a flying lap, on an invalid lap or in the pits. Off by default.",
+    "DELTA: it can also compare with your last lap, and the color can show whether you are gaining or losing right now.",
+    "MARKED DRIVERS: mark drivers you know as rival, friend or caution in OVERLAYS › OVERALL LOOK. The symbol shows in RELATIVE and STANDINGS when you turn on the Driver mark column. The names stay only on your PC.",
+    "OVERLAYS: a notice when ACC is in full screen, because overlays may not show.",
+    "ENGINEER: new HOW IS THE CAR? command to put on a button. It says what is damaged, how long the repair takes and whether it is worth it."
+   ]
+  },
+  {
    "v": "0.33.0",
    "d": "2026-12-24",
    "n": [

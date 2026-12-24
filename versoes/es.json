@@ -2,6 +2,20 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.34.0",
+   "d": "2026-12-24",
+   "n": [
+    "OVERLAYS: cada overlay guarda su lugar y su tamaño para cada conjunto de pantallas. Encender o apagar un monitor o la TV ya no mueve nada.",
+    "OVERLAYS: al cambiar de layout con cambios sin guardar, PitSense pregunta si los guarda antes de cambiar.",
+    "OVERLAYS: panel nuevo DAÑOS, con el coche visto desde arriba, las partes golpeadas en color y el tiempo de reparación. Viene desactivado y solo aparece cuando hay algo que reparar.",
+    "RELATIVOS: en práctica y clasificación puedes ver quién sale de boxes, quién está en vuelta rápida, con la vuelta anulada o en boxes. Viene desactivado.",
+    "DELTA: compara también con tu última vuelta, y el color puede mostrar si estás ganando o perdiendo ahora.",
+    "PILOTOS MARCADOS: marca a quienes conoces como rival, amigo o atención en OVERLAYS › APARIENCIA GENERAL. El símbolo aparece en RELATIVOS y CLASIFICACIÓN cuando activas la columna Marca del piloto. Los nombres se quedan solo en tu PC.",
+    "OVERLAYS: aviso cuando ACC está en pantalla completa, porque los overlays pueden no aparecer.",
+    "INGENIERO: comando nuevo ¿CÓMO ESTÁ EL COCHE?, para poner en un botón. Dice qué está golpeado, cuánto tarda la reparación y si compensa."
+   ]
+  },
+  {
    "v": "0.33.0",
    "d": "2026-12-24",
    "n": [
