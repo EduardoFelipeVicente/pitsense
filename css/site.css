@@ -113,6 +113,7 @@ ul.pts b{color:var(--txt)}
 .card p{color:var(--mut);font-size:15px;margin-top:6px}
 .card .shot{aspect-ratio:16/10;margin-bottom:16px;box-shadow:none}
 .card .shot.fit img{padding:8px}
+.wide{margin-top:40px}.wide .shot{aspect-ratio:16/3}#pistaList{margin-top:20px}#pistaList .shot{aspect-ratio:16/9}
 .card.link{cursor:pointer}
 .card.link:hover{border-color:var(--acc);transform:translateY(-2px)}
 .card .num{font-size:40px;font-weight:700;color:var(--acc);line-height:1;margin-bottom:6px}
@@ -436,6 +437,7 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
   .swipe{display:flex;align-items:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin-left:-28px;margin-right:-28px;padding:0 28px 12px;scrollbar-width:none}
   .swipe::-webkit-scrollbar{display:none}
   .swipe>.card{flex:0 0 84%;scroll-snap-align:center}
+  .wide{overflow-x:auto;margin-left:-28px;margin-right:-28px;padding:0 28px;scrollbar-width:none}.wide::-webkit-scrollbar{display:none}.wide .shot{width:960px;box-shadow:none}
   .chips button,.filters button{padding:0 14px;min-height:40px;font-size:13px}
   .stage{aspect-ratio:4/3}
   .rights{table-layout:fixed;font-size:13px}
