@@ -2,6 +2,14 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.41.0",
+   "d": "2026-12-24",
+   "n": [
+    "Incoming connections: HELP › PROBLEMS reads Windows Firewall and tells you what to allow when your phone cannot find the PC.",
+    "Delay of each screen: in the pit wall sharing page you see whether the data arrives up to date, slightly behind or late. On the pit wall, click LIVE."
+   ]
+  },
+  {
    "v": "0.40.0",
    "d": "2026-12-24",
    "n": [
@@ -1328,6 +1336,16 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.10.0",
+   "d": "2026-12-24",
+   "n": [
+    "Voice radio in the app: tap the microphone at the top of the screen and hold TALK.",
+    "Works for the engineer (with the session code) and for the driver (with the paired phone).",
+    "The microphone is only open while you hold, and a red notice shows that it is on.",
+    "The driver's phone needs PitSense 0.40 or newer on the PC."
+   ]
+  },
   {
    "v": "0.9.0",
    "d": "2026-12-24",

@@ -2,6 +2,14 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.41.0",
+   "d": "2026-12-24",
+   "n": [
+    "Entrada pela rede: AJUDA › PROBLEMAS lê o Firewall do Windows e diz o que falta liberar quando o celular não acha o PC.",
+    "Demora de cada tela: em PIT WALL E EQUIPE › ENVIAR você vê se os dados chegam em dia, um pouco atrás ou atrasados. No pit wall, clique em AO VIVO."
+   ]
+  },
+  {
    "v": "0.40.0",
    "d": "2026-12-24",
    "n": [
@@ -1328,6 +1336,16 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.10.0",
+   "d": "2026-12-24",
+   "n": [
+    "Rádio de voz no app: toque no microfone, no alto da tela, e segure FALAR.",
+    "Funciona para o engenheiro (com o código da sessão) e para o piloto (com o celular pareado).",
+    "O microfone só abre enquanto você segura, e um aviso vermelho mostra que ele está aberto.",
+    "No celular do piloto, precisa do PitSense do PC 0.40 ou mais novo."
+   ]
+  },
   {
    "v": "0.9.0",
    "d": "2026-12-24",

@@ -1,23 +1,23 @@
 {
- "v": "0.9.0",
+ "v": "0.10.0",
  "n": {
   "pt": [
-   "Avisos de box: quando a equipe chama para o box ou manda um plano, o celular vibra e mostra uma faixa grande no DASHBOARD e nos BOTÕES em tela cheia. Vem ligado; desligue em AJUSTES.",
-   "Bloco ÚLTIMA FALA: leia o que o engenheiro acabou de dizer. Precisa do PC 0.39.0; coloque o bloco na tela pelo PC.",
-   "VER DEMONSTRAÇÃO: na tela de parear, veja o DASHBOARD e os BOTÕES com uma volta inventada, sem PC.",
-   "REPETIR agora diz quando o PC está sem voz."
+   "Rádio de voz no app: toque no microfone, no alto da tela, e segure FALAR.",
+   "Funciona para o engenheiro (com o código da sessão) e para o piloto (com o celular pareado).",
+   "O microfone só abre enquanto você segura, e um aviso vermelho mostra que ele está aberto.",
+   "No celular do piloto, precisa do PitSense do PC 0.40 ou mais novo."
   ],
   "en": [
-   "Pit alerts: when your team calls you to the pits or sends a plan, the phone vibrates and shows a large strip on the full-screen DASHBOARD and BUTTONS. On by default; turn it off in SETTINGS.",
-   "LAST MESSAGE block: read what the engineer just said. Needs PC 0.39.0; add the block to a screen from the PC.",
-   "SEE THE DEMO: on the pairing screen, see the DASHBOARD and the BUTTONS with a made-up lap, without a PC.",
-   "REPEAT now tells you when the PC has no voice."
+   "Voice radio in the app: tap the microphone at the top of the screen and hold TALK.",
+   "Works for the engineer (with the session code) and for the driver (with the paired phone).",
+   "The microphone is only open while you hold, and a red notice shows that it is on.",
+   "The driver's phone needs PitSense 0.40 or newer on the PC."
   ],
   "es": [
-   "Avisos de box: cuando el equipo te llama a boxes o envía un plan, el celular vibra y muestra una franja grande en el DASHBOARD y en los BOTONES en pantalla completa. Viene activado; desactívalo en AJUSTES.",
-   "Bloque ÚLTIMO MENSAJE: lee lo que acaba de decir el ingeniero. Necesita el PC 0.39.0; pon el bloque en la pantalla desde el PC.",
-   "VER DEMOSTRACIÓN: en la pantalla de vincular, mira el DASHBOARD y los BOTONES con una vuelta inventada, sin PC.",
-   "REPETIR ahora dice cuándo el PC no tiene voz."
+   "Radio de voz en la app: toca el micrófono, arriba en la pantalla, y mantén HABLAR.",
+   "Sirve para el ingeniero (con el código de la sesión) y para el piloto (con el celular emparejado).",
+   "El micrófono solo se abre mientras mantienes, y un aviso rojo muestra que está abierto.",
+   "El celular del piloto necesita PitSense 0.40 o más nuevo en el PC."
   ]
  }
 }
