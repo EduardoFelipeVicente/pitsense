@@ -2,6 +2,17 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.29.0",
+   "d": "2026-12-24",
+   "n": [
+    "Montar pantallas es más rápido en el PIT WALL, en el PIT WALL DEL CELULAR, en el DASHBOARD y en los BOTONES:",
+    "RELLENAR HUECOS hace crecer las tarjetas hasta que se tocan. COMPACTAR las junta arriba a la izquierda, sin cambiar el tamaño.",
+    "Puedes duplicar una pantalla entera y copiar una tarjeta a otra pantalla, con Ctrl+C y Ctrl+V o con los botones.",
+    "DASHBOARD y BOTONES: EXPORTAR guarda una pantalla en un archivo, e IMPORTAR añade una pantalla sin borrar las tuyas.",
+    "VER CÓMO QUEDA EN muestra el PIT WALL en pantallas 16:9, 21:9, 32:9 y 4:3 sin cambiar el perfil. En el celular, la vista previa tiene ahora un celular común y una tablet."
+   ]
+  },
+  {
    "v": "0.28.0",
    "d": "2026-12-24",
    "n": [

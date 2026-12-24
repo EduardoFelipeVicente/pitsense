@@ -2,6 +2,17 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.29.0",
+   "d": "2026-12-24",
+   "n": [
+    "Montar telas ficou mais rápido no PIT WALL, no PIT WALL DO CELULAR, no DASHBOARD e nos BOTÕES:",
+    "PREENCHER VAZIOS faz os cards crescerem até encostar um no outro. COMPACTAR junta todos em cima e à esquerda, sem mudar o tamanho.",
+    "Dá para duplicar uma tela inteira e copiar um card para outra tela, com Ctrl+C e Ctrl+V ou pelos botões.",
+    "DASHBOARD e BOTÕES: EXPORTAR grava uma tela num arquivo, e IMPORTAR acrescenta uma tela sem apagar as suas.",
+    "VER COMO FICA EM mostra o PIT WALL em telas 16:9, 21:9, 32:9 e 4:3 sem mudar o perfil. No celular, a prévia ganhou um celular comum e um tablet."
+   ]
+  },
+  {
    "v": "0.28.0",
    "d": "2026-12-24",
    "n": [

@@ -2,6 +2,17 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.29.0",
+   "d": "2026-12-24",
+   "n": [
+    "Building screens is faster in the PIT WALL, the PHONE PIT WALL, the DASHBOARD and the BUTTONS:",
+    "FILL GAPS makes the cards grow until they touch each other. COMPACT LAYOUT packs them at the top left without changing their size.",
+    "You can duplicate a whole screen and copy a card to another screen, with Ctrl+C and Ctrl+V or with the buttons.",
+    "DASHBOARD and BUTTONS: EXPORT saves one screen to a file, and IMPORT adds a screen without erasing yours.",
+    "SEE HOW IT LOOKS ON shows the PIT WALL on 16:9, 21:9, 32:9 and 4:3 screens without changing the profile. On the phone pages, the preview now has a common phone and a tablet."
+   ]
+  },
+  {
    "v": "0.28.0",
    "d": "2026-12-24",
    "n": [
