@@ -2,6 +2,18 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.36.0",
+   "d": "2026-12-24",
+   "n": [
+    "PC HISTORY says what held the FPS back: the game limit, the graphics card or the processor.",
+    "Counts image stutters, with the lap and place of the worst one. The meter must be updated.",
+    "COMPARE WITH...: two sessions side by side, to see if the change helped.",
+    "Shows the faults Windows logged (video, memory, disk, ACC closed) and any USB device that dropped during the session.",
+    "HELP › PROBLEMS checks the FPS limit, monitors with different refresh rates and a laptop running off the mains.",
+    "With memory almost full, it keeps the 3 programs using the most. The names stay only on your PC."
+   ]
+  },
+  {
    "v": "0.35.0",
    "d": "2026-12-24",
    "n": [

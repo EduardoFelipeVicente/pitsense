@@ -2,6 +2,18 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.36.0",
+   "d": "2026-12-24",
+   "n": [
+    "HISTORIAL DEL PC dice qué frenó los FPS: el límite del juego, la tarjeta gráfica o el procesador.",
+    "Cuenta los tirones de la imagen, con la vuelta y el lugar del peor. Hay que actualizar el medidor.",
+    "COMPARAR CON...: dos sesiones lado a lado, para ver si el cambio ayudó.",
+    "Muestra los fallos que anotó Windows (vídeo, memoria, disco, ACC cerrado) y el aparato USB que se cayó en la sesión.",
+    "AYUDA › PROBLEMAS revisa el límite de FPS, los monitores con frecuencias distintas y el portátil sin enchufar.",
+    "Con la memoria casi llena, guarda los 3 programas que más usaban. Los nombres se quedan solo en tu PC."
+   ]
+  },
+  {
    "v": "0.35.0",
    "d": "2026-12-24",
    "n": [

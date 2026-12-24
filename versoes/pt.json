@@ -2,6 +2,18 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.36.0",
+   "d": "2026-12-24",
+   "n": [
+    "HISTÓRICO DO PC diz quem segurou o FPS: o limite do jogo, a placa de vídeo ou o processador.",
+    "Conta as travadas da imagem, com a volta e o lugar da pior. Precisa atualizar o medidor.",
+    "COMPARAR COM...: duas sessões lado a lado, para ver se a mudança ajudou.",
+    "Mostra as falhas que o Windows anotou (vídeo, memória, disco, ACC fechado) e o aparelho USB que caiu na sessão.",
+    "AJUDA › PROBLEMAS confere o limite de FPS, os monitores com taxas diferentes e o notebook fora da tomada.",
+    "Com a memória quase cheia, guarda os 3 programas que mais usavam. Os nomes ficam só no seu PC."
+   ]
+  },
+  {
    "v": "0.35.0",
    "d": "2026-12-24",
    "n": [
