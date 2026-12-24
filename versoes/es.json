@@ -2,6 +2,19 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.43.0",
+   "d": "2026-12-24",
+   "n": [
+    "Diagnóstico junto con el feedback, en AYUDA › FEEDBACK: en un error o dato incorrecto, marca la opción, mira todo lo que se envía y envía. Se borra cuando el feedback se resuelve o se descarta, o en 90 días.",
+    "EN CURSO, en AYUDA › FEEDBACK: mira lo que se está haciendo y haz clic en YO TAMBIÉN QUIERO.",
+    "Todas las pantallas revisadas: en la ventana pequeña, los botones y textos que salían cortados o fuera de la pantalla ahora se ven.",
+    "ANÁLISIS, informe e HISTORIAL: las tablas anchas se desplazan de lado en vez de ocultar columnas y nombres.",
+    "Voz del ingeniero: las comprobaciones muestran la voz que habla de verdad.",
+    "Entrenar una curva: el botón se apaga solo cuando termina el entrenamiento.",
+    "Singular y plural correctos, y traducciones corregidas en inglés y español."
+   ]
+  },
+  {
    "v": "0.42.0",
    "d": "2026-12-24",
    "n": [
@@ -1346,6 +1359,16 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.10.2",
+   "d": "2026-12-24",
+   "n": [
+    "EMPAREJAR: el botón para escribir el código ya no sale cortado, y la app muestra por qué no se aceptó un código.",
+    "Con el celular de lado y el teclado abierto, el campo del código sigue en la pantalla.",
+    "PITWALL WEB: el botón HABLAR ya no tapa el de recargar.",
+    "DASHBOARD: los nombres de los bloques y los avisos caben en los celulares de pantalla pequeña."
+   ]
+  },
   {
    "v": "0.10.1",
    "d": "2026-12-24",

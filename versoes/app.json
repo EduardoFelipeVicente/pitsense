@@ -1,14 +1,23 @@
 {
- "v": "0.10.1",
+ "v": "0.10.2",
  "n": {
   "pt": [
-   "Quando o celular não acha o PC, o app diz onde ver o motivo: no PC, em AJUDA › PROBLEMAS › Entrada pela rede (PC 0.41 ou mais novo)."
+   "PAREAR: o botão DIGITAR CÓDIGO não sai mais cortado, e o app mostra por que o código não foi aceito.",
+   "Com o celular deitado e o teclado aberto, o campo do código continua na tela.",
+   "PITWALL WEB: o botão FALAR não cobre mais o de recarregar.",
+   "DASHBOARD: nomes dos blocos e avisos cabem nos celulares de tela pequena."
   ],
   "en": [
-   "When the phone cannot find the PC, the app tells you where to see why: on the PC, in HELP › PROBLEMS › Incoming connections (PC 0.41 or newer)."
+   "PAIR: the button to type the code is no longer cut off, and the app shows why a code was not accepted.",
+   "With the phone on its side and the keyboard open, the code field stays on screen.",
+   "PITWALL WEB: the TALK button no longer covers the reload button.",
+   "DASHBOARD: block names and alerts fit on phones with a small screen."
   ],
   "es": [
-   "Cuando el celular no encuentra el PC, la app dice dónde ver el motivo: en el PC, en AYUDA › PROBLEMAS › Entrada por la red (PC 0.41 o más nuevo)."
+   "EMPAREJAR: el botón para escribir el código ya no sale cortado, y la app muestra por qué no se aceptó un código.",
+   "Con el celular de lado y el teclado abierto, el campo del código sigue en la pantalla.",
+   "PITWALL WEB: el botón HABLAR ya no tapa el de recargar.",
+   "DASHBOARD: los nombres de los bloques y los avisos caben en los celulares de pantalla pequeña."
   ]
  }
 }

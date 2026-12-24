@@ -2,6 +2,19 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.43.0",
+   "d": "2026-12-24",
+   "n": [
+    "Diagnostics with your feedback, in HELP › FEEDBACK: for a bug or wrong data, tick the box, see everything that goes and send. Deleted when the feedback is resolved or discarded, or after 90 days.",
+    "IN PROGRESS, in HELP › FEEDBACK: see what is being worked on and click I WANT THIS TOO.",
+    "Every screen reviewed: in a small window, buttons and text that were cut or off screen now show.",
+    "ANALYSIS, report and HISTORY: wide tables scroll sideways instead of hiding columns and names.",
+    "Engineer voice: the checks now show the voice that really speaks.",
+    "Corner training: the button turns off by itself when the training ends.",
+    "Correct singular and plural, and fixed translations in English and Spanish."
+   ]
+  },
+  {
    "v": "0.42.0",
    "d": "2026-12-24",
    "n": [
@@ -1346,6 +1359,16 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.10.2",
+   "d": "2026-12-24",
+   "n": [
+    "PAIR: the button to type the code is no longer cut off, and the app shows why a code was not accepted.",
+    "With the phone on its side and the keyboard open, the code field stays on screen.",
+    "PITWALL WEB: the TALK button no longer covers the reload button.",
+    "DASHBOARD: block names and alerts fit on phones with a small screen."
+   ]
+  },
   {
    "v": "0.10.1",
    "d": "2026-12-24",
