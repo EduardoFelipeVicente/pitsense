@@ -2,6 +2,17 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.38.0",
+   "d": "2026-12-24",
+   "n": [
+    "Entrena una curva: elígela en el INFORME, o la peor con un botón, y el ingeniero te dice en cada vuelta si mejoraste.",
+    "ESCUCHAR AL INGENIERO: te lee el informe, con el coche fuera de la pista.",
+    "Botón PREGUNTAR: un solo botón para varias respuestas, en el orden que elijas.",
+    "Notas de pista: escribe un recordatorio en un punto de la vuelta, y el ingeniero lo dice un poco antes, solo en práctica.",
+    "Di qué setup lleva el coche, y el HISTORIAL compara uno con otro en tus vueltas."
+   ]
+  },
+  {
    "v": "0.37.0",
    "d": "2026-12-24",
    "n": [

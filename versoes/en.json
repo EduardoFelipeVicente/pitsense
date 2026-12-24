@@ -2,6 +2,17 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.38.0",
+   "d": "2026-12-24",
+   "n": [
+    "Train one corner: choose it in the REPORT, or the worst one with a button, and the engineer tells you every lap whether you improved.",
+    "LISTEN TO THE ENGINEER: he reads the report to you, with the car off the track.",
+    "ASK button: one button for several answers, in the order you set.",
+    "Track notes: write a reminder at a point of the lap, and the engineer says it just before, only in practice.",
+    "Say which setup is on the car, and HISTORY compares one with the other on your own laps."
+   ]
+  },
+  {
    "v": "0.37.0",
    "d": "2026-12-24",
    "n": [

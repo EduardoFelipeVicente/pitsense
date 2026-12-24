@@ -2,6 +2,17 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.38.0",
+   "d": "2026-12-24",
+   "n": [
+    "Treine uma curva: escolha no RELATÓRIO, ou a pior por um botão, e o engenheiro diz a cada volta se você melhorou.",
+    "OUVIR O ENGENHEIRO: ele lê o relatório para você, com o carro fora da pista.",
+    "Botão PERGUNTAR: um botão só para várias respostas, na ordem que você montar.",
+    "Notas de pista: escreva um lembrete num ponto da volta, e o engenheiro fala um pouco antes, só no treino.",
+    "Diga qual setup está no carro, e o HISTÓRICO compara um com o outro nas suas voltas."
+   ]
+  },
+  {
    "v": "0.37.0",
    "d": "2026-12-24",
    "n": [
