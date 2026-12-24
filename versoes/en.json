@@ -2,6 +2,20 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.29.2",
+   "d": "2026-12-24",
+   "n": [
+    "The engineer talks less and repeats himself less: a run of light touches becomes one call with the total repair time, your best lap is news only from lap four, and the rain light reminder comes once at the FEW level.",
+    "Suggested pressure: a dry tyre lap on a damp track no longer counts.",
+    "PLAYER: recorded events now show in the app language, the blue flag is recorded only when someone is really lapping you, and picking a point of the lap no longer freezes the screen.",
+    "MY PC: the session numbers count only the time with the car on track, and freezes of 3 to 10 seconds now show up.",
+    "License request: if a payment or some information is missing, the request still stands and PitSense activates by itself once it is settled.",
+    "PIT WALL: the REPEAT button tells you when the engineer voice is off, and the screen no longer gets used to a slow connection.",
+    "The support package hides more personal data: folders on other drives, network folders and new internet addresses (IPv6).",
+    "Silent install and uninstall work, and updating over an existing copy keeps the desktop shortcut."
+   ]
+  },
+  {
    "v": "0.29.1",
    "d": "2026-12-24",
    "n": [

@@ -2,6 +2,20 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.29.2",
+   "d": "2026-12-24",
+   "n": [
+    "O engenheiro fala menos e se repete menos: raspões seguidos viram uma fala com o total do conserto, a melhor volta só é notícia a partir da quarta volta, e a luz de chuva é lembrada uma vez no nível POUCAS.",
+    "Pressão sugerida: volta de pneu seco em pista úmida não entra mais na conta.",
+    "REPRODUTOR: os eventos da gravação aparecem no idioma do app, a bandeira azul só é gravada quando há mesmo alguém com uma volta a mais, e escolher um ponto da volta não trava mais a tela.",
+    "MEU PC: os números da sessão contam só o tempo com o carro na pista, e travadas de 3 a 10 segundos agora aparecem.",
+    "Pedido de licença: se faltar pagamento ou um dado, o pedido continua valendo e o PitSense ativa sozinho quando estiver resolvido.",
+    "PIT WALL: o botão REPETIR avisa quando a voz do engenheiro está desligada, e a tela não se acostuma mais com uma conexão lenta.",
+    "O pacote de suporte esconde mais dados pessoais: pastas de outros discos, pastas da rede e endereços de internet novos (IPv6).",
+    "Instalar e remover sem telas funciona, e atualizar por cima mantém o atalho da área de trabalho."
+   ]
+  },
+  {
    "v": "0.29.1",
    "d": "2026-12-24",
    "n": [

@@ -2,6 +2,20 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.29.2",
+   "d": "2026-12-24",
+   "n": [
+    "El ingeniero habla menos y se repite menos: varios toques leves seguidos son un solo aviso con el total de la reparación, la mejor vuelta es noticia solo desde la cuarta, y la luz de lluvia se recuerda una vez en el nivel POCOS.",
+    "Presión sugerida: una vuelta con neumático de seco en pista húmeda ya no cuenta.",
+    "REPRODUCTOR: los eventos grabados salen en el idioma de la app, la bandera azul se graba solo cuando alguien te saca de verdad una vuelta, y elegir un punto de la vuelta ya no congela la pantalla.",
+    "MI PC: los números de la sesión cuentan solo el tiempo con el coche en pista, y los congelamientos de 3 a 10 segundos ahora aparecen.",
+    "Solicitud de licencia: si falta el pago o un dato, la solicitud sigue en pie y PitSense se activa solo cuando esté resuelto.",
+    "PIT WALL: el botón REPETIR avisa cuando la voz del ingeniero está apagada, y la pantalla ya no se acostumbra a una conexión lenta.",
+    "El paquete de soporte oculta más datos personales: carpetas de otros discos, carpetas de red y direcciones de internet nuevas (IPv6).",
+    "Instalar y desinstalar sin ventanas funciona, y actualizar encima conserva el acceso directo del escritorio."
+   ]
+  },
+  {
    "v": "0.29.1",
    "d": "2026-12-24",
    "n": [
