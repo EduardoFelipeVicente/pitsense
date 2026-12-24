@@ -2,6 +2,19 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.35.0",
+   "d": "2026-12-24",
+   "n": [
+    "PREPARAR muestra las presiones para empezar, según tus vueltas buenas con este coche en esta pista.",
+    "Resistencia: mira cuánto gastar por vuelta para hacer una parada menos.",
+    "Resistencia: elige el piloto de cada stint, hasta dos seguidos.",
+    "Resistencia: guarda planes con nombre, compara dos y deshaz el último cambio.",
+    "Resistencia: envía el plan al equipo, en texto o en archivo.",
+    "Resistencia: hora del reloj en cada cambio y la noche del juego en la línea de tiempo.",
+    "Pit wall: el equipo ve el plan antes de la salida y puede activar la hora del reloj en la tarjeta PLAN Y PILOTOS."
+   ]
+  },
+  {
    "v": "0.34.0",
    "d": "2026-12-24",
    "n": [

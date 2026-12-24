@@ -2,6 +2,19 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.35.0",
+   "d": "2026-12-24",
+   "n": [
+    "PREPARE shows the starting pressures, based on your good laps with this car at this track.",
+    "Endurance: see how much fuel to use per lap to make one stop less.",
+    "Endurance: choose the driver of each stint, up to two in a row.",
+    "Endurance: save plans by name, compare two and undo the last switch.",
+    "Endurance: send the plan to your team, as text or as a file.",
+    "Endurance: clock time for each change, and the in-game night on the timeline.",
+    "Pit wall: the team sees the plan before the start, and can turn on the clock time in the PLAN AND DRIVERS card."
+   ]
+  },
+  {
    "v": "0.34.0",
    "d": "2026-12-24",
    "n": [
