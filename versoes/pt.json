@@ -2,6 +2,14 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.47.0",
+   "d": "2026-12-24",
+   "n": [
+    "Painel avançado: o que você desliga não deixa mais espaço vazio. As outras informações se juntam e ocupam o lugar.",
+    "Painel avançado: a marcha fica sempre no meio e no maior tamanho que couber."
+   ]
+  },
+  {
    "v": "0.46.1",
    "d": "2026-12-24",
    "n": [

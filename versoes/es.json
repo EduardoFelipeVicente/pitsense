@@ -2,6 +2,14 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.47.0",
+   "d": "2026-12-24",
+   "n": [
+    "Panel avanzado: lo que desactivas ya no deja un espacio vacío. Los demás datos se juntan y ocupan su lugar.",
+    "Panel avanzado: la marcha queda siempre en el centro y en el mayor tamaño posible."
+   ]
+  },
+  {
    "v": "0.46.1",
    "d": "2026-12-24",
    "n": [

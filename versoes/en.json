@@ -2,6 +2,14 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.47.0",
+   "d": "2026-12-24",
+   "n": [
+    "Advanced dash: what you turn off no longer leaves an empty space. The other items close up and take its place.",
+    "Advanced dash: the gear is always in the center, as large as it can be."
+   ]
+  },
+  {
    "v": "0.46.1",
    "d": "2026-12-24",
    "n": [
