@@ -2,6 +2,17 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.37.0",
+   "d": "2026-12-24",
+   "n": [
+    "Búsqueda en el menú: Ctrl+F encuentra cualquier pantalla, opción u overlay por su nombre y muestra dónde está.",
+    "Primeros pasos: después de instalar, una tarjeta en PREPARAR muestra lo básico. Para verla de nuevo: AYUDA › TOUR.",
+    "Abrir junto con ACC: elige hasta 8 programas en Configuración › Aplicación. Si lo marcas, cada uno se cierra cuando se cierra el juego, nunca a la fuerza.",
+    "Si PitSense se cierra solo, te avisa al abrirse de nuevo y muestra qué hacer.",
+    "Volver a la versión anterior ahora guarda tu configuración, y puedes usarla de nuevo después de actualizar."
+   ]
+  },
+  {
    "v": "0.36.0",
    "d": "2026-12-24",
    "n": [

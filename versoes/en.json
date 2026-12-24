@@ -2,6 +2,17 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.37.0",
+   "d": "2026-12-24",
+   "n": [
+    "Menu search: Ctrl+F finds any screen, option or overlay by name and shows where it is.",
+    "First steps: after a new install, a card in PREPARE shows the basics. To see it again: HELP › TOUR.",
+    "Open with ACC: choose up to 8 programs in Settings › App. If you tick it, each one closes when the game closes, never by force.",
+    "If PitSense closes by itself, it tells you when it opens again and shows what to do.",
+    "Going back to the previous version now keeps your settings, and you can use them again after updating."
+   ]
+  },
+  {
    "v": "0.36.0",
    "d": "2026-12-24",
    "n": [
