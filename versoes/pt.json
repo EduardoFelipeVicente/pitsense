@@ -2,6 +2,23 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.27.0",
+   "d": "2026-12-23",
+   "n": [
+    "Usa cerca de 140 MB a menos de memória, abre mais rápido e pesa menos no processador durante a corrida.",
+    "Menus mais simples: as páginas viraram abas no alto, o menu encolhe para ícones e há o MENU SIMPLES, só com o que se usa todo dia.",
+    "PREPARAR responde logo se está tudo pronto. AVISOS do engenheiro tem três conjuntos prontos: ESSENCIAL, NORMAL e TUDO.",
+    "Tour novo, com um caminho rápido de 10 passos para começar.",
+    "Relatório, ANÁLISE e REPRODUTOR abrem sem espera. Tirar uma volta não relê a gravação, e o relatório traz stints, ajustes do carro, clima e mais conclusões.",
+    "ENDURANCE: o plano se refaz com o consumo e a chuva, segue as regras do servidor e lembra a pista e o carro. O briefing diz a mesma coisa que o plano.",
+    "SETUPS DO ACC: importar confere o carro, serve para pista nova e aceita arrastar o arquivo.",
+    "DIAGNÓSTICO PC testa também o computador, avisa de FPS baixo pelo normal do seu PC e mostra o núcleo mais ocupado.",
+    "Para ver o 1% e o 0,1% pior do FPS, atualize o medidor em DIAGNÓSTICO PC (o Windows pede permissão uma vez).",
+    "Atualização mais segura: continua de onde parou, dá para cancelar e dá para VOLTAR À VERSÃO ANTERIOR em CONFIGURAÇÕES, ATUALIZAÇÃO.",
+    "FEEDBACK guarda o que você está escrevendo e, sem internet, envia sozinho depois."
+   ]
+  },
+  {
    "v": "0.26.0",
    "d": "2026-12-23",
    "n": [

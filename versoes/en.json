@@ -2,6 +2,23 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.27.0",
+   "d": "2026-12-23",
+   "n": [
+    "Uses about 140 MB less memory, opens faster and takes less processor time during the race.",
+    "Simpler menus: pages are now tabs at the top, the menu folds into icons, and SIMPLE MENU shows only what you use every day.",
+    "PREPARE tells you right away whether everything is ready. The engineer's ALERTS have three ready-made sets: ESSENTIAL, NORMAL and ALL.",
+    "New tour, with a quick 10-step path to get started.",
+    "Report, ANALYSIS and PLAYER open without waiting. Removing a lap no longer rereads the recording, and the report now has stints, car adjustments, weather and more conclusions.",
+    "ENDURANCE: the plan is redone with your fuel use and the rain, follows the server rules and remembers the track and car. The briefing now agrees with the plan.",
+    "ACC SETUPS: importing checks the car, works for a new track and accepts a dragged file.",
+    "PC DIAGNOSTICS also tests the computer, warns about low FPS based on what is normal for your PC and shows the busiest core.",
+    "To see the worst 1% and 0.1% of FPS, update the meter in PC DIAGNOSTICS (Windows asks for permission once).",
+    "Safer updates: they resume where they stopped, can be cancelled, and you can GO BACK TO THE PREVIOUS VERSION in SETTINGS, UPDATE.",
+    "FEEDBACK keeps what you are writing and, with no internet, sends it later on its own."
+   ]
+  },
+  {
    "v": "0.26.0",
    "d": "2026-12-23",
    "n": [

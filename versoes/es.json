@@ -2,6 +2,23 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.27.0",
+   "d": "2026-12-23",
+   "n": [
+    "Usa unos 140 MB menos de memoria, abre más rápido y pesa menos en el procesador durante la carrera.",
+    "Menús más simples: las páginas ahora son pestañas arriba, el menú se reduce a iconos y el MENÚ SIMPLE muestra solo lo que usas cada día.",
+    "PREPARAR dice enseguida si está todo listo. Los AVISOS del ingeniero tienen tres conjuntos: ESENCIAL, NORMAL y TODO.",
+    "Tour nuevo, con un camino rápido de 10 pasos para empezar.",
+    "Informe, ANÁLISIS y REPRODUCTOR abren sin espera. Quitar una vuelta ya no relee la grabación, y el informe trae stints, ajustes del coche, clima y más conclusiones.",
+    "RESISTENCIA: el plan se rehace con el consumo y la lluvia, sigue las reglas del servidor y recuerda la pista y el coche. El briefing dice lo mismo que el plan.",
+    "SETUPS DE ACC: importar comprueba el coche, sirve para una pista nueva y acepta arrastrar el archivo.",
+    "DIAGNÓSTICO PC prueba también el ordenador, avisa de FPS bajos según lo normal de tu PC y muestra el núcleo más ocupado.",
+    "Para ver el 1% y el 0,1% peor de los FPS, actualiza el medidor en DIAGNÓSTICO PC (Windows pide permiso una vez).",
+    "Actualización más segura: sigue donde se quedó, se puede cancelar y puedes VOLVER A LA VERSIÓN ANTERIOR en CONFIGURACIÓN, ACTUALIZACIÓN.",
+    "FEEDBACK guarda lo que estás escribiendo y, sin internet, lo envía solo después."
+   ]
+  },
+  {
    "v": "0.26.0",
    "d": "2026-12-23",
    "n": [
