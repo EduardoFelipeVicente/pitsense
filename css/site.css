@@ -86,7 +86,7 @@ section.alt{background:var(--bg2)}
 .head{padding:70px 0 60px;position:relative;overflow:hidden}
 .head::before{content:"";position:absolute;width:700px;height:700px;right:-200px;top:-300px;background:radial-gradient(circle,rgba(255,106,26,.16),transparent 65%);pointer-events:none}
 .head .grid{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center}
-.head .shot{aspect-ratio:16/10}
+.head .shot{aspect-ratio:16/10}#inicio .head .shot{aspect-ratio:16/9}
 .head .btns{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
 .facts{display:flex;gap:36px;margin-top:34px;flex-wrap:wrap}
 .facts div{border-left:2px solid var(--acc);padding-left:14px}
