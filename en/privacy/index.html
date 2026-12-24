@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<!-- Gerado por installer/site-i18n.mjs a partir de pagina.html: não edite aqui. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<base href="../../">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0E13">
+<link rel="icon" type="image/png" href="favicon.png">
+<title>Privacy · PitSense</title>
+<meta name="description" content="What PitSense keeps on your PC, what goes over the internet and when, and how to ask to see or delete your data.">
+<link rel="canonical" href="https://eduardofelipevicente.github.io/pitsense/en/privacy/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PitSense">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://eduardofelipevicente.github.io/pitsense/en/privacy/">
+<meta property="og:title" content="Privacy">
+<meta property="og:description" content="What PitSense keeps on your PC, what goes over the internet and when, and how to ask to see or delete your data.">
+<meta property="og:image" content="https://eduardofelipevicente.github.io/pitsense/img/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="pt-BR" href="https://eduardofelipevicente.github.io/pitsense/privacidade/">
+<link rel="alternate" hreflang="en" href="https://eduardofelipevicente.github.io/pitsense/en/privacy/">
+<link rel="alternate" hreflang="es" href="https://eduardofelipevicente.github.io/pitsense/es/privacidad/">
+<link rel="alternate" hreflang="x-default" href="https://eduardofelipevicente.github.io/pitsense/privacidade/">
+<link rel="stylesheet" href="css/site.css?v=d5689aa1">
+</head>
+<body>
+
+<header>
+  <div class="wrap top">
+    <a class="logo" href="en/">PIT<b>SENSE</b></a>
+    <div class="sp"></div>
+    <a class="ask" href="en/download/#faq">FAQ</a>
+    <nav class="langs" aria-label="Language"><a href="privacidade/" hreflang="pt-BR" data-lang="pt">PT</a><a href="en/privacy/" hreflang="en" data-lang="en" aria-current="true">EN</a><a href="es/privacidad/" hreflang="es" data-lang="es">ES</a></nav>
+    <a class="btn pri dl-top" href="en/download/">Download<span> and pricing</span></a>
+  </div>
+  <div class="wrap tabrow" id="tabrow"><nav class="tabs" id="tabs" aria-label="Pages"><a href="en/">Home</a><a href="en/overlays/">Overlays</a><a href="en/virtual-engineer/">Virtual engineer</a><a href="en/team/">Team</a><a href="en/strategy/">Strategy</a><a href="en/analysis/">Analysis</a><a href="en/phone/">Phone</a></nav><button class="mbtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button></div>
+  <div class="mpanel" id="menu"><nav class="wrap" aria-label="Full menu">
+    <a href="en/">Home<small>What PitSense is</small></a>
+    <a href="en/overlays/">Overlays<small>Windows on top of the game</small></a>
+    <a href="en/virtual-engineer/">Virtual engineer<small>It talks, you drive</small></a>
+    <a href="en/team/">Team<small>Real engineer and pit wall</small></a>
+    <a href="en/strategy/">Strategy<small>Race plan and endurance</small></a>
+    <a href="en/analysis/">Analysis<small>Where your time is</small></a>
+    <a href="en/phone/">Phone<small>Pocket and wrist</small></a>
+    <a href="en/download/">Download and pricing<small>14 days free and license</small></a>
+    <a href="en/download/#faq">FAQ<small>Common questions</small></a>
+    <a href="en/news/">What's new<small>Every version, with its date</small></a>
+    <a href="en/privacy/" aria-current="page">Privacy<small>What stays on the PC and what leaves it</small></a>
+  </nav></div>
+</header>
+
+<main class="page" id="privacidade">
+  <div class="head"><div class="wrap">
+    <span class="tag">Privacy</span>
+    <h1>Your data stays <em>on your PC</em></h1>
+    <p class="lead">Laps, recordings, setups and settings are stored on your computer, and only leave when you send them or turn on a feature that shares.</p>
+  </div></div>
+  <section class="alt"><div class="wrap">
+    <div class="center">
+      <span class="tag">PC code</span>
+      <h2>Just an <em>identifier</em></h2>
+      <p class="lead">The PC code says that a license or a feedback item belongs to this computer, without saying whose it is. Here is how it is made.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Windows draws a random number</h3><p>When it is installed, Windows creates a random identification number. It is not made from you or from the parts of the PC.</p></div>
+      <div class="step"><h3>PitSense scrambles that number</h3><p>It goes through a one-way calculation, SHA-256, from the same family used to protect websites and banks. It is easy to do forwards; there is no calculation to go back.</p></div>
+      <div class="step"><h3>Almost everything is thrown away</h3><p>Only a piece of the result is used, and it becomes the 12 letters and numbers of the code. The rest is discarded, and the Windows number never leaves your PC.</p></div>
+    </div>
+    <div class="grid2">
+      <div class="card"><h3>Why nobody can undo it</h3><p>The code does not hold enough information to get back to the original number: the missing part was discarded, and countless different numbers would give the same code. Even reverse engineering would not reach any data from your PC, because none of its data is there.</p><p>If Windows is reinstalled, a new number is drawn and the code changes.</p></div>
+      <div class="card"><h3>What the code does not contain</h3><ul class="pts">
+        <li>Your internet address (IP) or your network's</li>
+        <li>Your location: country, city or any coordinates</li>
+        <li>Your name, email, Windows account or PC name</li>
+        <li>The parts of the computer and their serial numbers</li>
+        <li>Your files, programs, passwords or what you do on the PC</li>
+      </ul></div>
+    </div>
+  </div></section>
+  <section><div class="wrap">
+    <div class="center">
+      <span class="tag">Internet</span>
+      <h2>When PitSense <em>uses the internet</em></h2>
+    </div>
+    <div class="grid3">
+      <div class="card"><h3>License</h3><p>To check and activate the license, it sends only the PC code. If you request a license, it also sends the name, contact and message you type, and the PitSense version. The request leaves the cloud when it is answered; the license stays there, with only the name, the code and the expiry date.</p></div>
+      <div class="card"><h3>Updates</h3><p>It looks for the new version and downloads the files from GitHub. None of your data goes with it.</p></div>
+      <div class="card"><h3>Feedback</h3><p>Only when you click Send: the text, the PC code, the version, Windows, the track and the car. The list is shown on screen first. After that, PitSense only checks for a reply. It is kept until you delete it in Feedback › My feedback, or until 12 months after it is resolved.</p></div>
+      <div class="card"><h3>Share</h3><p>Only if you turn it on: race data goes to whoever has your code or link. The pit wall pages use fonts from Google Fonts.</p></div>
+      <div class="card"><h3>Discord</h3><p>Only if you paste your channel's link: the messages go straight to it.</p></div>
+      <div class="card"><h3>What about the internet address (IP)?</h3><p>PitSense does not collect your IP or your location. As with any website, the server that receives a connection sees the address it comes from, because that is how the internet delivers the reply. PitSense does not receive, store or use that address.</p></div>
+    </div>
+  </div></section>
+  <!-- O mesmo texto está no app, em AJUSTES › Uso de dados (settings_screen.dart): mudar os dois juntos. -->
+  <section class="alt"><div class="wrap">
+    <div class="center">
+      <span class="tag">Phone</span>
+      <h2>What the <em>Android app</em> uses</h2>
+      <p class="lead">The app talks to PitSense on your PC. It asks for no account and shows no ads.</p>
+    </div>
+    <div class="grid2">
+      <div class="card"><h3>On the phone</h3><p>It keeps the pairing (PC ID, password and address) and the SETTINGS options. With Android backup on, they may go along to your Google account.</p></div>
+      <div class="card"><h3>To the PC</h3><p>It sends the button taps, the phone model and screen size and, if you use the watch, your heart rate.</p></div>
+      <div class="card"><h3>Internet</h3><p>If the PC is not on the same network, the app looks for the link it left on ntfy.sh, locked with your password, and connects through it. The pit wall pages use the Google Fonts typefaces.</p><p>Up to twice a day, the app downloads the latest version number from the PitSense website, on GitHub. Nothing of yours goes in the request, but GitHub sees the phone's internet address, as with any website.</p></div>
+      <div class="card"><h3>Camera</h3><p>It is only used to read the QR code, and the image never leaves the phone. The reader is made by Google (ML Kit) and sends Google technical usage data, such as the phone model, the app version and an installation identifier.</p></div>
+    </div>
+  </div></section>
+  <section id="direitos"><div class="wrap">
+    <div class="center">
+      <span class="tag">LGPD</span>
+      <h2>Your <em>rights</em></h2>
+      <p class="lead">The maker of PitSense is responsible for the data you send, and answers you at the email below.</p>
+    </div>
+    <div class="grid2">
+      <div class="card"><h3>Where it is kept</h3><p>The license and the feedback are kept in a Google database in São Paulo. The name, contact and message of the license request are also kept on the PC of the maker of PitSense. The internet access link goes through ntfy.sh, locked with your password, and is gone from there in 12 hours.</p></div>
+      <div class="card"><h3>For how long</h3><p>The license and the request are kept until you ask for them to be deleted. Feedback is kept until you delete it in Feedback › My feedback or until 12 months after it is resolved.</p></div>
+      <div class="card"><h3>What you can ask for</h3><p>To see, get a copy of, correct or delete your data (LGPD, the Brazilian data law, art. 18). Deleting the license means the PC will need another one.</p></div>
+      <div class="card"><h3>How to ask</h3><p>Send an email to <a href="mailto:vicente.eduardofelipe@outlook.com">vicente.eduardofelipe@outlook.com</a> with the PC code, which is in the app under Settings › About › Data use.</p></div>
+    </div>
+  </div></section>
+</main>
+
+<div class="wrap" style="padding:44px 28px 70px" id="nextWrap"><a class="next" href="en/"><div><span>Up next</span><h3>Home <small>— What PitSense is</small></h3></div><div class="arr">→</div></a></div>
+
+<footer><div class="wrap">
+  <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">The complete race engineer for ACC.</p></div>
+  <div><h4>During the race</h4><a href="en/overlays/">Overlays</a><a href="en/virtual-engineer/">Virtual engineer</a><a href="en/team/#real">Real engineer</a><a href="en/team/#pitwall">Pit wall</a><a href="en/phone/">Phone</a></div>
+  <div><h4>Before and after</h4><a href="en/strategy/">Strategy</a><a href="en/analysis/">Analysis</a><a href="en/analysis/#historico">History</a><a href="en/#mais">And more</a></div>
+  <div><h4>Get started</h4><a href="en/download/">Download</a><a href="en/download/#precos">Pricing and license</a><a href="en/download/#faq">FAQ</a><a href="en/news/">What's new</a><a href="en/privacy/">Privacy</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contact</a></div>
+</div></footer>
+
+<dialog class="modal" id="modal" aria-labelledby="mName"><div class="box">
+  <div id="mShot"></div>
+  <div class="tx">
+    <button class="x" id="mClose" type="button" aria-label="Close">×</button>
+    <span class="tag" id="mCat"></span>
+    <h2 id="mName" style="font-size:32px"></h2>
+    <p id="mDesc"></p>
+    <ul class="pts" id="mPts"></ul>
+    <div class="nav2"><button id="mPrev" type="button">← Previous</button><button id="mNext" type="button">Next →</button></div>
+  </div>
+</div></dialog>
+<dialog class="zoom" id="zoom" aria-label="Enlarged screenshot"><img alt=""><button class="x" type="button" aria-label="Close">✕</button></dialog>
+
+<script src="js/site.en.js?v=27869b7c"></script>
+</body>
+</html>

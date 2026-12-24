@@ -1,0 +1,277 @@
+/* ---------- textos: _(texto entre aspas) marca o que o installer/site-i18n.mjs traduz nas páginas en/ e es/ ---------- */
+const _=s=>s,f=(s,n)=>s.replace("{n}",n),LANG=document.documentElement.lang.slice(0,2);
+/* ---------- páginas: endereço de cada assunto (o gerador escreve) ---------- */
+const URLS=/*URLS*/{"inicio":"./","overlays":"overlays/","virtual":"engenheiro-virtual/","equipe":"equipe/","estrategia":"estrategia/","analise":"analise/","celular":"celular/","baixar":"baixar/","versoes":"novidades/","privacidade":"privacidade/"}/*FIM*/,PART={real:"equipe",pitwall:"equipe",cards:"equipe",historico:"analise",voltas:"analise",faq:"baixar",testadores:"baixar",precos:"baixar",mais:"inicio",corrida:"inicio",experimente:"overlays"};
+const at=(go,to)=>PART[go]?URLS[PART[go]]+"#"+go:URLS[go]+(to?"#"+to:"");
+/* ---------- overlays (nomes e descrições do app) ---------- */
+const OV_CATS=[["pos",_("Posições")],["tempo",_("Tempos")],["carro",_("Carro")],["trafego",_("Tráfego")],["pista",_("Pista")],["eng",_("Engenheiro e piloto")],["pc",_("Computador")]];
+const OV=[
+ ["relative","pos",_("Relativos"),_("Quem está perto de você na pista, à frente e atrás, independente da posição na corrida."),[_("Diferença em segundos para cada carro"),_("Cor da classe em corrida multiclasse"),_("Ideal para saber com quem você briga de verdade")]],
+ ["relativesimple","pos",_("Relativos simples"),_("Só posição, nome e distância de quem está perto de você na pista, em letras grandes."),[_("Leitura rápida, sem tirar o olho da pista"),_("Bom para telas pequenas")],1],
+ ["standings","pos",_("Classificação"),_("Posições da sessão com gaps, tempos e paradas, geral ou por classe."),[_("Gap para o líder e intervalo"),_("Última e melhor volta, número de paradas"),_("Geral ou só a sua classe")]],
+ ["standingssimple","pos",_("Classificação simples"),_("Só posição, nome e distância: os primeiros e os carros em volta de você na corrida."),[_("Os primeiros e os seus vizinhos"),_("Letras grandes")],1],
+ ["trackbar","pos",_("Faixa da pista"),_("Todos os carros numa faixa pela posição na volta, na cor da classe, com você e os rivais diretos marcados."),[_("Veja o grid inteiro de uma vez"),_("Rivais diretos destacados"),_("Carros no box marcados")]],
+ ["delta","tempo",_("Delta"),_("Diferença para a sua melhor volta, com barra e tempos."),[_("Barra verde ou vermelha ao vivo"),_("Pode comparar com uma volta de referência ou de um amigo")]],
+ ["sectors","tempo",_("Setores"),_("Seus setores contra o carro da frente, o de trás e o melhor da sessão: onde você ganha e perde tempo."),[_("Comparação com rivais diretos"),_("Melhor setor da sessão")]],
+ ["minisectors","tempo",_("Mini-setores"),_("A volta em 24 pedaços coloridos (roxo, verde, amarelo) e quanto você ganhou ou perdeu na última curva contra a sua melhor volta."),[_("24 pedaços por volta"),_("Resultado da última curva na hora"),_("Também pintado no mapa da pista")]],
+ ["laps","tempo",_("Voltas"),_("Suas últimas voltas com tempo, diferença para a melhor e combustível gasto."),[_("Constância volta a volta"),_("Consumo de cada volta")]],
+ ["session","tempo",_("Sessão"),_("Tipo de sessão, tempo ou voltas restantes, volta, posição, hora do dia e stint."),[_("Tudo da sessão num bloco só"),_("Hora do dia na pista")]],
+ ["simpledash","carro",_("Painel simplificado"),_("Marcha com anel de rotação, luzes de troca, velocidade, posição e três blocos de informação à sua escolha."),[_("Anel de RPM em volta da marcha"),_("Três blocos que você escolhe")],1],
+ ["dashboard","carro",_("Painel avançado"),_("Luzes de troca, marcha, auxílios, combustível, tempos, avisos do carro e pneus num painel só."),[_("Painel completo de corrida"),_("Avisos do carro em destaque")]],
+ ["inputs","carro",_("Inputs"),_("Pedais, gráfico dos últimos segundos, volante, marcha e rotação, em blocos que você organiza."),[_("Acelerador, freio e embreagem"),_("Gráfico dos últimos segundos"),_("Blocos que você reorganiza")]],
+ ["gforce","carro",_("Círculo de G"),_("Força G na freada, na curva e na aceleração, com rastro, máximo e os pneus que escorregam."),[_("Rastro dos últimos segundos"),_("Máximo de cada direção")]],
+ ["brakegrip","carro",_("Freio e tração"),_("As 4 rodas com a pressão de freio, vermelhas quando travam e amarelas quando patinam, com ABS, TC e a contagem da volta."),[_("Roda travando em vermelho"),_("Roda patinando em amarelo"),_("Quantas vezes na volta")]],
+ ["balance","carro",_("Equilíbrio do carro"),_("Medidor de sub e sobre-esterço ao vivo, média da volta e equilíbrio em cada curva."),[_("Medidor ao vivo"),_("Tabela por curva para o acerto")]],
+ ["tyres","carro",_("Pneus e freios"),_("O carrinho: pressão, temperatura dos pneus e dos freios e desgaste de pastilha e disco nas quatro rodas."),[_("Temperatura interna, meio e externa"),_("Pressão atual e fria sugerida"),_("Desgaste em % e por hora")]],
+ ["tyressimple","carro",_("Pneus e freios simples"),_("Quatro rodas com a temperatura do pneu e do freio: azul frio, verde no ponto, vermelho quente."),[_("Só cores: frio, no ponto, quente")],1],
+ ["fuel","carro",_("Combustível"),_("Consumo médio, quanto falta e quanto abastecer."),[_("Voltas que ainda dá"),_("Quanto abastecer na próxima parada")]],
+ ["fuelsimple","carro",_("Combustível simples"),_("Litros no tanque, voltas que ainda dá e quanto falta para terminar a corrida."),[_("Três números grandes")],1],
+ ["pitassist","carro",_("Assistente de box"),_("No pit lane: limitador, velocidade, o que está no MFD, parada obrigatória, janela e onde você volta à pista."),[_("Aviso de limitador"),_("O que está marcado no MFD"),_("Onde você volta à pista")]],
+ ["radar","trafego",_("Radar"),_("Carros em volta do seu, vistos de cima e na cor da classe, com o lado aceso quando alguém está ao lado e aviso de quem chega rápido por trás."),[_("Vista de cima, com número do carro"),_("Seta para quem chega rápido")]],
+ ["blindspot","trafego",_("Ponto cego"),_("Duas barras nas laterais que acendem quando tem carro ao seu lado."),[_("Discreto, nas bordas da tela"),_("Afastado nas três telas")]],
+ ["overtake","trafego",_("Ultrapassagem"),_("Avisa quando alguém chega rápido por trás, um carro de classe mais rápida se aproxima ou vão te dar uma volta."),[_("Aviso antes de ser surpreendido")]],
+ ["traffic","trafego",_("Aviso de tráfego"),_("Avisa quem de outra classe chega por trás e quem de outra classe você vai alcançar, com o tempo até isso."),[_("Feito para corridas multiclasse"),_("Tempo até o encontro")]],
+ ["flags","pista",_("Bandeiras"),_("Bandeira atual em destaque, com o que ela pede, e os setores com amarela."),[_("O que a bandeira pede"),_("Setores com amarela")]],
+ ["weather","pista",_("Clima"),_("Chuva agora e previsão para 10 e 30 minutos, temperaturas, aderência e vento."),[_("Previsão em 10 e 30 minutos"),_("Ar, pista e aderência")]],
+ ["map","pista",_("Mapa da pista"),_("Traçado da pista com a posição de todos os carros. O desenho aparece depois da sua primeira volta."),[_("Pode seguir o seu carro com zoom"),_("Mini-setores pintados no traçado")]],
+ ["events","pista",_("Feed de eventos"),_("Acidentes, penalidades e voltas mais rápidas da sessão, o mais novo em cima, com filtros por classe e por carros perto."),[_("Filtro por classe"),_("Só os carros perto de você")]],
+ ["radio","eng",_("Rádio do engenheiro"),_("Mensagens que o engenheiro manda pelo pit wall, também faladas com voz de rádio."),[_("Texto do que o engenheiro falou"),_("Mensagens do engenheiro real")]],
+ ["heartrate","eng",_("Batimentos"),_("Seus batimentos vindos do relógio (PitSense Watch), com média, mínimo, máximo e gráfico dos últimos minutos."),[_("Gráfico dos últimos minutos"),_("Média, mínimo e máximo")]],
+ ["pcsimple","pc",_("PC simples"),_("O básico do seu computador numa faixa pequena: FPS, placa de vídeo, processador e memória."),[_("Em linha ou em coluna"),_("Fica amarelo ou vermelho perto do limite")],1],
+ ["pcfull","pc",_("PC completo"),_("Cada dado do seu computador com gráfico e os números atual, mínimo, médio e máximo. Você escolhe quais aparecem."),[_("Até 13 dados, cada um com o seu gráfico"),_("Temperatura, energia, uso e memória"),_("O FPS e a temperatura do processador usam um medidor opcional")]],
+];
+
+/* ---------- cards do pit wall ---------- */
+const PW_CATS=[["corrida",_("Corrida")],["carro",_("Carro e pilotagem")],["estr",_("Estratégia")],["equipe",_("Equipe e histórico")]];
+const PW=[
+ ["standings","corrida",_("Classificação"),_("Posições com classe, carro, voltas, gap para o líder, intervalo, última e melhor volta, paradas e pneus.")],
+ ["relative","corrida",_("Relativo"),_("Carros logo à frente e atrás na pista, com a diferença em segundos.")],
+ ["timing","corrida",_("Volta atual"),_("Volta atual, prevista, última, melhor, setor, recorde do histórico, delta e melhores setores.")],
+ ["sessionbox","corrida",_("Sessão"),_("Posição, volta, tempo restante, gaps, penalidade, parada obrigatória, stint e janela de pit.")],
+ ["clockbig","corrida",_("Relógio"),_("Tempo que resta, hora na pista e volta, em números grandes.")],
+ ["lane","corrida",_("Faixa da pista"),_("Todos os carros numa faixa pela posição na volta, com os carros no box.")],
+ ["map","corrida",_("Mapa ao vivo"),_("Mapa da pista com a posição dos carros.")],
+ ["battle","corrida",_("Batalha"),_("Carro à frente e atrás: diferença, quanto muda por volta e em quantas voltas alcança.")],
+ ["compare","corrida",_("Comparar pilotos"),_("Escolha carros e compare última volta, melhor volta, setores, diferença na pista e tendência.")],
+ ["pace","corrida",_("Ritmo dos rivais"),_("Média das últimas voltas dos rivais perto de você.")],
+ ["gaps","corrida",_("Diferenças volta a volta"),_("Gráfico da diferença para o carro da frente e o de trás.")],
+ ["traffic","corrida",_("Tráfego multiclasse"),_("Quem chega por trás, quem você vai alcançar, carros a ±5 s e carros no box.")],
+ ["feed","corrida",_("Feed de eventos"),_("Acidentes, penalidades, voltas mais rápidas, bandeira verde e fim da sessão.")],
+ ["records","corrida",_("Recordes"),_("Melhor volta, volta ideal, média das 5 melhores, melhores setores e voltas gravadas.")],
+ ["tyres","carro",_("Pneus e freios"),_("Temperatura, pressão e desgaste dos 4 pneus e freios.")],
+ ["brakes","carro",_("Freio e tração"),_("Pressão por roda, travadas, patinadas, pico e duração da frenagem, ABS e TC.")],
+ ["balance","carro",_("Equilíbrio por curva"),_("Medidor ao vivo, média da volta, volta anterior e tabela por curva.")],
+ ["drive","carro",_("Pilotagem"),_("Pedais, volante e velocidade da volta em gráfico.")],
+ ["systems","carro",_("Eletrônica"),_("TC, ABS, mapa do motor e eletrônica.")],
+ ["damage","carro",_("Danos"),_("Danos na carroceria e na suspensão.")],
+ ["delta","carro",_("Delta ao vivo"),_("Diferença para a melhor volta ao vivo e os 3 setores coloridos.")],
+ ["laps","carro",_("Voltas da sessão"),_("Tempos das voltas da sessão.")],
+ ["consist","carro",_("Consistência"),_("Desvio, diferença entre melhor e pior, melhor sequência de 5 e gráfico das voltas.")],
+ ["heart","carro",_("Batimentos"),_("Batimentos do piloto vindos do relógio, com média, mínimo, máximo e gráfico de 15 minutos.")],
+ ["pc","carro",_("PC do piloto"),_("FPS, placa de vídeo, processador e memória do computador do piloto, com gráficos de FPS e de temperatura.")],
+ ["pcalert","carro",_("Alerta do PC"),_("Verde com o computador do piloto bem. Vermelho, com o valor, quando ele passa do limite.")],
+ ["pcwatch","carro",_("Avisos do PC"),_("Quanto falta para o limite em cada item do computador do piloto, e o que já passou nesta sessão.")],
+ ["fuel","estr",_("Combustível"),_("Média, voltas restantes, autonomia, necessário até o fim, quanto abastecer e economia para não parar.")],
+ ["plan","estr",_("Plano de parada"),_("Combustível, pneus e pressões da próxima parada.")],
+ ["timeline","estr",_("Linha do tempo até o fim"),_("Janela de parada, combustível e fim do stint até o fim da prova.")],
+ ["tyreplan","estr",_("Estimativa de desgaste"),_("Estimativa de desgaste dos pneus até o fim.")],
+ ["rejoin","estr",_("Se parar agora"),_("Posição em que você volta se parar agora.")],
+ ["pits","estr",_("Movimento de pit"),_("Quem está no box agora, onde você volta e o histórico de paradas.")],
+ ["stint","estr",_("Stint e piloto"),_("Voltas no stint, ritmo médio, melhor do stint, consistência, tempo de piloto e paradas.")],
+ ["swap","estr",_("Troca de piloto"),_("Quando trocar, combustível, pneus, reparo, pista, rivais e a lista do que fazer na parada.")],
+ ["stints","estr",_("Plano e pilotos"),_("Próxima parada, pedidos e a tabela do plano por stint.")],
+ ["stops","estr",_("Comparar paradas"),_("Para cada volta possível: onde você volta, carro à frente e atrás, tráfego e quanto abastecer.")],
+ ["radio","equipe",_("Rádio"),_("Botões e mensagem livre para falar com o piloto, e as respostas dele na mesma lista.")],
+ ["pitplan","equipe",_("Plano de box"),_("Manda combustível e pneus da próxima parada. O piloto aceita ou recusa no botão.")],
+ ["englog","equipe",_("Log do engenheiro"),_("Tudo o que o engenheiro falou no rádio, com a hora.")],
+ ["racelog","equipe",_("Histórico da corrida"),_("Paradas, toques, punições, posições e bandeiras da sua corrida, volta a volta.")],
+ ["flags","equipe",_("Bandeiras e incidentes"),_("Bandeira agora, penalidade, volta válida, voltas inválidas e histórico.")],
+ ["weather","equipe",_("Clima"),_("Ar, pista, aderência, chuva agora, em 10 e 30 minutos, vento e condição.")],
+];
+
+/* ---------- o que o engenheiro virtual fala: [ícone, assunto, explicação, áudio, fala] ---------- */
+const SAYS=[
+ ["⛽",_("Combustível e paradas"),_("Consumo, voltas que dá, quanto abastecer e o que fazer em cada parada."),"combustivel",_("Combustível para 7 voltas. Planeja a parada.")],
+ ["🛞",_("Pneus e freios"),_("Desgaste, temperatura, pneus frios, pressões fora do ponto e freio quente ou frio demais."),"pneus",_("Pressões altas, 0,6 psi acima. Tira na próxima parada.")],
+ ["🏁",_("Rivais e gaps"),_("Quem você alcança, quem chega em você, ritmo e rival entrando no box."),"rivais",_("Tirando 3 décimos por volta do 44. Alcança em 5 voltas.")],
+ ["🚩",_("Bandeiras, punições e dano"),_("Punição com o motivo, limitador esquecido, carro parado à frente e o custo do dano."),"bandeiras",_("Carro parado à frente, uns 300 metros. Cuidado.")],
+ ["🌧️",_("Clima"),_("Chuva chegando, pista secando e a hora de trocar para chuva ou seco."),"clima",_("Tem chuva chegando em 10 minutos, confira o composto.")],
+ ["🏆",_("Fim e endurance"),_("Aviso antes do fim do stint e um resumo falado no fim da corrida."),"fim",_("Fim de corrida, P3. Ganhou 5 posições. Melhor volta 1 minuto e 48,4. Uma parada. Corrida limpa, sem toques. Bom trabalho.")],
+];
+const FALA={spotter:_("Carro à esquerda. Limpo."),dica:_("Dica: em Lesmo 1 você perde 0,24 em média para o seu melhor ali. Você freia 12 metros antes da sua referência. Pode ser a causa.")};
+
+/* ---------- exemplo: uma corrida com o PitSense. As falas (aqui e no resto do site) são as frases do app, com números de exemplo;
+   os áudios em audio/ foram feitos com as mesmas vozes e o mesmo efeito de rádio ---------- */
+const STORY=[
+ [_("Antes da corrida"),_("Tudo pronto em uma tela"),_("Em PREPARAR, escolha o tipo de corrida. O PitSense confere o jogo, os overlays, o engenheiro e o plano, e mostra só o que falta."),"passo-preparar"],
+ [_("No grid"),_("O briefing"),_("Duração, paradas, litros e quem vigiar: na tela, no celular ou falado sozinho antes da largada."),"virtual-briefing",["briefing",_("Corrida de 60 minutos, cerca de 33 voltas. 1 parada. Largue com 63 litros. Vigie o 44: larga atrás e foi 2 décimos mais rápido.")],"virtual"],
+ [_("Volta 1"),_("Alguém ao seu lado"),_("Na largada não dá tempo de olhar o espelho. O spotter fala na hora, e o Radar e o Ponto cego mostram o mesmo carro."),"virtual-spotter",["spotter",_("Carro à esquerda. Limpo.")],"virtual"],
+ [_("Volta 13"),_("A caça ao carro da frente"),_("Os overlays mostram a diferença. O engenheiro faz a conta: quanto você tira por volta e quando alcança."),"inicio-abertura",["rivais",_("Tirando 3 décimos por volta do 44. Alcança em 5 voltas.")],"overlays"],
+ [_("Volta 17"),_("A parada no box"),_("O engenheiro da equipe manda o plano, você aceita num botão do volante e o PitSense acerta o MFD, a tela de box do ACC."),"real-plano",["boxpronto",_("Box pronto: 48 litros.")],"real"],
+ [_("Bandeirada"),_("O resultado"),_("O resumo sai falado no rádio, e o cartão da corrida fica pronto para salvar, copiar ou mandar ao Discord."),"mais-cartao",["fim",_("Fim de corrida, P3. Ganhou 5 posições. Melhor volta 1 minuto e 48,4. Uma parada. Corrida limpa, sem toques. Bom trabalho.")]],
+ [_("Depois"),_("Onde ficou o tempo"),_("O relatório aponta a curva, quanto ela custa por volta e o que treinar, com uma meta em número."),"analise-relatorio",null,"analise"],
+];
+
+/* ---------- monte a sua tela: [overlay, x, y, largura (em % da tela), ligado, e o mesmo no celular] ---------- */
+const LAB=[
+ ["relative",2,3.5,25,1,[2,3,46,1]],["delta",41.5,3.5,17,1,[60,3,38,1]],["map",84.5,3.5,13,1,[70,30,27,0]],["radar",43,36,14,1,[38,34,24,0]],
+ ["dashboard",35.5,64,29,1,[2,52,56,1]],["tyressimple",2.5,76,19,1,[2,70,40,0]],["fuelsimple",81,73,16.5,1,[64,66,33,1]],
+ ["standings",2,30,27,0,[2,3,44,0]],["flags",40.5,20.5,19,0,[34,4,32,0]],["radio",72.5,33,25,0,[48,34,50,0]],["weather",70,54,27.5,0,[40,40,58,0]]];
+
+/* ---------- imagens: largura e altura de cada uma (installer/site-imagens.mjs); w/NOME.webp inteira, w/NOME-m.webp com 800 px ---------- */
+const IMG=/*IMG*/{"analise-curvas":[1720,690],"analise-diagnostico":[2160,1350],"analise-minisetores":[1730,950],"analise-pc":[2160,1350],"analise-player":[2160,1350],"analise-relatorio":[2160,1350],"analise-tela":[2160,1350],"baixar-licenca":[1120,1167],"card-balance":[1598,894],"card-battle":[1176,576],"card-brakes":[1598,894],"card-clockbig":[1176,576],"card-compare":[3184,894],"card-consist":[1598,894],"card-damage":[1176,680],"card-delta":[1176,576],"card-drive":[3184,894],"card-englog":[1598,1168],"card-feed":[1598,1776],"card-flags":[1176,840],"card-fuel":[1176,757],"card-gaps":[1862,894],"card-heart":[1176,656],"card-lane":[3184,894],"card-laps":[1598,600],"card-map":[1334,1776],"card-pace":[1862,894],"card-pc":[1246,926],"card-pcalert":[970,462],"card-pcwatch":[1302,944],"card-pitplan":[1176,584],"card-pits":[1176,772],"card-plan":[1176,576],"card-racelog":[1598,1188],"card-radio":[1598,1776],"card-records":[1598,894],"card-rejoin":[1176,576],"card-relative":[1176,689],"card-sessionbox":[1176,606],"card-standings":[2256,1461],"card-stint":[1176,576],"card-stints":[3184,935],"card-stops":[3184,894],"card-swap":[1176,576],"card-systems":[1176,586],"card-timeline":[3184,600],"card-timing":[1176,749],"card-traffic":[3184,894],"card-tyreplan":[1598,600],"card-tyres":[1598,1776],"card-weather":[1176,582],"celular-botoes":[1629,735],"celular-dash":[1629,735],"celular-mfd":[768,1698],"celular-painel":[768,1698],"celular-pc":[1629,735],"celular-pitwall":[1600,720],"celular-tela":[2160,1350],"estrategia-config":[780,730],"estrategia-plano":[2160,1350],"estrategia-vivo":[2400,1350],"historico-corrida":[1538,538],"historico-gravacoes":[2160,1350],"historico-retomar":[1400,700],"historico-tela":[2160,1350],"historico-voltas":[1430,960],"inicio-abertura":[1600,1000],"inicio-celular":[1600,1000],"inicio-engenheiros":[1600,1000],"mais-aovivo-pc":[1365,853],"mais-captura":[1200,1030],"mais-cartao":[1600,900],"mais-demo":[1000,204],"mais-desempenho":[1340,745],"mais-discord":[870,340],"mais-feedback":[920,590],"mais-historico-pc":[1352,845],"mais-levar":[1000,206],"mais-setups":[990,619],"mais-simples":[1000,296],"mais-streamdeck":[1090,180],"overlay-balance":[524,440],"overlay-blindspot":[1256,440],"overlay-brakegrip":[425,439],"overlay-dashboard":[872,516],"overlay-delta":[600,282],"overlay-events":[716,121],"overlay-flags":[559,224],"overlay-fuel":[500,405],"overlay-fuelsimple":[380,220],"overlay-gforce":[384,467],"overlay-heartrate":[729,245],"overlay-inputs":[720,539],"overlay-laps":[491,359],"overlay-map":[524,575],"overlay-minisectors":[560,177],"overlay-overtake":[619,139],"overlay-pcfull":[1133,670],"overlay-pcsimple":[1168,92],"overlay-pitassist":[885,388],"overlay-radar":[368,368],"overlay-radio":[720,298],"overlay-relative":[868,435],"overlay-relativesimple":[472,318],"overlay-sectors":[691,269],"overlay-session":[596,168],"overlay-simpledash":[1001,243],"overlay-standings":[1268,1099],"overlay-standingssimple":[472,507],"overlay-trackbar":[956,136],"overlay-traffic":[668,109],"overlay-tyres":[828,564],"overlay-tyressimple":[608,290],"overlay-weather":[1429,442],"overlays-borda":[2160,1350],"overlays-layouts":[2160,1350],"overlays-opcoes":[1600,1000],"overlays-tela":[2160,1350],"passo-instalar":[2160,1350],"passo-pista":[1600,1000],"passo-preparar":[2160,1350],"pitwall-editor":[2160,1350],"pitwall-tela":[2400,1350],"pitwall-tv":[2400,1350],"pitwall-unidades":[1370,800],"real-comandos":[1600,1000],"real-compartilhar":[2160,1350],"real-plano":[1040,1048],"real-radio":[2160,1350],"real-tela":[2160,1350],"relogio":[780,900],"virtual-avisos-pc":[1104,900],"virtual-briefing":[1570,860],"virtual-spotter":[1600,1000],"virtual-tela":[2160,1350],"virtual-treino":[980,500],"virtual-vozes":[2160,1350]}/*FIM*/;
+// A mesma foto usada com dois nomes: um arquivo só.
+const ALIAS={"inicio-pitwall":"pitwall-tela","inicio-estrategia":"estrategia-vivo","inicio-analise":"card-drive","inicio-historico":"card-racelog","inicio-real":"card-pitplan","inicio-virtual":"overlay-radio","inicio-overlays":"overlay-dashboard","estrategia-paradas":"card-stops","estrategia-stints":"card-stints","analise-equilibrio":"card-balance"};
+const esc=t=>String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;"),src=n=>IMG[n]?`img/w/${n}.webp`:`img/${n}.png`;
+// O navegador baixa a menor que ainda fica nítida. "auto": o tamanho real na página; quem não conhece usa o resto da conta.
+const SZ={big:"auto, (max-width:980px) 92vw, 620px",card:"auto, (max-width:980px) 92vw, 380px",thumb:"auto, (max-width:560px) 46vw, 300px"};
+const setOf=n=>{const s=IMG[n];return s&&s[0]>1000?[`img/w/${n}-m.webp 800w`,...(s[0]>1600?[`img/w/${n}-g.webp 1280w`]:[]),`${src(n)} ${s[0]}w`].join(", "):""};
+const attrs=(n,sizes)=>(IMG[n]?`width="${IMG[n][0]}" height="${IMG[n][1]}" `:"")+(setOf(n)?`sizes="${sizes}" srcset="${setOf(n)}" `:"")+`src="${src(n)}"`;
+// Uma captura do app: "first" é a da abertura da página, que o navegador baixa antes de todas.
+function shotHtml(file,label,mode,sizes=SZ.big,first){
+  const n=ALIAS[file]||file,s=IMG[n];
+  return `<div class="shot${mode?" "+mode:""}"${mode==="fit"?" data-fit":""}${s?` data-r="${(s[0]/s[1]).toFixed(3)}"`:""}><div class="bar"><i></i><i></i><i></i></div><img alt="${esc(label)}" data-img="${n}" decoding="async" ${first?'fetchpriority="high"':'loading="lazy"'} ${attrs(n,first?sizes.replace("auto, ",""):sizes)}></div>`;
+}
+
+/* ---------- pedaços prontos da página: o gerador põe cada um no elemento com o mesmo id ---------- */
+const sayHtml=(id,text)=>`<div class="quote"><button class="play" type="button" data-voz="${LANG}-${id}" aria-label="${_("Ouvir")}">▶</button><span>“${text}”</span></div>`;
+const NAMES={overlays:_("Overlays"),virtual:_("Engenheiro virtual"),real:_("Engenheiro real"),analise:_("Análise")};
+const PIL=[["overlays",_("Overlays"),f(_("{n} janelas por cima do jogo, cada uma explicada."),OV.length)],["virtual",_("Engenheiro virtual"),_("Rádio com voz, spotter e treino.")],["real",_("Engenheiro real"),_("Voz, mensagens e plano de box, mesmo de longe.")],["pitwall",_("Pit wall"),f(_("{n} cards para a equipe, até na TV."),PW.length)],["estrategia",_("Estratégia"),_("Combustível, pneus e endurance ao vivo.")],["historico",_("Histórico"),_("Cada corrida gravada, volta a volta.")],["analise",_("Análise"),_("Curva por curva, com relatório.")],["celular",_("Celular e relógio"),_("Box pelo celular e batimentos.")]];
+const VOICES=[["cadu",_("Português")],["claude",_("Espanhol")],["john",_("Inglês")],["norman",_("Inglês")],["bryce",_("Inglês")]];
+const listHtml=(list,prefix)=>list.map(o=>`<div class="item" tabindex="0" role="button" data-id="${o[0]}" data-c="${o[1]}">${shotHtml(prefix+o[0],o[2],"fit",SZ.thumb)}<div class="tx"><h4>${o[2]}${o[5]?' <span class="badge o">'+_("simples")+'</span>':""}</h4><p>${o[3]}</p></div></div>`).join("")+`<div class="idea" hidden><b>${_("Faltou algum?")}</b><span>${_("Mande a sua ideia pelo app, em Feedback. A resposta chega por lá.")}</span></div>`;
+const filHtml=(list,cats)=>[["all",_("Todos")],...cats].map(c=>`<button type="button" data-c="${c[0]}" aria-pressed="${c[0]==="all"}"${c[0]==="all"?' class="on"':""}>${c[1]}<span>${c[0]==="all"?list.length:list.filter(o=>o[1]===c[0]).length}</span></button>`).join("");
+const ovName=id=>OV.find(o=>o[0]===id)[2];
+/* novidades: usado também na página aberta, para mostrar todas */
+const verDate=s=>{if(!s)return"";const [y,m,d]=s.split("-").map(Number);return new Intl.DateTimeFormat(document.documentElement.lang,{day:"numeric",month:"short",year:"numeric"}).format(new Date(y,m-1,d))};
+const verHtml=list=>list.map((x,i)=>`<div class="ver"><div class="vh"><b>${esc(x.v)}</b><span class="d">${verDate(x.d)}</span>${i?"":`<span class="badge o">${_("mais nova")}</span>`}</div><ul class="pts">${x.n.map(n=>`<li>${esc(n)}</li>`).join("")}</ul></div>`).join("");
+const verMore=n=>f(_("Mostrar todas as {n} versões"),n);
+const OUT=(ver,setup)=>({
+ facts:[[OV.length,_("overlays")],[PW.length,_("cards de pit wall")],["5",_("vozes")],["3",_("idiomas")]].map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join(""),
+ pillars:PIL.map(p=>`<a class="card link" href="${at(p[0])}">${shotHtml("inicio-"+p[0],p[1],"fit",SZ.thumb)}<h3>${p[1]}</h3><p>${p[2]}</p><span class="go">${_("Ver →")}</span></a>`).join(""),
+ story:STORY.map((s,i)=>`<div class="st${i?"":" on"}"><button type="button" aria-expanded="${!i}"><span>${s[0]}</span><b>${s[1]}</b></button><div class="pn"><p>${s[2]}</p>${s[4]?sayHtml(...s[4]):""}${s[5]?`<a class="go" href="${at(s[5])}">${f(_("Ver em {n} →"),NAMES[s[5]])}</a>`:""}${shotHtml(s[3],s[1])}</div></div>`).join(""),
+ saysList:SAYS.map(s=>`<div class="card"><h3><span class="ico">${s[0]}</span>${s[1]}</h3><p>${s[2]}</p>${sayHtml(s[3],s[4])}</div>`).join(""),
+ voices:VOICES.map(v=>`<div class="voice"><button class="play" type="button" data-voz="voz-${v[0]}" aria-label="${_("Ouvir")}">▶</button><div><b>${v[0][0].toUpperCase()+v[0].slice(1)}</b><span>${v[1]}</span></div></div>`).join(""),
+ ovFilters:filHtml(OV,OV_CATS),ovList:listHtml(OV,"overlay-"),pwFilters:filHtml(PW,PW_CATS),pwList:listHtml(PW,"card-"),
+ stage:LAB.map(l=>`<img class="ov" data-ov="${l[0]}" alt="${ovName(l[0])}" title="${ovName(l[0])}" tabindex="0" draggable="false" loading="lazy" style="left:${l[1]}%;top:${l[2]}%;width:${l[3]}%"${l[4]?"":" hidden"} ${attrs("overlay-"+l[0],"30vw")}>`).join(""),
+ labChips:LAB.map(l=>`<button type="button" data-ov="${l[0]}" aria-pressed="${!!l[4]}">${ovName(l[0])}</button>`).join("")+`<button type="button" class="back">${_("Voltar ao começo")}</button>`,
+ verFacts:(all=>[[ver.pc.length,_("versões para Windows")],[ver.cel.length,_("versões do app de celular")],[verDate(all[all.length-1]),_("última versão")],[verDate(all[0]),_("primeira versão")]].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join(""))([...ver.pc,...ver.cel].map(x=>x.d).filter(Boolean).sort()),
+ verKinds:`<button type="button" data-k="pc" class="on" aria-pressed="true">${_("PitSense para Windows")}<span>${ver.pc.length}</span></button><button type="button" data-k="cel" aria-pressed="false">${_("App de celular")}<span>${ver.cel.length}</span></button>`,
+ verList:verHtml(ver.pc.slice(0,10)),
+ "#INSTALADOR":setup?f(_("Versão {n}"),setup.v)+" · "+verDate(setup.d)+" · "+f(_("cerca de {n} MB"),Math.round(setup.size/1e6))+". "+_("Depois de instalado, o PitSense se atualiza sozinho."):_("Sempre a versão mais recente. Depois de instalado, o PitSense se atualiza sozinho."),
+ "#SHA":setup?.sha256?`<p class="sha">${_("Para quem quiser conferir o arquivo (SHA-256):")} <code>${setup.sha256}</code></p>`:"",
+});
+/* ---------- a página aberta ---------- */
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+// Imagem de formato bem diferente da caixa (card alto, overlay pequeno): mostra inteira, sem cortar.
+function fitOne(el){
+  if(!el.dataset.r||!el.clientWidth)return;
+  const bar=el.classList.contains("bare")||el.closest(".item")?0:26,W=el.clientWidth,r=+el.dataset.r,fixed="fit" in el.dataset;
+  // A caixa desconta a barrinha de cima: nas seções grandes ela segue a imagem (não corta texto);
+  // em cards e pares a área da imagem fica 16:10, para as linhas ficarem alinhadas.
+  if(el.closest(".split,.head,.card,.step,.duo,.story")&&!el.closest(".phone,.watch,.item,.box")){
+    const ir=el.closest(".card,.step,.duo,.story")||fixed?1.6:Math.min(2.4,Math.max(1,r));
+    el.style.aspectRatio=`${W} / ${Math.round(W/ir+bar)}`;
+  }
+  if(fixed)return;
+  const box=W/Math.max(1,el.clientHeight-bar);
+  el.classList.toggle("fit",Math.abs(Math.log(r/box))>0.1);
+}
+// O convite do fim do catálogo ocupa as colunas que sobram na última linha (nenhuma: some).
+const fillRow=l=>{const i=l.querySelector(".idea"),cols=getComputedStyle(l).gridTemplateColumns.split(" ").length,k=l.querySelectorAll(".item:not([hidden])").length%cols;if(!i)return;i.hidden=!k;i.style.gridColumn=k?`span ${cols-k}`:""};
+const fitShots=()=>{$$(".shot[data-r]").forEach(fitOne);$$(".catalog").forEach(fillRow)};
+addEventListener("resize",fitShots);fitShots();
+
+/* falas com botão de ouvir */
+const AU=new Audio();AU.preload="none";let auBtn=null;
+const auIcon=on=>{if(!auBtn)return;auBtn.textContent=on?"❚❚":"▶";auBtn.setAttribute("aria-label",on?_("Pausar"):_("Ouvir"));auBtn.closest(".quote,.voice,.audio")?.classList.toggle("on",on)};
+document.addEventListener("click",e=>{const b=e.target.closest("[data-voz]");if(!b)return;
+ if(auBtn===b&&!AU.paused){AU.pause();return}
+ if(auBtn!==b){auIcon(false);auBtn=b;AU.src=`audio/${b.dataset.voz}.wav`}
+ AU.play().catch(()=>auIcon(false))});
+AU.onplay=()=>auIcon(true);
+AU.onpause=AU.onended=()=>{if(AU.paused)auIcon(false)};
+if($("#voz")){const w=$("#voz .wave i");
+ AU.ontimeupdate=()=>{w.style.width=(auBtn?.closest("#voz")&&!AU.ended&&AU.duration?AU.currentTime/AU.duration*100:0)+"%"}}
+
+/* uma corrida com o PitSense */
+$("#story")?.addEventListener("click",e=>{const b=e.target.closest(".st>button");if(!b)return;AU.pause();
+ $$("#story .st").forEach(x=>{const on=x===b.parentElement;x.classList.toggle("on",on);x.firstElementChild.setAttribute("aria-expanded",on)});
+ fitShots();b.scrollIntoView({block:"nearest"})});
+/* e mais: os 6 primeiros, e o resto a pedido */
+{const b=$("#maisAll");if(b)b.onclick=()=>{$("#maisList").classList.remove("few");b.remove();fitShots()}}
+
+/* monte a sua tela: ligar, desligar e arrastar */
+if($("#stage")){const S=$("#stage"),C=$("#labChips"),small=()=>innerWidth<=560;let z=1,was=small();
+ const put=(o,x,y)=>{const mx=100-o.offsetWidth/S.clientWidth*100,my=100-o.offsetHeight/S.clientHeight*100;o.style.left=Math.max(0,Math.min(x,mx))+"%";o.style.top=Math.max(0,Math.min(y,my))+"%"};
+ const count=()=>C.querySelectorAll("[data-ov]").forEach(b=>b.setAttribute("aria-pressed",!S.querySelector(`.ov[data-ov=${b.dataset.ov}]`).hidden));
+ const reset=()=>{was=small();LAB.forEach(l=>{const [x,y,w,on]=was?l[5]:l.slice(1,5),o=S.querySelector(`.ov[data-ov=${l[0]}]`);o.hidden=!on;Object.assign(o.style,{left:x+"%",top:y+"%",width:w+"%",zIndex:1})});count()};
+ C.onclick=e=>{const b=e.target.closest("button");if(!b)return;if(!b.dataset.ov)return reset();const o=S.querySelector(`.ov[data-ov=${b.dataset.ov}]`);o.hidden=!o.hidden;o.style.zIndex=++z;put(o,parseFloat(o.style.left),parseFloat(o.style.top));count()};
+ S.addEventListener("pointerdown",e=>{const o=e.target.closest(".ov");if(!o||e.button)return;e.preventDefault();o.focus({preventScroll:true});o.setPointerCapture(e.pointerId);o.classList.add("drag");o.style.zIndex=++z;
+  const r=S.getBoundingClientRect(),b=o.getBoundingClientRect(),dx=e.clientX-b.left,dy=e.clientY-b.top;
+  const move=m=>put(o,(m.clientX-dx-r.left)/r.width*100,(m.clientY-dy-r.top)/r.height*100),up=()=>{o.removeEventListener("pointermove",move);o.removeEventListener("pointerup",up);o.removeEventListener("pointercancel",up);o.classList.remove("drag")};
+  o.addEventListener("pointermove",move);o.addEventListener("pointerup",up);o.addEventListener("pointercancel",up)});
+ S.addEventListener("keydown",e=>{const o=e.target.closest(".ov"),d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(!o||!d)return;e.preventDefault();put(o,parseFloat(o.style.left)+d[0],parseFloat(o.style.top)+d[1])});
+ addEventListener("resize",()=>{if(small()!==was)reset()});if(was)reset()}
+
+/* catálogos com filtro; clicar abre a janela de detalhe */
+const D=$("#modal");let M={};
+function catalog(list,cats,listEl,filEl,prefix,kind){
+  if(!listEl)return;let cur="all";
+  filEl.onclick=e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.c;filEl.querySelectorAll("button").forEach(x=>{x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b)});
+   listEl.querySelectorAll(".item").forEach(x=>x.hidden=cur!=="all"&&x.dataset.c!==cur);fitShots()};
+  listEl.onclick=e=>{const x=e.target.closest(".item");if(!x)return;const items=list.filter(o=>cur==="all"||o[1]===cur);openModal(items,items.findIndex(o=>o[0]===x.dataset.id),cats,prefix,kind)};
+}
+catalog(OV,OV_CATS,$("#ovList"),$("#ovFilters"),"overlay-",_("Overlay"));
+catalog(PW,PW_CATS,$("#pwList"),$("#pwFilters"),"card-",_("Card do pit wall"));
+document.addEventListener("keydown",e=>{const t=e.target;if((e.key==="Enter"||e.key===" ")&&t.matches?.('.item[role="button"]')){e.preventDefault();t.click()}});
+function openModal(items,i,cats,prefix,kind){
+  M={items,i,cats,prefix,kind};const o=items[i];
+  $("#mShot").innerHTML=shotHtml(prefix+o[0],o[2],"fit","(max-width:980px) 92vw, 560px");
+  $("#mCat").textContent=kind+" · "+cats.find(c=>c[0]===o[1])[1];
+  $("#mName").textContent=o[2];$("#mDesc").textContent=o[3];
+  $("#mPts").innerHTML=(o[4]||[]).map(p=>`<li>${p}</li>`).join("");
+  if(!D.open)D.showModal();
+}
+if(D){const step=d=>openModal(M.items,(M.i+d+M.items.length)%M.items.length,M.cats,M.prefix,M.kind);
+ $("#mPrev").onclick=()=>step(-1);$("#mNext").onclick=()=>step(1);$("#mClose").onclick=()=>D.close();
+ D.onclick=e=>{if(e.target===D)D.close()};
+ D.addEventListener("keydown",e=>{if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)})}
+/* ampliar uma tela (fora dos cards que abrem outra coisa) */
+const Z=$("#zoom");
+document.addEventListener("click",e=>{const img=e.target.closest(".shot img");if(!img||img.closest("a,.item"))return;
+ const zi=Z.firstElementChild,[iw,ih]=IMG[img.dataset.img]||[img.naturalWidth,img.naturalHeight],r=iw/ih,pan=innerWidth<700&&r>1.15;
+ zi.src=src(img.dataset.img);zi.alt=img.alt;Z.classList.toggle("pan",pan);
+ zi.style.height=pan?Math.round(Math.min(innerHeight*.6,ih,innerWidth*2.6/r))+"px":"";
+ Z.showModal();Z.scrollLeft=0});
+Z.onclick=()=>Z.close();
+
+/* novidades: as 10 primeiras já vêm na página; as outras, de versoes/IDIOMA.json (installer/site-versoes.mjs) */
+if($("#verList")){let kind="pc",all=false,data=null;const more=$("#verMore"),box=$("#verList");
+ const draw=()=>{const l=data[kind];box.innerHTML=verHtml(all?l:l.slice(0,10));more.hidden=all||l.length<=10;more.textContent=verMore(l.length)};
+ const load=()=>data?Promise.resolve(draw()):fetch(`versoes/${LANG}.json`).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{data=d;draw()}).catch(()=>{box.innerHTML=`<p class="vmsg">${_("Não foi possível carregar as versões agora. Tente de novo em instantes.")}</p>`});
+ $("#verKinds").onclick=e=>{const b=e.target.closest("button");if(!b)return;kind=b.dataset.k;all=false;$$("#verKinds button").forEach(x=>{x.classList.toggle("on",x===b);x.setAttribute("aria-pressed",x===b)});load()};
+ more.onclick=()=>{all=true;load()}}
+
+/* baixar: quem clica já vê o que o Windows vai perguntar */
+$("#dl")?.addEventListener("click",()=>{$("#aviso").open=true});
+
+/* idioma: a escolha fica guardada; quem não lê português recebe um convite, sem trocar de página sozinho */
+const keep=v=>{try{localStorage.setItem("pitsense-lang",v)}catch(e){}};
+$$(".langs a").forEach(a=>a.onclick=()=>keep(a.dataset.lang));
+if(LANG==="pt"){let w=null;try{w=localStorage.getItem("pitsense-lang")}catch(e){}
+ const ls=(navigator.languages||[navigator.language]).map(x=>String(x||"").slice(0,2).toLowerCase());
+ if(!w)w=ls.includes("pt")?"pt":ls.find(x=>x==="en"||x==="es")||"en";
+ if(w==="en"||w==="es"){const b=document.createElement("div"),a=document.createElement("a"),x=document.createElement("button");
+  b.className="lbar";b.lang=w;a.href=$(`.langs a[data-lang=${w}]`).href;a.textContent=w==="en"?"Read this page in English →":"Leer esta página en español →";a.onclick=()=>keep(w);
+  x.type="button";x.textContent="×";x.setAttribute("aria-label",w==="en"?"Close":"Cerrar");x.onclick=()=>{keep("pt");b.remove()};b.append(a,x);document.body.prepend(b)}}
+
+/* menu completo: aparece quando as páginas não cabem na largura */
+const MB=$("#menuBtn"),MP=$("#menu"),menu=on=>{MP.classList.toggle("on",on);MB.setAttribute("aria-expanded",on)};
+MB.onclick=()=>menu(!MP.classList.contains("on"));
+document.addEventListener("click",e=>{if(!e.target.closest("header")||e.target.closest("#menu a"))menu(false)});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")menu(false)});
+const fitTabs=()=>{const r=$("#tabrow"),t=$("#tabs"),b=t.querySelector("[aria-current]");r.classList.remove("over");r.classList.toggle("over",t.scrollWidth>t.clientWidth+1);
+ if(b)t.scrollLeft+=b.getBoundingClientRect().left-t.getBoundingClientRect().left-(t.clientWidth-b.offsetWidth)/2};
+addEventListener("resize",fitTabs);fitTabs();document.fonts?.ready.then(fitTabs);
+/* endereço com #parte: acerta o ponto depois de medir as imagens */
+{const e=location.hash.length>1&&document.getElementById(location.hash.slice(1));if(e){if(e.tagName==="DETAILS")e.open=true;e.scrollIntoView({behavior:"instant"})}}
