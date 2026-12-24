@@ -2,6 +2,22 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.43.1",
+   "d": "2026-12-24",
+   "n": [
+    "Pit buttons: bodywork, suspension, driver and tyres only change what you asked for, with or without \"Change tyres\" and \"Change brakes\" ticked.",
+    "ACC keys: the ones PitSense created that got mixed up (ABS + also changed TC) are replaced when you open the app with the game closed. The wheel and the keys you chose stay the same.",
+    "Engineer: mandatory pit window at the right time, and a warning when the stop did not count.",
+    "Engineer: the limiter warning cuts other messages and comes before the pit line, from the second entry on.",
+    "Engineer: says when a tyre is punctured instead of only saying it is hot. No fuel messages before the start, and no strategy after the end or a disqualification.",
+    "Race: the report, the card and the list show whether you finished, did not finish or were disqualified, and why.",
+    "Overlays: go back to the right place when you join or split the screens (Eyefinity or Surround).",
+    "Engineer voice: no longer silent when the voice file takes long to be ready.",
+    "Start with ACC: works again when the Windows entry goes missing.",
+    "HELP: JUST ONE TOPIC now has cards, easier to read."
+   ]
+  },
+  {
    "v": "0.43.0",
    "d": "2026-12-24",
    "n": [

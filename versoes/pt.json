@@ -2,6 +2,22 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.43.1",
+   "d": "2026-12-24",
+   "n": [
+    "Botões de box: carroceria, suspensão, piloto e pneus mexem só no que você pediu, com ou sem \"Trocar pneus\" e \"Trocar freios\" marcados.",
+    "Teclas do ACC: as que o PitSense criou e se misturavam (ABS + também mexia no TC) são trocadas quando você abre o app com o jogo fechado. O volante e as teclas que você escolheu não mudam.",
+    "Engenheiro: janela de parada obrigatória na hora certa, e aviso quando a parada não contou.",
+    "Engenheiro: o aviso do limitador corta outras falas e sai antes da linha do box, a partir da segunda entrada.",
+    "Engenheiro: diz quando o pneu furou, em vez de só avisar que está quente. Não fala de combustível antes da largada nem de estratégia depois do fim ou de uma desclassificação.",
+    "Corrida: o relatório, o cartão e a lista mostram se você terminou, não terminou ou foi desclassificado, e por quê.",
+    "Overlays: voltam ao lugar certo quando você junta ou separa as telas (Eyefinity ou Surround).",
+    "Voz do engenheiro: não fica mais muda quando o arquivo da voz demora para ficar pronto.",
+    "Iniciar junto com o ACC: volta a funcionar quando a entrada do Windows some.",
+    "AJUDA: SÓ UM ASSUNTO com cartões, mais fácil de ler."
+   ]
+  },
+  {
    "v": "0.43.0",
    "d": "2026-12-24",
    "n": [
