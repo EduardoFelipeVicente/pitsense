@@ -2,6 +2,30 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.49.0",
+   "d": "2026-12-24",
+   "n": [
+    "New endurance planner screen: the planning is on top and the stints below. Every amount has a bar to drag, plus and minus, and the number can be typed. At the ends you find \"no limit\", \"automatic\", \"no target\" and \"no data\".",
+    "Stop cards: compare one stop fewer, the minimum that fits and one more, with the estimated laps for each. Click to use.",
+    "Each stint shows the pit time (service plus pit lane, counting tyres, brakes and litres), the race laps up to that point and when to stop, with up to 5 minutes of margin on each side.",
+    "Planned and done: the race report compares each stop with the plan: when it was, laps, fuel, tyres, services and pit time. It works for races recorded from this version on.",
+    "Tyre limit: choose how far the tyres may wear, and the plan adds the stops it needs. If the sets are not enough, it tells you.",
+    "Brakes: the plan says at which stop to change them, before the pads reach 12 mm.",
+    "Whatever blocks the plan gets a red triangle and the reason in numbers, for example when the drivers' maximum times added up don't cover the race.",
+    "Drivers: change the order of the list, drag the stints and repeat a name if the same person drives more than once.",
+    "In the race: if fuel and tyres lasted longer, the engineer offers one stop fewer; if the tyres wear faster, one more.",
+    "Puncture: after a puncture, the engineer's summary talks about it. Before, it still said the tyre was hot.",
+    "Clearer calls: the engineer says \"on fuel, you can stop in 5 laps\" instead of just \"window opens in 5 laps\", and \"1 second\" instead of \"10 tenths\".",
+    "Limiter: the metres to the pit line can be called on your very first pit entry. PitSense remembers where the line is on each track and, on a new track, learns it from another car going in.",
+    "Weather forecast: at the start of each session the app measures the time speed again instead of using the previous session's. While it measures, it says \"in-game minutes\".",
+    "Rain mode: if the rain light, wipers or headlights don't change, it still tries the others and tells you ACC may have them on automatic.",
+    "Narrow window: the top of the app fits, and events in the player are no longer cut off.",
+    "In English, table numbers use a decimal point even when Windows is in Portuguese.",
+    "Searching for \"firewall\" takes you to the network check in Prepare.",
+    "The tyre overlay says \"1 LAP ON SET\", in the singular."
+   ]
+  },
+  {
    "v": "0.48.0",
    "d": "2026-12-24",
    "n": [

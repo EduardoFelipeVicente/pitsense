@@ -2,6 +2,30 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.49.0",
+   "d": "2026-12-24",
+   "n": [
+    "Planificador de endurance con pantalla nueva: la planificación queda arriba y los stints abajo. Cada cantidad tiene una barra para arrastrar, más y menos, y el número se puede escribir. En los extremos están \"sin límite\", \"automático\", \"sin objetivo\" y \"sin dato\".",
+    "Tarjetas de paradas: compara parar una vez menos, el mínimo que cabe o una más, con las vueltas estimadas de cada una. Haz clic para usar.",
+    "Cada stint muestra el tiempo de box (servicio más pit lane, contando neumáticos, frenos y litros), las vueltas de carrera hasta ahí y cuándo parar, con hasta 5 minutos de margen hacia cada lado.",
+    "Planificado y realizado: el informe de la carrera compara cada parada con el plan: el momento, las vueltas, el combustible, los neumáticos, los servicios y el tiempo de box. Vale para las carreras grabadas desde esta versión.",
+    "Límite del neumático: elige hasta qué porcentaje puede gastarse, y el plan pone las paradas que faltan. Si los juegos no alcanzan, avisa.",
+    "Frenos: el plan dice en qué parada cambiarlos, antes de que la pastilla llegue a 12 mm.",
+    "Lo que impide el plan recibe un triángulo rojo y el motivo con números, por ejemplo cuando el tiempo máximo de los pilotos sumado no cubre la carrera.",
+    "Pilotos: cambia el orden de la lista, arrastra los stints y repite un nombre si la misma persona corre más de una vez.",
+    "En carrera: si el combustible y los neumáticos duraron más, el ingeniero propone una parada menos; si el neumático gasta más, una más.",
+    "Pinchazo: después de un pinchazo, el resumen del ingeniero habla de él. Antes seguía diciendo que el neumático estaba caliente.",
+    "Mensajes más claros: el ingeniero dice \"por combustible, puedes parar en 5 vueltas\", en vez de solo \"la ventana abre en 5 vueltas\", y \"1 segundo\" en lugar de \"10 décimas\".",
+    "Limitador: el aviso de los metros hasta la línea de boxes puede llegar ya en la primera entrada. PitSense guarda dónde está la línea de cada pista y, en una pista nueva, la aprende viendo entrar a otro coche.",
+    "Previsión del tiempo: al empezar cada sesión la app vuelve a medir la velocidad del tiempo, en vez de usar la de la sesión anterior. Mientras mide, dice \"minutos del juego\".",
+    "Modo lluvia: si la luz de lluvia, el limpiaparabrisas o los faros no cambian, prueba los demás hasta el final y avisa de que pueden estar en automático en ACC.",
+    "Ventana estrecha: la parte de arriba de la app cabe entera y los eventos del reproductor ya no salen cortados.",
+    "En inglés, los números de las tablas usan punto decimal, aunque Windows esté en portugués.",
+    "Buscar \"firewall\" lleva a la comprobación de la red, en Preparar.",
+    "El overlay de neumáticos dice \"1 VUELTA CON EL JUEGO\", en singular."
+   ]
+  },
+  {
    "v": "0.48.0",
    "d": "2026-12-24",
    "n": [

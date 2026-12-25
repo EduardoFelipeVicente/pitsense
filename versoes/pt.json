@@ -2,6 +2,30 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.49.0",
+   "d": "2026-12-24",
+   "n": [
+    "Planejador de endurance com tela nova: o planejamento fica em cima e os stints embaixo. Cada quantidade tem uma barra para arrastar, mais e menos, e o número pode ser digitado. Nas pontas ficam \"sem limite\", \"automático\", \"sem meta\" e \"sem dado\".",
+    "Cartões de paradas: compare parar uma vez a menos, o mínimo que cabe ou uma a mais, com as voltas estimadas de cada um. Clique para usar.",
+    "Cada stint mostra o tempo de box (serviço mais pista, com pneus, freios e litros na conta), as voltas da corrida até ali e a hora de parar, com até 5 minutos de folga para cada lado.",
+    "Planejado e realizado: o relatório da corrida compara cada parada com o plano, no momento, nas voltas, no combustível, nos pneus, nos serviços e no tempo de box. Vale para as corridas gravadas a partir desta versão.",
+    "Limite do pneu: escolha até quantos por cento o pneu pode gastar, e o plano põe as paradas que faltam. Se os jogos não bastam, ele avisa.",
+    "Freios: o plano diz em qual parada trocar, antes de a pastilha chegar a 12 mm.",
+    "O que impede o plano ganha um triângulo vermelho e o motivo com os números, por exemplo quando o tempo máximo dos pilotos somado não cobre a corrida.",
+    "Pilotos: mude a ordem da lista, arraste os stints e repita um nome se a mesma pessoa for correr mais de uma vez.",
+    "Na corrida: se o combustível e os pneus duraram mais, o engenheiro propõe uma parada a menos; se o pneu gasta mais, uma a mais.",
+    "Furo: depois de um pneu furado, o resumo do engenheiro fala do furo. Antes ele ainda dizia que o pneu estava quente.",
+    "Falas mais claras: o engenheiro diz \"pelo combustível, dá para parar em 5 voltas\", em vez de só \"janela abre em 5 voltas\", e fala \"1 segundo\" no lugar de \"10 décimos\".",
+    "Limitador: o aviso dos metros até a linha do box pode vir já na primeira entrada. O PitSense guarda onde fica a linha de cada pista e, numa pista nova, aprende vendo outro carro entrar.",
+    "Previsão do tempo: no começo de cada sessão o app mede de novo a velocidade do tempo, em vez de usar a da sessão anterior. Enquanto mede, ele diz \"minutos do jogo\".",
+    "Modo chuva: se a luz de chuva, o limpador ou o farol não mudarem, ele tenta os outros até o fim e avisa que podem estar no automático do ACC.",
+    "Janela estreita: o topo do app cabe inteiro, e os eventos do reprodutor não ficam mais cortados.",
+    "Em inglês, os números das tabelas usam ponto no decimal, mesmo com o Windows em português.",
+    "Buscar por \"firewall\" leva à conferência da rede, no Preparar.",
+    "O overlay de pneus diz \"1 VOLTA NO JOGO\", no singular."
+   ]
+  },
+  {
    "v": "0.48.0",
    "d": "2026-12-24",
    "n": [
