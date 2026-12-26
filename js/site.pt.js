@@ -139,7 +139,7 @@ function shotHtml(file,label,mode,sizes=SZ.big,first){
 const sayHtml=(id,text)=>`<div class="quote"><button class="play" type="button" data-voz="${LANG}-${id}" aria-label="${_("Ouvir")}">▶</button><span>“${text}”</span></div>`;
 const NAMES={overlays:_("Overlays"),virtual:_("Engenheiro virtual"),real:_("Engenheiro real"),analise:_("Análise")};
 const PIL=[["overlays",_("Overlays"),f(_("{n} janelas por cima do jogo, cada uma explicada."),OV.length)],["virtual",_("Engenheiro virtual"),_("Rádio com voz, spotter e treino.")],["real",_("Engenheiro real"),_("Voz, mensagens e plano de box, mesmo de longe.")],["pitwall",_("Pit wall"),f(_("{n} cards para a equipe, até na TV."),PW.length)],["estrategia",_("Estratégia"),_("Combustível, pneus e endurance ao vivo.")],["historico",_("Histórico"),_("Cada corrida gravada, volta a volta.")],["analise",_("Análise"),_("Curva por curva, com relatório.")],["celular",_("Celular e relógio"),_("Box pelo celular e batimentos.")]];
-const VOICES=[["cadu",_("Português")],["claude",_("Espanhol")],["john",_("Inglês")],["norman",_("Inglês")],["bryce",_("Inglês")]];
+const VOICES=[["cadu",_("Português")],["alex",_("Português")],["dora",_("Português")],["claude",_("Espanhol")],["john",_("Inglês")],["norman",_("Inglês")],["bryce",_("Inglês")]];
 const listHtml=(list,prefix)=>list.map(o=>`<div class="item" id="${prefix==="card-"?"card":"ov"}-${o[0]}" tabindex="0" role="button" data-id="${o[0]}" data-c="${o[1]}">${shotHtml(prefix+o[0],o[2],"fit",SZ.thumb)}<div class="tx"><h4>${o[2]}${o[5]?' <span class="badge o">'+_("simples")+'</span>':""}</h4><p>${o[3]}</p></div></div>`).join("")+`<div class="idea" hidden><b>${_("Faltou algum?")}</b><span>${_("Mande a sua ideia pelo app, em Feedback. A resposta chega por lá.")}</span></div>`;
 const filHtml=(list,cats)=>[["all",_("Todos")],...cats].map(c=>`<button type="button" data-c="${c[0]}" aria-pressed="${c[0]==="all"}"${c[0]==="all"?' class="on"':""}>${c[1]}<span>${c[0]==="all"?list.length:list.filter(o=>o[1]===c[0]).length}</span></button>`).join("");
 const ovName=id=>OV.find(o=>o[0]===id)[2];
@@ -171,7 +171,7 @@ function procurar(index,text){
   return out.sort((a,b)=>b[0]-a[0]||a[1]-b[1]).map(x=>x[2]);
 }
 const OUT=(ver,setup)=>({
- facts:[[OV.length,_("overlays")],[PW.length,_("cards de pit wall")],["5",_("vozes")],["3",_("idiomas")]].map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join(""),
+ facts:[[OV.length,_("overlays")],[PW.length,_("cards de pit wall")],["7",_("vozes")],["3",_("idiomas")]].map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join(""),
  pillars:PIL.map(p=>`<a class="card link" href="${at(p[0])}">${shotHtml("inicio-"+p[0],p[1],"fit",SZ.thumb)}<h3>${p[1]}</h3><p>${p[2]}</p><span class="go">${_("Ver →")}</span></a>`).join(""),
  story:STORY.map((s,i)=>`<div class="st${i?"":" on"}" id="momento-${i+1}"><button type="button" aria-expanded="${!i}"><span>${s[0]}</span><b>${s[1]}</b></button><div class="pn"><p>${s[2]}</p>${s[4]?sayHtml(...s[4]):""}${s[5]?`<a class="go" href="${at(s[5])}">${f(_("Ver em {n} →"),NAMES[s[5]])}</a>`:""}${shotHtml(s[3],s[1])}</div></div>`).join(""),
  saysList:SAYS.map(s=>`<div class="card" id="fala-${s[3]}"><h3><span class="ico">${s[0]}</span>${s[1]}</h3><p>${s[2]}</p>${sayHtml(s[3],s[4])}</div>`).join(""),
