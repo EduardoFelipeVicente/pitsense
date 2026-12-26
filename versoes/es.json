@@ -2,6 +2,16 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.50.3",
+   "d": "2026-12-26",
+   "n": [
+    "El texto en el overlay del ingeniero solo aparece cuando empieza a hablar. Si lo pediste, muestra \"Resumen solicitado\" hasta que llega la respuesta.",
+    "Las frases cortas del spotter ya no se cortan al final.",
+    "Avisos de coche al lado más precisos: \"Tres en paralelo\" solo con un coche de verdad a cada lado, y el aviso de pista libre sale medio segundo antes.",
+    "En el modo Rage, pasar a dos o que te pasen tres solo cuenta cuando esos coches van pegados."
+   ]
+  },
+  {
    "v": "0.50.2",
    "d": "2026-12-26",
    "n": [

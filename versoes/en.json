@@ -2,6 +2,16 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.50.3",
+   "d": "2026-12-26",
+   "n": [
+    "The text in the engineer overlay only appears when he starts talking. If you asked for it, it shows \"Summary requested\" until the answer comes.",
+    "The spotter's short calls are no longer cut off at the end.",
+    "More accurate calls for cars alongside: \"Three wide\" only with a car really on each side, and \"Clear\" comes half a second sooner.",
+    "In Rage mode, passing two cars or being passed by three only counts when those cars are right behind each other."
+   ]
+  },
+  {
    "v": "0.50.2",
    "d": "2026-12-26",
    "n": [

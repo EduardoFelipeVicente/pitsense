@@ -2,6 +2,16 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.50.3",
+   "d": "2026-12-26",
+   "n": [
+    "O texto no overlay do engenheiro só aparece quando ele começa a falar. Se você pediu, ele mostra \"Resumo solicitado\" enquanto a resposta não vem.",
+    "As falas curtas do spotter não são mais cortadas no fim. \"Esquerda livre\" e \"Direita livre\" agora são \"Esquerda liberada\" e \"Direita liberada\", mais fáceis de entender.",
+    "Avisos de carro ao lado mais certos: \"Três lado a lado\" só com um carro de cada lado de verdade, e o \"Limpo\" sai meio segundo antes.",
+    "No modo Rage, \"passou dois\" e \"passaram três\" só quando os carros estão colados um no outro."
+   ]
+  },
+  {
    "v": "0.50.2",
    "d": "2026-12-26",
    "n": [

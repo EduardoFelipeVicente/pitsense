@@ -100,14 +100,14 @@ const SAYS=[
  ["🌧️",_("Clima"),_("Chuva chegando, pista secando e a hora de trocar para chuva ou seco."),"clima",_("Tem chuva chegando em 10 minutos, confira o composto.")],
  ["🏆",_("Fim e endurance"),_("Aviso antes do fim do stint e um resumo falado no fim da corrida."),"fim",_("Fim de corrida: P3. Largou em P8, ganhou 5 posições. Corrida limpa, sem toques. Melhor volta 1 minuto e 48,4. Grande corrida, parabéns.")],
 ];
-const FALA={spotter:_("Esquerda! Esquerda livre."),dica:_("Dica: em Lesmo 1 você perde 0,24 em média para o seu melhor ali. Você freia 12 metros antes da sua referência. Pode ser a causa.")};
+const FALA={spotter:_("Esquerda! Esquerda liberada."),dica:_("Dica: em Lesmo 1 você perde 0,24 em média para o seu melhor ali. Você freia 12 metros antes da sua referência. Pode ser a causa.")};
 
 /* ---------- exemplo: uma corrida com o PitSense. As falas (aqui e no resto do site) são as frases do app, com números de exemplo;
    os áudios em audio/ foram feitos com as mesmas vozes e o mesmo efeito de rádio ---------- */
 const STORY=[
  [_("Antes da corrida"),_("Tudo pronto em uma tela"),_("Em PREPARAR, escolha o tipo de corrida. O PitSense confere o jogo, os overlays, o engenheiro e o plano, e mostra só o que falta."),"passo-preparar"],
  [_("No grid"),_("O briefing"),_("Duração, paradas, litros e quem vigiar: na tela, no celular ou falado sozinho antes da largada."),"virtual-briefing",["briefing",_("Corrida de 60 minutos, cerca de 33 voltas. 1 parada. Largue com 63 litros. Vigie o 44: larga atrás e foi 2 décimos mais rápido.")],"virtual"],
- [_("Volta 1"),_("Alguém ao seu lado"),_("Na largada não dá tempo de olhar o espelho. O spotter fala na hora, e o Radar e o Ponto cego mostram o mesmo carro."),"virtual-spotter",["spotter",_("Esquerda! Esquerda livre.")],"virtual"],
+ [_("Volta 1"),_("Alguém ao seu lado"),_("Na largada não dá tempo de olhar o espelho. O spotter fala na hora, e o Radar e o Ponto cego mostram o mesmo carro."),"virtual-spotter",["spotter",_("Esquerda! Esquerda liberada.")],"virtual"],
  [_("Volta 13"),_("A caça ao carro da frente"),_("Os overlays mostram a diferença. O engenheiro faz a conta: quanto você tira por volta e quando alcança."),"inicio-abertura",["rivais",_("Você chega no 44 em 5 voltas. Tira 3 décimos por volta.")],"overlays"],
  [_("Volta 17"),_("A parada no box"),_("O engenheiro da equipe manda o plano, você aceita num botão do volante e o PitSense acerta o MFD, a tela de box do ACC."),"real-plano",["boxpronto",_("Box pronto: 48 litros.")],"real"],
  [_("Bandeirada"),_("O resultado"),_("O resumo sai falado no rádio, e o cartão da corrida fica pronto para salvar, copiar ou mandar ao Discord."),"mais-cartao",["fim",_("Fim de corrida: P3. Largou em P8, ganhou 5 posições. Corrida limpa, sem toques. Melhor volta 1 minuto e 48,4. Grande corrida, parabéns.")]],
