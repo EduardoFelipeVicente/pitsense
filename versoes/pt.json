@@ -2,6 +2,16 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.50.1",
+   "d": "2026-12-26",
+   "n": [
+    "Relatório e ANÁLISE: numa curva com mais de uma freada, cada freada é comparada com a mesma das outras voltas. Antes, a comparação podia misturar duas e dar um conselho errado.",
+    "As metas do treino não pedem mais o que você já faz na maioria das voltas.",
+    "Quando a corrida acaba numa batida sem freada, o relatório diz em que curva foi, a que velocidade e onde você costuma frear, com um botão para abrir o momento no reprodutor.",
+    "Se a volta em que a corrida parou também foi invalidada, o relatório avisa."
+   ]
+  },
+  {
    "v": "0.50.0",
    "d": "2026-12-26",
    "n": [

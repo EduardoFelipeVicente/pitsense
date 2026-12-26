@@ -2,6 +2,16 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.50.1",
+   "d": "2026-12-26",
+   "n": [
+    "Informe y ANÁLISIS: en una curva con más de una frenada, cada frenada se compara con la misma de las otras vueltas. Antes podían mezclarse dos y el consejo salía mal.",
+    "Las metas de práctica ya no piden lo que ya haces en la mayoría de las vueltas.",
+    "Cuando la carrera acaba en un choque sin frenar, el informe muestra la curva, la velocidad y dónde sueles frenar, con un botón para abrir el momento en el reproductor.",
+    "Si la vuelta en la que se detuvo la carrera también fue invalidada, el informe lo avisa."
+   ]
+  },
+  {
    "v": "0.50.0",
    "d": "2026-12-26",
    "n": [

@@ -2,6 +2,16 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.50.1",
+   "d": "2026-12-26",
+   "n": [
+    "Report and ANALYSIS: in a corner with more than one braking, each braking is compared with the same one on the other laps. Before, two of them could be mixed up and the advice was wrong.",
+    "Practice goals no longer ask for what you already do on most laps.",
+    "When the race ends in a crash without braking, the report shows the corner, the speed and where you usually brake, with a button to open the moment in the player.",
+    "If the lap on which the race stopped was also invalidated, the report says so."
+   ]
+  },
+  {
    "v": "0.50.0",
    "d": "2026-12-26",
    "n": [
