@@ -2,6 +2,13 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.50.2",
+   "d": "2026-12-26",
+   "n": [
+    "The engineer's summary only talks when you are on track or in the pits, in a race, practice or qualifying. When paused, in the menu, in a replay or with the setup open, it stays quiet, even if you press the summary button."
+   ]
+  },
+  {
    "v": "0.50.1",
    "d": "2026-12-26",
    "n": [

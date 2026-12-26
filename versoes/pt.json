@@ -2,6 +2,13 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.50.2",
+   "d": "2026-12-26",
+   "n": [
+    "O resumo do engenheiro só fala com você na pista ou no box, em corrida, treino ou classificação. Em pausa, no menu, no replay ou com o setup aberto, ele fica quieto, mesmo se você apertar o botão do resumo."
+   ]
+  },
+  {
    "v": "0.50.1",
    "d": "2026-12-26",
    "n": [

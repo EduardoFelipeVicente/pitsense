@@ -2,6 +2,13 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.50.2",
+   "d": "2026-12-26",
+   "n": [
+    "El resumen del ingeniero solo habla contigo en la pista o en el box, en carrera, práctica o clasificación. En pausa, en el menú, en la repetición o con el setup abierto se queda callado, aunque pulses el botón del resumen."
+   ]
+  },
+  {
    "v": "0.50.1",
    "d": "2026-12-26",
    "n": [
