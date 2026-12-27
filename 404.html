@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<!-- Endereço que não existe: o GitHub Pages mostra esta página em qualquer caminho, por isso o <base> é fixo.
+     Escrita à mão, com os três idiomas: /en/ e /es/ mostram o seu, e o resto, português. Sem script, aparecem os três. -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<base href="/pitsense/">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0E13">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="favicon.png">
+<title>Página não encontrada · PitSense</title>
+<link rel="stylesheet" href="css/site.css">
+<style>
+body{min-height:100vh;display:flex;flex-direction:column}
+main{flex:1;display:flex;flex-direction:column;justify-content:center;gap:56px;padding:56px 0}
+main section{padding-top:0;padding-bottom:0;border:0;width:100%}
+main h1{font-size:clamp(32px,6vw,52px);line-height:1.1;margin:12px 0 16px}
+main p{color:var(--soft);max-width:560px;margin-bottom:28px}
+main .btn+.btn{margin-left:10px}
+@media(max-width:560px){main .btn{display:block;text-align:center}main .btn+.btn{margin:12px 0 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><a class="logo" href="./">PIT<b>SENSE</b></a></div></header>
+<main>
+  <section class="wrap" lang="pt-BR" data-lang="pt"><span class="tag">Erro 404</span><h1>Esta página não existe</h1><p>O endereço pode ter mudado ou ter sido escrito errado. Pelo início você chega a todas as partes do site.</p><a class="btn pri" href="./">Ir para o início</a><a class="btn sec" href="baixar/">Baixar</a></section>
+  <section class="wrap" lang="en" data-lang="en"><span class="tag">Error 404</span><h1>This page doesn't exist</h1><p>The address may have changed or been mistyped. From the home page you can reach every part of the site.</p><a class="btn pri" href="en/">Go to the home page</a><a class="btn sec" href="en/download/">Download</a></section>
+  <section class="wrap" lang="es" data-lang="es"><span class="tag">Error 404</span><h1>Esta página no existe</h1><p>La dirección puede haber cambiado o estar mal escrita. Desde el inicio llegas a todas las partes del sitio.</p><a class="btn pri" href="es/">Ir al inicio</a><a class="btn sec" href="es/descargar/">Descargar</a></section>
+</main>
+<script>
+const lang=(/^\/pitsense\/(en|es)(\/|$)/.exec(location.pathname)||[,"pt"])[1];
+document.querySelectorAll("[data-lang]").forEach(s=>{s.hidden=s.dataset.lang!==lang;if(!s.hidden){document.documentElement.lang=s.lang;document.title=s.querySelector("h1").textContent+" · PitSense";document.querySelector(".logo").href=s.querySelector(".btn").href}});
+</script>
+</body>
+</html>

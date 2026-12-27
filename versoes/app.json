@@ -1,23 +1,29 @@
 {
- "v": "0.10.2",
+ "v": "0.10.3",
  "n": {
   "pt": [
-   "PAREAR: o botão DIGITAR CÓDIGO não sai mais cortado, e o app mostra por que o código não foi aceito.",
-   "Com o celular deitado e o teclado aberto, o campo do código continua na tela.",
-   "PITWALL WEB: o botão FALAR não cobre mais o de recarregar.",
-   "DASHBOARD: nomes dos blocos e avisos cabem nos celulares de tela pequena."
+   "DASHBOARD: o mini-radar mostra os carros do lado certo mesmo quando você roda, ÚLT. SETOR mostra só o tempo do setor, e DANOS usa os segundos de conserto, como no PC.",
+   "A marcha fica no meio do painel ao vivo, no maior tamanho que cabe.",
+   "PAREAR: aceita o IP do jeito que o PC mostra, e um toque fora não cancela mais o pareamento no meio.",
+   "A tela não apaga mais sozinha depois de parear de novo, e o pit wall volta onde estava depois de uma queda.",
+   "Rádio: o botão do volante avisa quando o microfone não abriu, e a linha cheia tem aviso próprio.",
+   "Letra grande do Android: textos e botões cabem nas telas pequenas."
   ],
   "en": [
-   "PAIR: the button to type the code is no longer cut off, and the app shows why a code was not accepted.",
-   "With the phone on its side and the keyboard open, the code field stays on screen.",
-   "PITWALL WEB: the TALK button no longer covers the reload button.",
-   "DASHBOARD: block names and alerts fit on phones with a small screen."
+   "DASHBOARD: the mini radar shows cars on the right side even when you spin, LAST SECTOR shows only the sector time, and DAMAGE uses repair seconds, as on the PC.",
+   "The gear sits in the middle of the live dash, as large as it can be.",
+   "PAIR: accepts the IP just as the PC shows it, and a tap outside no longer cancels pairing halfway.",
+   "The screen no longer turns off by itself after pairing again, and the pit wall returns to where it was after a drop.",
+   "Radio: the wheel button tells you when the microphone did not open, and a full line has its own message.",
+   "Large Android text: texts and buttons fit on small screens."
   ],
   "es": [
-   "EMPAREJAR: el botón para escribir el código ya no sale cortado, y la app muestra por qué no se aceptó un código.",
-   "Con el celular de lado y el teclado abierto, el campo del código sigue en la pantalla.",
-   "PITWALL WEB: el botón HABLAR ya no tapa el de recargar.",
-   "DASHBOARD: los nombres de los bloques y los avisos caben en los celulares de pantalla pequeña."
+   "DASHBOARD: el mini radar muestra los autos del lado correcto aunque hagas un trompo, ÚLT. SECTOR muestra solo el tiempo del sector, y DAÑOS usa los segundos de reparación, como en el PC.",
+   "La marcha queda en el centro del panel en vivo, lo más grande posible.",
+   "EMPAREJAR: acepta la IP tal como la muestra el PC, y un toque afuera ya no cancela el emparejamiento a la mitad.",
+   "La pantalla ya no se apaga sola después de emparejar de nuevo, y el pit wall vuelve a donde estaba después de un corte.",
+   "Radio: el botón del volante avisa cuando el micrófono no se abrió, y la línea llena tiene su propio aviso.",
+   "Letra grande de Android: los textos y botones caben en pantallas pequeñas."
   ]
  }
 }

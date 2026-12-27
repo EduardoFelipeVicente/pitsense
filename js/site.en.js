@@ -141,7 +141,7 @@ const NAMES={overlays:_("Overlays"),virtual:_("Virtual engineer"),real:_("Real e
 const PIL=[["overlays",_("Overlays"),f(_("{n} windows on top of the game, each one explained."),OV.length)],["virtual",_("Virtual engineer"),_("Voice radio, spotter and practice tips.")],["real",_("Real engineer"),_("Voice, messages and pit plan, even from far away.")],["pitwall",_("Pit wall"),f(_("{n} cards for the team, even on a TV."),PW.length)],["estrategia",_("Strategy"),_("Fuel, tyres and endurance, live.")],["historico",_("History"),_("Every race recorded, lap by lap.")],["analise",_("Analysis"),_("Corner by corner, with a report.")],["celular",_("Phone and watch"),_("Pit stops from your phone, and heart rate.")]];
 const VOICES=[["cadu",_("Portuguese")],["alex",_("Portuguese")],["dora",_("Portuguese")],["claude",_("Spanish")],["john",_("English")],["norman",_("English")],["bryce",_("English")]];
 const listHtml=(list,prefix)=>list.map(o=>`<div class="item" id="${prefix==="card-"?"card":"ov"}-${o[0]}" tabindex="0" role="button" data-id="${o[0]}" data-c="${o[1]}">${shotHtml(prefix+o[0],o[2],"fit",SZ.thumb)}<div class="tx"><h4>${o[2]}${o[5]?' <span class="badge o">'+_("simple")+'</span>':""}</h4><p>${o[3]}</p></div></div>`).join("")+`<div class="idea" hidden><b>${_("Missing one?")}</b><span>${_("Send your idea from the app, in Feedback. The answer arrives there.")}</span></div>`;
-const filHtml=(list,cats)=>[["all",_("All")],...cats].map(c=>`<button type="button" data-c="${c[0]}" aria-pressed="${c[0]==="all"}"${c[0]==="all"?' class="on"':""}>${c[1]}<span>${c[0]==="all"?list.length:list.filter(o=>o[1]===c[0]).length}</span></button>`).join("");
+const filHtml=(list,cats,all)=>[["all",all],...cats].map(c=>`<button type="button" data-c="${c[0]}" aria-pressed="${c[0]==="all"}"${c[0]==="all"?' class="on"':""}>${c[1]}<span>${c[0]==="all"?list.length:list.filter(o=>o[1]===c[0]).length}</span></button>`).join("");
 const ovName=id=>OV.find(o=>o[0]===id)[2];
 /* novidades: usado também na página aberta, para mostrar todas */
 const verDate=s=>{if(!s)return"";const [y,m,d]=s.split("-").map(Number);return new Intl.DateTimeFormat(document.documentElement.lang,{day:"numeric",month:"short",year:"numeric"}).format(new Date(y,m-1,d))};
@@ -149,11 +149,12 @@ const verDate=s=>{if(!s)return"";const [y,m,d]=s.split("-").map(Number);return n
 const verId=(v,kind)=>(kind==="cel"?"cel-v":"v")+v;
 const verHtml=(list,kind)=>list.map((x,i)=>`<div class="ver" id="${verId(x.v,kind)}"><div class="vh"><b>${esc(x.v)}</b><span class="d">${verDate(x.d)}</span>${i?"":`<span class="badge o">${_("newest")}</span>`}<a class="vlink" href="${at("versoes")}#${verId(x.v,kind)}" aria-live="polite">${_("Copy link")}</a></div><ul class="pts">${x.n.map(n=>`<li>${esc(n)}</li>`).join("")}</ul></div>`).join("");
 const verMore=n=>f(_("Show all {n} versions"),n);
-const KINDS={ov:_("Overlay"),pw:_("Pit wall card"),say:_("Engineer message"),story:_("Race example"),faq:_("Question")};
+const KINDS={ov:_("Overlay"),pw:_("Pit wall card"),say:_("Engineer message"),story:_("Race example"),voice:_("Engineer voice"),faq:_("Question")};
 /* busca: procura no índice que o installer/site-busca.mjs monta ({s: sinônimos, i: itens}), sem acento e no singular.
    Todas as palavras escritas precisam estar no item: no nome vale mais, depois na descrição, depois no resto. Item com o 6º valor vai para depois. */
-const SKIP=new Set("a o e as os um uma de da do das dos no na nos nas em para por com que como meu minha pitsense the an of and to in on for with my how what is el la los las un una y en del por con mi que".split(" "));
+const SKIP_TEXT="a o e as os um uma de da do das dos no na nos nas em para por com que como meu minha pitsense the an of and to in on for with my how what is el la los las un una y en del por con mi que qual quais quanto quanta tem much many does do it is are have cual cuales cuanto cuanta es tiene";
 const words=s=>String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().split(/[^a-z0-9]+/).filter(Boolean).map(w=>w.length<4?w:w.replace(/(c|s|z)oes$/,"$1ao").replace(LANG==="en"?/ies$/:/$^/,"y").replace(/s$/,""));
+const SKIP=new Set(words(SKIP_TEXT)); // passa pela mesma conta das palavras escritas: "does" vira "doe"
 // Quanto uma palavra escrita combina com as palavras de um texto: igual 1, começo 0.8, plural diferente 0.7. Sinônimo curto só vale igual.
 const fits=(q,list,syn)=>{let best=0;for(const w of list){if(w===q)return 1;if(syn&&q.length<4)continue;if(w.startsWith(q))best=.8;else if(!best&&q.length>4&&w.length>3&&q.length-w.length<3&&q.startsWith(w))best=.7}return best};
 function procurar(index,text){
@@ -176,7 +177,7 @@ const OUT=(ver,setup)=>({
  story:STORY.map((s,i)=>`<div class="st${i?"":" on"}" id="momento-${i+1}"><button type="button" aria-expanded="${!i}"><span>${s[0]}</span><b>${s[1]}</b></button><div class="pn"><p>${s[2]}</p>${s[4]?sayHtml(...s[4]):""}${s[5]?`<a class="go" href="${at(s[5])}">${f(_("See in {n} →"),NAMES[s[5]])}</a>`:""}${shotHtml(s[3],s[1])}</div></div>`).join(""),
  saysList:SAYS.map(s=>`<div class="card" id="fala-${s[3]}"><h3><span class="ico">${s[0]}</span>${s[1]}</h3><p>${s[2]}</p>${sayHtml(s[3],s[4])}</div>`).join(""),
  voices:VOICES.map(v=>`<div class="voice"><button class="play" type="button" data-voz="voz-${v[0]}" aria-label="${_("Listen")}">▶</button><div><b>${v[0][0].toUpperCase()+v[0].slice(1)}</b><span>${v[1]}</span></div></div>`).join(""),
- ovFilters:filHtml(OV,OV_CATS),ovList:listHtml(OV,"overlay-"),pwFilters:filHtml(PW,PW_CATS),pwList:listHtml(PW,"card-"),
+ ovFilters:filHtml(OV,OV_CATS,_("All")),ovList:listHtml(OV,"overlay-"),pwFilters:filHtml(PW,PW_CATS,_("All cards")),pwList:listHtml(PW,"card-"),
  stage:LAB.map(l=>`<img class="ov" data-ov="${l[0]}" alt="${ovName(l[0])}" title="${ovName(l[0])}" tabindex="0" draggable="false" loading="lazy" style="left:${l[1]}%;top:${l[2]}%;width:${l[3]}%"${l[4]?"":" hidden"} ${attrs("overlay-"+l[0],"30vw")}>`).join(""),
  labChips:LAB.map(l=>`<button type="button" data-ov="${l[0]}" aria-pressed="${!!l[4]}">${ovName(l[0])}</button>`).join("")+`<button type="button" class="back">${_("Back to the start")}</button>`,
  verFacts:(all=>[[ver.pc.length,_("Windows versions")],[ver.cel.length,_("phone app versions")],[verDate(all[all.length-1]),_("latest version")],[verDate(all[0]),_("first version")]].map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join(""))([...ver.pc,...ver.cel].map(x=>x.d).filter(Boolean).sort()),
@@ -254,14 +255,14 @@ function catalog(list,cats,listEl,filEl,prefix,kind){
 }
 catalog(OV,OV_CATS,$("#ovList"),$("#ovFilters"),"overlay-",_("Overlay"));
 catalog(PW,PW_CATS,$("#pwList"),$("#pwFilters"),"card-",_("Pit wall card"));
-document.addEventListener("keydown",e=>{const t=e.target;if((e.key==="Enter"||e.key===" ")&&t.matches?.('.item[role="button"]')){e.preventDefault();t.click()}});
+document.addEventListener("keydown",e=>{const t=e.target;if((e.key==="Enter"||e.key===" ")&&t.matches?.('.item[role="button"],.shot img[role="button"]')){e.preventDefault();t.click()}});
 function openModal(items,i,cats,prefix,kind){
   M={items,i,cats,prefix,kind};const o=items[i];
   $("#mShot").innerHTML=shotHtml(prefix+o[0],o[2],"fit","(max-width:980px) 92vw, 560px");
   $("#mCat").textContent=kind+" · "+cats.find(c=>c[0]===o[1])[1];
   $("#mName").textContent=o[2];$("#mDesc").textContent=o[3];
   $("#mPts").innerHTML=(o[4]||[]).map(p=>`<li>${p}</li>`).join("");
-  if(!D.open)D.showModal();
+  zoomKeys();if(!D.open)D.showModal();
 }
 if(D){const step=d=>openModal(M.items,(M.i+d+M.items.length)%M.items.length,M.cats,M.prefix,M.kind);
  $("#mPrev").onclick=()=>step(-1);$("#mNext").onclick=()=>step(1);$("#mClose").onclick=()=>D.close();
@@ -275,6 +276,8 @@ document.addEventListener("click",e=>{const img=e.target.closest(".shot img");if
  zi.style.height=pan?Math.round(Math.min(innerHeight*.6,ih,innerWidth*2.6/r))+"px":"";
  Z.showModal();Z.scrollLeft=0});
 Z.onclick=()=>Z.close();
+const zoomKeys=()=>$$(".shot img:not([tabindex])").forEach(i=>{if(!i.closest("a,.item")){i.tabIndex=0;i.setAttribute("role","button")}});
+zoomKeys();
 
 /* novidades: as 10 primeiras já vêm na página; as outras, de versoes/IDIOMA.json (installer/site-versoes.mjs) */
 let openVer=()=>false;

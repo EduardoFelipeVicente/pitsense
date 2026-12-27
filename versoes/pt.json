@@ -2,6 +2,19 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.59.2",
+   "d": "2026-12-27",
+   "n": [
+    "Versão de correções: revisamos todas as telas do PC, do celular e do site.",
+    "Perguntas por voz: um comentário, como \"gosto mais do TC três\" ou \"o tanque enche rápido\", não muda mais o carro nem o pit. Só um pedido claro muda.",
+    "Engenheiro: a punição não é mais avisada duas vezes, e a previsão de chuva diz o tempo que falta na hora em que ele fala.",
+    "PREPARAR, ENDURANCE, TREINO e setups do ACC: contas e avisos revistos, sem litros impossíveis.",
+    "CELULAR e PIT WALL: o nome não embaralha mais ao digitar, RESTAURAR PADRÃO respeita a grade da tela, e renomear um perfil não corre risco de perdê-lo.",
+    "Corridas e reprodutor: a pausa do jogo não entra mais no tempo de volta nem no de box, e trocar para pneu de chuva conta como troca.",
+    "Overlays: sem dados do jogo, mostram traços em vez dos últimos números. Um layout estragado não impede mais o PitSense de abrir."
+   ]
+  },
+  {
    "v": "0.59.1",
    "d": "2026-12-27",
    "n": [
@@ -1598,6 +1611,18 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.10.3",
+   "d": "2026-12-27",
+   "n": [
+    "DASHBOARD: o mini-radar mostra os carros do lado certo mesmo quando você roda, ÚLT. SETOR mostra só o tempo do setor, e DANOS usa os segundos de conserto, como no PC.",
+    "A marcha fica no meio do painel ao vivo, no maior tamanho que cabe.",
+    "PAREAR: aceita o IP do jeito que o PC mostra, e um toque fora não cancela mais o pareamento no meio.",
+    "A tela não apaga mais sozinha depois de parear de novo, e o pit wall volta onde estava depois de uma queda.",
+    "Rádio: o botão do volante avisa quando o microfone não abriu, e a linha cheia tem aviso próprio.",
+    "Letra grande do Android: textos e botões cabem nas telas pequenas."
+   ]
+  },
   {
    "v": "0.10.2",
    "d": "2026-12-24",

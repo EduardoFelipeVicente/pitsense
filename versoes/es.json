@@ -2,6 +2,19 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.59.2",
+   "d": "2026-12-27",
+   "n": [
+    "Versión de correcciones: revisamos todas las pantallas del PC, del celular y del sitio.",
+    "Preguntas por voz (en portugués): un comentario sobre el TC o el tanque ya no cambia el auto ni la parada. Solo lo cambia un pedido claro.",
+    "Ingeniero: una sanción ya no se avisa dos veces, y el pronóstico de lluvia dice el tiempo que falta en el momento en que habla.",
+    "PREPARAR, ENDURANCE, PRÁCTICA y setups del ACC: cuentas y avisos revisados, sin litros imposibles.",
+    "CELULAR y PIT WALL: el nombre ya no se mezcla al escribir, RESTAURAR respeta la cuadrícula de la pantalla, y renombrar un perfil ya no puede perderlo.",
+    "Carreras y reproductor: la pausa del juego ya no entra en el tiempo de vuelta ni en el de boxes, y pasar a neumáticos de lluvia cuenta como cambio.",
+    "Overlays: sin datos del juego muestran guiones en lugar de los últimos números. Un layout dañado ya no impide que PitSense se abra."
+   ]
+  },
+  {
    "v": "0.59.1",
    "d": "2026-12-27",
    "n": [
@@ -10,8 +23,8 @@
     "Instalación: cambiar de carpeta ahora es seguro, y lo que se grabe con la nube desconectada va a la carpeta elegida cuando vuelve.",
     "Setups de ACC: la presión correcta del neumático seco en pista húmeda, el consejo para la rueda que se bloquea con ABS, y EN PISTA solo muestra confianza buena con vueltas suficientes o salidas alternadas.",
     "Ingeniero: cambiar el humor ya no calla los avisos, y no bromea justo después de un choque fuerte, un pinchazo o una sanción.",
-    "Móvil: el editor del pit wall del móvil vuelve a caber en ventanas pequeñas, con el botón + COMPONENTES.",
-    "Entrenamiento, informe, búsqueda, tour, fechas y traducciones: decenas de arreglos menores."
+    "Celular: el editor del pit wall del celular vuelve a caber en ventanas pequeñas, con el botón + COMPONENTES.",
+    "PRÁCTICA, informe, búsqueda, tour, fechas y traducciones: decenas de arreglos menores."
    ]
   },
   {
@@ -1597,6 +1610,18 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.10.3",
+   "d": "2026-12-27",
+   "n": [
+    "DASHBOARD: el mini radar muestra los autos del lado correcto aunque hagas un trompo, ÚLT. SECTOR muestra solo el tiempo del sector, y DAÑOS usa los segundos de reparación, como en el PC.",
+    "La marcha queda en el centro del panel en vivo, lo más grande posible.",
+    "EMPAREJAR: acepta la IP tal como la muestra el PC, y un toque afuera ya no cancela el emparejamiento a la mitad.",
+    "La pantalla ya no se apaga sola después de emparejar de nuevo, y el pit wall vuelve a donde estaba después de un corte.",
+    "Radio: el botón del volante avisa cuando el micrófono no se abrió, y la línea llena tiene su propio aviso.",
+    "Letra grande de Android: los textos y botones caben en pantallas pequeñas."
+   ]
+  },
   {
    "v": "0.10.2",
    "d": "2026-12-24",

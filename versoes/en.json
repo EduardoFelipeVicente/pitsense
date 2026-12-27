@@ -2,6 +2,19 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.59.2",
+   "d": "2026-12-27",
+   "n": [
+    "A fixes release: we went through every screen on the PC, the phone and the site.",
+    "Voice questions (in Portuguese): a comment about TC or the fuel tank no longer changes the car or the pit stop. Only a clear request does.",
+    "Engineer: a penalty is no longer announced twice, and the rain forecast gives the time left at the moment he speaks.",
+    "PREPARE, ENDURANCE, PRACTICE and ACC setups: sums and warnings reviewed, with no impossible litres.",
+    "PHONE and PIT WALL: names no longer get scrambled while you type, RESTORE DEFAULTS follows the screen grid, and renaming a profile can no longer lose it.",
+    "Races and player: a game pause no longer counts in lap or pit times, and changing to wet tyres counts as a tyre change.",
+    "Overlays: with no game data they show dashes instead of the last numbers. A damaged layout no longer stops PitSense from opening."
+   ]
+  },
+  {
    "v": "0.59.1",
    "d": "2026-12-27",
    "n": [
@@ -11,7 +24,7 @@
     "ACC setups: the right pressure for dry tyres on a damp track, the advice for a wheel that locks with ABS, and ON TRACK only shows good confidence with enough laps or alternated runs.",
     "Engineer: changing the mood no longer silences the alerts, and he does not joke right after a heavy crash, a puncture or a penalty.",
     "Phone: the phone pit wall editor fits small windows again, with the + COMPONENTS button.",
-    "Training, report, search, tour, dates and translations: dozens of smaller fixes."
+    "PRACTICE, report, search, tour, dates and translations: dozens of smaller fixes."
    ]
   },
   {
@@ -1597,6 +1610,18 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.10.3",
+   "d": "2026-12-27",
+   "n": [
+    "DASHBOARD: the mini radar shows cars on the right side even when you spin, LAST SECTOR shows only the sector time, and DAMAGE uses repair seconds, as on the PC.",
+    "The gear sits in the middle of the live dash, as large as it can be.",
+    "PAIR: accepts the IP just as the PC shows it, and a tap outside no longer cancels pairing halfway.",
+    "The screen no longer turns off by itself after pairing again, and the pit wall returns to where it was after a drop.",
+    "Radio: the wheel button tells you when the microphone did not open, and a full line has its own message.",
+    "Large Android text: texts and buttons fit on small screens."
+   ]
+  },
   {
    "v": "0.10.2",
    "d": "2026-12-24",
