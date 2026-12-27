@@ -2,6 +2,18 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.53.0",
+   "d": "2026-12-27",
+   "n": [
+    "El ingeniero entiende muchas más formas de hablar: las preguntas y los pedidos por voz aceptan cientos de frases del día a día (la voz es solo en portugués).",
+    "Preguntas nuevas: presión y temperatura de los neumáticos, TC, ABS, mapa del motor y reparto de frenada actuales, delta, si la vuelta vale, bandera, frenos, pastillas, consumo, viento, agarre y lo que está marcado para la parada.",
+    "Pedidos nuevos para el coche: encender el motor, salida de boxes, intermitentes, cámara y retrovisor.",
+    "Pedidos nuevos para PitSense: hablar menos o más, ocultar o mostrar los overlays, siguiente diseño y activar o desactivar la grabación.",
+    "En boxes: aplicar los planes guardados A, B o C, después de tu \"sí\". También puedes rechazar el plan del pit wall.",
+    "\"TC menos dos\" ahora baja dos clics; antes podía quedar en TC 2."
+   ]
+  },
+  {
    "v": "0.52.0",
    "d": "2026-12-26",
    "n": [

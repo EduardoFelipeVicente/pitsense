@@ -2,6 +2,18 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.53.0",
+   "d": "2026-12-27",
+   "n": [
+    "The engineer understands many more ways of speaking: voice questions and requests now accept hundreds of everyday phrases (voice is in Portuguese only).",
+    "New questions: tyre pressures and temperatures, current TC, ABS, engine map and brake bias, delta, whether the lap counts, flag, brakes, pads, consumption, wind, grip and what is set for the pit stop.",
+    "New requests for the car: start the engine, pit exit, indicators, camera and mirror.",
+    "New requests for PitSense: talk less or more, hide or show the overlays, next layout, and recording on or off.",
+    "In the pits: apply the saved plans A, B or C, after your \"yes\". You can also refuse the pit wall plan.",
+    "\"TC minus two\" now lowers two clicks; before, it could become TC at 2."
+   ]
+  },
+  {
    "v": "0.52.0",
    "d": "2026-12-26",
    "n": [

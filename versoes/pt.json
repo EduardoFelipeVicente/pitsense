@@ -2,6 +2,18 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.53.0",
+   "d": "2026-12-27",
+   "n": [
+    "O engenheiro entende muito mais jeitos de falar: perguntas e pedidos por voz passaram a aceitar centenas de frases do dia a dia.",
+    "Perguntas novas: \"Qual a pressão dos pneus?\", \"Em quanto está o TC?\", \"Como está o delta?\", \"A volta está valendo?\", \"Qual a bandeira?\", além de freios, pastilhas, consumo, vento, aderência e o que está marcado no box.",
+    "Pedidos novos no carro: ligar o motor, saída do box, setas, câmera e retrovisor.",
+    "Pedidos novos no PitSense: \"Fala menos\", \"Fala mais\", \"Esconde os overlays\", \"Próximo layout\" e ligar ou desligar a gravação.",
+    "No box: \"Aplica o plano B\" usa os planos salvos A, B ou C, depois do seu \"sim\". Também dá para recusar o plano do pit wall.",
+    "\"TC menos dois\" agora baixa dois cliques; antes podia virar TC em 2."
+   ]
+  },
+  {
    "v": "0.52.0",
    "d": "2026-12-26",
    "n": [
