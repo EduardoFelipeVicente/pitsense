@@ -2,6 +2,18 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.55.0",
+   "d": "2026-12-27",
+   "n": [
+    "Menu novo: clique em um item e as telas que ele tem abrem logo abaixo, no próprio menu. As abas do topo saíram e cada tela ganhou mais espaço.",
+    "Ao voltar a um item, o PitSense abre a última tela que você usou nele.",
+    "OVERLAYS mostra no menu quantos estão ligados.",
+    "A busca também acha as telas de ENGENHEIRO VIRTUAL, CELULAR e CONFIGURAÇÕES.",
+    "Com o menu recolhido, só com ícones, as abas continuam no topo da tela.",
+    "Corrigido: OVERLAYS › APARÊNCIA GERAL não abria direito e agora mostra todas as opções."
+   ]
+  },
+  {
    "v": "0.54.0",
    "d": "2026-12-27",
    "n": [

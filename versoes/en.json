@@ -2,6 +2,18 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.55.0",
+   "d": "2026-12-27",
+   "n": [
+    "New menu: click an item and its screens open right below it, in the menu itself. The tabs at the top are gone and every screen has more room.",
+    "When you go back to an item, PitSense opens the last screen you used in it.",
+    "OVERLAYS shows in the menu how many are on.",
+    "Search also finds the screens of VIRTUAL ENGINEER, PHONE and SETTINGS.",
+    "With the menu folded, icons only, the tabs stay at the top of the screen.",
+    "Fixed: OVERLAYS › OVERALL LOOK did not open properly and now shows every option."
+   ]
+  },
+  {
    "v": "0.54.0",
    "d": "2026-12-27",
    "n": [

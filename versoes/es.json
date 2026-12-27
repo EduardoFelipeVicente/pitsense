@@ -2,6 +2,18 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.55.0",
+   "d": "2026-12-27",
+   "n": [
+    "Menú nuevo: haz clic en un elemento y sus pantallas se abren justo debajo, en el propio menú. Las pestañas de arriba desaparecieron y cada pantalla tiene más espacio.",
+    "Al volver a un elemento, PitSense abre la última pantalla que usaste en él.",
+    "OVERLAYS muestra en el menú cuántos están activados.",
+    "La búsqueda también encuentra las pantallas de INGENIERO VIRTUAL, CELULAR y CONFIGURACIÓN.",
+    "Con el menú plegado, solo con iconos, las pestañas siguen en la parte superior de la pantalla.",
+    "Corregido: OVERLAYS › APARIENCIA GENERAL no se abría bien y ahora muestra todas las opciones."
+   ]
+  },
+  {
    "v": "0.54.0",
    "d": "2026-12-27",
    "n": [
