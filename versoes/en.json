@@ -2,6 +2,15 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.59.4",
+   "d": "2026-12-27",
+   "n": [
+    "Voice questions (in Portuguese only): if you press the button and say nothing, the engineer stays quiet. Only the third time in a row he warns that your microphone may be failing.",
+    "Voice orders: \"ok\" alone no longer confirms a car or pit change, because silence was sometimes heard that way.",
+    "Engineer radio overlay: the message stays on screen until he finishes speaking. You can turn this off in the overlay options."
+   ]
+  },
+  {
    "v": "0.59.3",
    "d": "2026-12-27",
    "n": [

@@ -2,6 +2,15 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.59.4",
+   "d": "2026-12-27",
+   "n": [
+    "Preguntas por voz (solo en portugués): si pulsas el botón y no dices nada, el ingeniero se queda callado. Solo a la tercera vez seguida avisa de que el micrófono puede estar fallando.",
+    "Pedidos por voz: \"ok\" solo ya no confirma un cambio en el coche o en boxes, porque a veces el silencio se entendía así.",
+    "Overlay Radio del ingeniero: el mensaje queda en pantalla hasta que termina de hablar. Se puede desactivar en las opciones del overlay."
+   ]
+  },
+  {
    "v": "0.59.3",
    "d": "2026-12-27",
    "n": [

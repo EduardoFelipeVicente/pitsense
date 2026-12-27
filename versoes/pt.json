@@ -2,6 +2,15 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.59.4",
+   "d": "2026-12-27",
+   "n": [
+    "Perguntas por voz: se você aperta o botão e não fala nada, o engenheiro fica quieto. Só na terceira vez seguida ele avisa que o microfone pode estar falhando.",
+    "Pedidos por voz: \"ok\" sozinho não confirma mais uma mudança no carro ou no box, porque o silêncio às vezes era entendido assim. Responda \"sim\" ou \"não\".",
+    "Overlay Rádio do engenheiro: a mensagem fica na tela até a fala acabar. Dá para desligar nas opções do overlay."
+   ]
+  },
+  {
    "v": "0.59.3",
    "d": "2026-12-27",
    "n": [
