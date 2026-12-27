@@ -2,6 +2,17 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.56.0",
+   "d": "2026-12-27",
+   "n": [
+    "Conte ao engenheiro como o carro está: segure o botão de perguntar e diga “Está saindo de frente na entrada” ou “Perco a traseira quando acelero”. Ele oferece uma mudança pequena no freio, no TC ou no ABS, e só muda depois do seu “sim”.",
+    "Se piorar, diga “Piorou” e ele oferece voltar como estava. O que só muda na garagem fica anotado.",
+    "GUIA DE ACERTOS mostra o que você disse na pista. Escolha a sessão na lista: cada pista e cada carro têm as suas reclamações.",
+    "CORRIDAS › ANÁLISE mostra o que você disse naquela corrida, com um botão que abre o guia já no ajuste certo.",
+    "Por voz, só em português."
+   ]
+  },
+  {
    "v": "0.55.0",
    "d": "2026-12-27",
    "n": [

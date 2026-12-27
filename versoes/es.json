@@ -2,6 +2,16 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.56.0",
+   "d": "2026-12-27",
+   "n": [
+    "Cuéntale al ingeniero cómo va el coche: mantén pulsado el botón de preguntar y dilo. Te ofrece un cambio pequeño en el freno, el TC o el ABS, y solo lo cambia después de tu “sí”. Por voz, solo en portugués por ahora.",
+    "Si empeora, dilo y te ofrece volver como estaba. Lo que solo se cambia en el garaje queda anotado.",
+    "GUÍA DE SETUPS muestra lo que dijiste en la pista. Elige la sesión en la lista: cada pista y cada coche tienen sus propias quejas.",
+    "CARRERAS › ANÁLISIS muestra lo que dijiste en esa carrera, con un botón que abre la guía en el ajuste correcto."
+   ]
+  },
+  {
    "v": "0.55.0",
    "d": "2026-12-27",
    "n": [

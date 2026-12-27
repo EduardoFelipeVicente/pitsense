@@ -2,6 +2,16 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.56.0",
+   "d": "2026-12-27",
+   "n": [
+    "Tell the engineer how the car feels: hold the ask button and say it. He offers a small change in brake bias, TC or ABS, and only changes it after your “yes”. By voice, Portuguese only for now.",
+    "If it gets worse, say so and he offers to go back. What can only change in the garage is noted down.",
+    "SETUP GUIDE shows what you said on track. Choose the session in the list: each track and each car keeps its own complaints.",
+    "RACES › ANALYSIS shows what you said in that race, with a button that opens the guide at the right change."
+   ]
+  },
+  {
    "v": "0.55.0",
    "d": "2026-12-27",
    "n": [
