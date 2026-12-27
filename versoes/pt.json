@@ -2,6 +2,16 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.54.0",
+   "d": "2026-12-27",
+   "n": [
+    "ENGENHEIRO VIRTUAL › VOZ E SOM ficou mais simples: uma lista só para escolher, ouvir, baixar e excluir cada voz, com as mais naturais em cima.",
+    "OUVIR em cada voz: ela fala frases do engenheiro sem parar, até você clicar em PARAR ou sair da tela. Dá para ouvir antes de baixar, sem internet.",
+    "Velocidade, volume e bipes ficam ao lado da lista, e mudam a fala enquanto você ouve.",
+    "A voz que você baixa no seu idioma já entra em uso."
+   ]
+  },
+  {
    "v": "0.53.0",
    "d": "2026-12-27",
    "n": [

@@ -2,6 +2,16 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.54.0",
+   "d": "2026-12-27",
+   "n": [
+    "VIRTUAL ENGINEER › VOICE AND SOUND is simpler: a single list to choose, listen to, download and delete each voice, with the most natural ones on top.",
+    "LISTEN on every voice: it keeps speaking engineer phrases until you click STOP or leave the screen. You can listen before downloading, with no internet.",
+    "Speed, volume and beeps sit next to the list and change the speech while you listen.",
+    "A voice you download in your language is put in use right away."
+   ]
+  },
+  {
    "v": "0.53.0",
    "d": "2026-12-27",
    "n": [

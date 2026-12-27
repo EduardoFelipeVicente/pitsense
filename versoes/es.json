@@ -2,6 +2,16 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.54.0",
+   "d": "2026-12-27",
+   "n": [
+    "INGENIERO VIRTUAL › VOZ Y SONIDO es más simple: una sola lista para elegir, escuchar, descargar y eliminar cada voz, con las más naturales arriba.",
+    "ESCUCHAR en cada voz: dice frases del ingeniero sin parar, hasta que hagas clic en PARAR o salgas de la pantalla. Se puede escuchar antes de descargar, sin internet.",
+    "La velocidad, el volumen y los pitidos están al lado de la lista y cambian la voz mientras escuchas.",
+    "La voz que descargas en tu idioma queda en uso enseguida."
+   ]
+  },
+  {
    "v": "0.53.0",
    "d": "2026-12-27",
    "n": [
