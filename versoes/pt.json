@@ -2,6 +2,16 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.57.0",
+   "d": "2026-12-27",
+   "n": [
+    "Humor do engenheiro: agora tem também SÉRIO, só a informação, e BRINCALHÃO, que solta uma piada de vez em quando. Fica em ENGENHEIRO VIRTUAL › INÍCIO.",
+    "No BRINCALHÃO, a informação vem sempre primeiro, com no máximo uma piada a cada 5 minutos e sem repetir na corrida. Batida, punição, bandeira e carro ao lado continuam diretos.",
+    "Overlay perdido fora da tela: o PitSense avisa, marca o cartão e traz de volta com um clique.",
+    "Botão CENTRALIZAR no CONFIGURAR de cada overlay."
+   ]
+  },
+  {
    "v": "0.56.0",
    "d": "2026-12-27",
    "n": [

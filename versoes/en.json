@@ -2,6 +2,16 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.57.0",
+   "d": "2026-12-27",
+   "n": [
+    "Engineer mood: there is now also SERIOUS, just the information, and PLAYFUL, with a joke now and then. Find it in VIRTUAL ENGINEER › HOME.",
+    "In PLAYFUL the information always comes first, with one joke every 5 minutes at most and no repeats in a race. Crashes, penalties, flags and cars alongside stay direct.",
+    "Overlay lost off screen: PitSense warns you, marks its card and brings it back with one click.",
+    "CENTRE button in each overlay's CONFIGURE window."
+   ]
+  },
+  {
    "v": "0.56.0",
    "d": "2026-12-27",
    "n": [
