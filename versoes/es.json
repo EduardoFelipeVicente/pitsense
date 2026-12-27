@@ -2,6 +2,25 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.52.0",
+   "d": "2026-12-26",
+   "n": [
+    "Nueva pestaña CONFIGURACIÓN › INSTALACIÓN: muestra cuánto ocupa PitSense, en total y por tipo de archivo, y permite borrar cada tipo con un clic. Antes te dice qué pierdes.",
+    "Lo que es tuyo, como grabaciones y perfiles, solo se borra después de marcar que lo entiendes, y va a la Papelera.",
+    "Elige en qué carpeta quedan las grabaciones y los demás archivos. Si es de OneDrive, Google Drive o Dropbox, van también a la nube.",
+    "Copia de la configuración en la carpeta que elijas: quedan las 5 más nuevas."
+   ]
+  },
+  {
+   "v": "0.51.0",
+   "d": "2026-12-26",
+   "n": [
+    "Pregunta al ingeniero hablando: mantén un botón, pregunta y suelta. Por ahora solo entiende portugués.",
+    "También puedes pedir cambios en el coche; los del box solo se hacen cuando confirmas.",
+    "Funciona sin internet: tu voz no sale del PC y no se graba. El reconocedor (488 MB) se descarga en INGENIERO VIRTUAL › BOTONES y usa cerca de 800 MB de memoria en pista."
+   ]
+  },
+  {
    "v": "0.50.3",
    "d": "2026-12-26",
    "n": [

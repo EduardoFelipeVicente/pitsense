@@ -2,6 +2,25 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.52.0",
+   "d": "2026-12-26",
+   "n": [
+    "Nova aba CONFIGURAÇÕES › INSTALAÇÃO: mostra quanto o PitSense ocupa, no total e por tipo de arquivo, e deixa excluir cada tipo com um clique. Antes, ela diz o que você perde.",
+    "O que é seu, como gravações e perfis, só sai depois de você marcar que entendeu, e vai para a Lixeira.",
+    "Escolha em que pasta ficam as gravações e os outros arquivos. Se for uma pasta do OneDrive, do Google Drive ou do Dropbox, eles vão também para a nuvem.",
+    "Cópia das configurações na pasta que você escolher: ficam as 5 mais novas."
+   ]
+  },
+  {
+   "v": "0.51.0",
+   "d": "2026-12-26",
+   "n": [
+    "Pergunte ao engenheiro falando: segure um botão, pergunte e solte. Ele responde na voz dele: combustível, pneus, diferenças, paradas, clima, ritmo dos outros carros e mais.",
+    "Peça também para mudar o carro: \"TC 4\", \"coloca 20 litros\", \"troca os pneus\", \"pressão dianteira em 27,5\". O que é do box só muda depois do seu \"sim\" ou do botão CONFIRMAR.",
+    "Funciona sem internet: sua voz não sai do PC e não é gravada. Só em português. Precisa baixar o reconhecedor (488 MB) em ENGENHEIRO VIRTUAL › BOTÕES; na pista ele usa perto de 800 MB de memória."
+   ]
+  },
+  {
    "v": "0.50.3",
    "d": "2026-12-26",
    "n": [

@@ -2,6 +2,25 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.52.0",
+   "d": "2026-12-26",
+   "n": [
+    "New tab SETTINGS › INSTALLATION: shows how much space PitSense takes, in total and by type of file, and lets you delete each type with one click. It tells you first what you lose.",
+    "What is yours, such as recordings and profiles, is only removed after you tick that you understand, and goes to the Recycle Bin.",
+    "Choose the folder for the recordings and the other files. If it belongs to OneDrive, Google Drive or Dropbox, they go to the cloud too.",
+    "A copy of your settings in the folder you choose: the 5 newest are kept."
+   ]
+  },
+  {
+   "v": "0.51.0",
+   "d": "2026-12-26",
+   "n": [
+    "Ask the engineer by voice: hold a button, ask and let go. For now it only understands Portuguese.",
+    "You can also ask for car changes; pit changes only happen after you confirm.",
+    "It works offline: your voice never leaves the PC and is not recorded. The recogniser (488 MB) is downloaded in VIRTUAL ENGINEER › BUTTONS and uses about 800 MB of memory on track."
+   ]
+  },
+  {
    "v": "0.50.3",
    "d": "2026-12-26",
    "n": [
