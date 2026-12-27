@@ -2,6 +2,19 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.59.1",
+   "d": "2026-12-27",
+   "n": [
+    "A fixes release: we went through everything released since 0.50.0.",
+    "Voice orders (in Portuguese): saying \"não\" before an order now stops it, a question or a noise no longer counts as \"yes\", and lowering the fuel without an amount makes him ask how many litres.",
+    "Installation: changing a folder is now safe, and whatever is recorded while the cloud is offline goes to the chosen folder when it comes back.",
+    "ACC setups: the right pressure for dry tyres on a damp track, the advice for a wheel that locks with ABS, and ON TRACK only shows good confidence with enough laps or alternated runs.",
+    "Engineer: changing the mood no longer silences the alerts, and he does not joke right after a heavy crash, a puncture or a penalty.",
+    "Phone: the phone pit wall editor fits small windows again, with the + COMPONENTS button.",
+    "Training, report, search, tour, dates and translations: dozens of smaller fixes."
+   ]
+  },
+  {
    "v": "0.59.0",
    "d": "2026-12-27",
    "n": [

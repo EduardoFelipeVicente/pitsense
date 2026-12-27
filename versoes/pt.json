@@ -2,6 +2,19 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.59.1",
+   "d": "2026-12-27",
+   "n": [
+    "Versão de correções: revisamos tudo o que saiu desde a 0.50.0.",
+    "Ordens por voz: \"não aumenta o TC\" não mexe mais em nada, uma pergunta ou um ruído não vale mais como \"sim\", e baixar o combustível sem dizer quanto faz ele perguntar os litros.",
+    "Instalação: mudar a pasta ficou seguro, e o que for gravado com a nuvem fora do ar vai para a pasta escolhida quando ela voltar.",
+    "Setups do ACC: a pressão certa de pneu seco em pista úmida, o conselho para roda que trava com ABS, e NA PISTA só mostra confiança boa com voltas suficientes ou saídas alternadas.",
+    "Engenheiro: trocar o humor não cala mais os avisos, e ele não faz piada logo depois de batida forte, furo ou punição.",
+    "Celular: o editor do pit wall do celular volta a caber em janelas pequenas, com o botão + COMPONENTES.",
+    "Treino, relatório, busca, tour, datas e traduções: dezenas de acertos menores."
+   ]
+  },
+  {
    "v": "0.59.0",
    "d": "2026-12-27",
    "n": [
