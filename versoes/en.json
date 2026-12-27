@@ -2,6 +2,16 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.59.0",
+   "d": "2026-12-27",
+   "n": [
+    "ACC setups, MY SETUPS: pick two setups and click ON TRACK to see which one was faster in your laps, with sectors, spread and fuel. It takes 5 clean, similar laps with each one.",
+    "SETUP GUIDE, FROM YOUR LAPS: choose a recording and see what it shows about the car (lock-ups, tyres, brakes and what you complained about by voice), what is fine and what to change first.",
+    "New ACC recordings mark the corner where a wheel locked or spun. This measure is still being tested. Older recordings show ABS time.",
+    "The guide only shows the way: it does not change your setup."
+   ]
+  },
+  {
    "v": "0.58.0",
    "d": "2026-12-27",
    "n": [

@@ -2,6 +2,16 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.59.0",
+   "d": "2026-12-27",
+   "n": [
+    "Setups do ACC, MEUS SETUPS: escolha dois setups e clique em NA PISTA para ver qual foi mais rápido nas suas voltas, com setores, variação e combustível. Precisa de 5 voltas limpas e parecidas com cada um.",
+    "GUIA DE ACERTOS, PELAS VOLTAS: escolha uma gravação e veja o que ela mostra do carro (travadas, pneus, freios e o que você reclamou por voz), o que está bom e o que mexer primeiro.",
+    "As gravações novas do ACC marcam em que curva a roda travou ou patinou. Essa conta ainda está em teste. Nas gravações antigas aparece o tempo de ABS.",
+    "O guia só mostra o caminho: ele não muda o seu setup."
+   ]
+  },
+  {
    "v": "0.58.0",
    "d": "2026-12-27",
    "n": [

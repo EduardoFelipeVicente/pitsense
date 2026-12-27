@@ -2,6 +2,16 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.59.0",
+   "d": "2026-12-27",
+   "n": [
+    "Setups de ACC, MIS SETUPS: elige dos setups y haz clic en EN PISTA para ver cuál fue más rápido en tus vueltas, con sectores, variación y combustible. Hacen falta 5 vueltas limpias y parecidas con cada uno.",
+    "GUÍA DE SETUPS, POR TUS VUELTAS: elige una grabación y mira lo que muestra del coche (bloqueos, neumáticos, frenos y lo que comentaste por voz), lo que está bien y qué cambiar primero.",
+    "Las grabaciones nuevas de ACC marcan en qué curva la rueda se bloqueó o patinó. Esta medida aún está en prueba. En las antiguas aparece el tiempo de ABS.",
+    "La guía solo muestra el camino: no cambia tu setup."
+   ]
+  },
+  {
    "v": "0.58.0",
    "d": "2026-12-27",
    "n": [
