@@ -2,6 +2,14 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.59.3",
+   "d": "2026-12-27",
+   "n": [
+    "Preguntas por voz (solo en portugués): el sonido de abrir la radio avisa que el micrófono está abierto y ya puedes hablar, y el de cerrar avisa que dejó de escuchar. Son los mismos sonidos de la conversación con el equipo y de las frases del ingeniero.",
+    "El volumen es el de los PITIDOS, en INGENIERO VIRTUAL › VOZ Y SONIDO."
+   ]
+  },
+  {
    "v": "0.59.2",
    "d": "2026-12-27",
    "n": [

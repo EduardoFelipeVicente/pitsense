@@ -2,6 +2,14 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.59.3",
+   "d": "2026-12-27",
+   "n": [
+    "Voice questions (in Portuguese only): the radio opening sound tells you the microphone is open and you can speak, and the closing sound tells you he stopped listening. They are the same sounds used when you talk to your team and when the engineer speaks.",
+    "The volume is the one in BEEPS, in VIRTUAL ENGINEER › VOICE AND SOUND."
+   ]
+  },
+  {
    "v": "0.59.2",
    "d": "2026-12-27",
    "n": [

@@ -2,6 +2,14 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.59.3",
+   "d": "2026-12-27",
+   "n": [
+    "Perguntas por voz: o som de abrir o rádio avisa que o microfone abriu e você já pode falar, e o de fechar avisa que ele parou de ouvir. São os mesmos sons da conversa com a equipe e das falas do engenheiro.",
+    "O volume é o dos BIPES, em ENGENHEIRO VIRTUAL › VOZ E SOM."
+   ]
+  },
+  {
    "v": "0.59.2",
    "d": "2026-12-27",
    "n": [
