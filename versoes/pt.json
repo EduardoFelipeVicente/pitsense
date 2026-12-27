@@ -2,6 +2,16 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.58.0",
+   "d": "2026-12-27",
+   "n": [
+    "Novo item no menu: TREINO. As duas telas funcionam sem abrir o jogo.",
+    "PEDAIS: siga a linha com o freio e receba uma nota de 0 a 100, com o lugar onde você errou. São quatro exercícios, em três níveis: freada completa, acertar a força, soltar aos poucos, e freio e acelerador.",
+    "PEDAIS guarda as suas últimas notas e a melhor do dia. A próxima tentativa começa pelo próprio pedal.",
+    "MEU VOLANTE: aperte cada botão e pise em cada pedal para ver se tudo responde. Um botão gasto, que manda dois cliques de uma vez, aparece em vermelho."
+   ]
+  },
+  {
    "v": "0.57.0",
    "d": "2026-12-27",
    "n": [

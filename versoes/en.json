@@ -2,6 +2,16 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.58.0",
+   "d": "2026-12-27",
+   "n": [
+    "New menu item: PRACTICE. Both screens work without opening the game.",
+    "PEDALS: follow the line with the brake and get a score from 0 to 100, with the place where you went wrong. Four exercises, in three levels: full braking, hit the force, ease off, and brake and throttle.",
+    "PEDALS keeps your last scores and the best of the day. The next attempt starts from the pedal itself.",
+    "MY WHEEL: press every button and pedal to see that everything responds. A worn button, which sends two clicks at once, shows up in red."
+   ]
+  },
+  {
    "v": "0.57.0",
    "d": "2026-12-27",
    "n": [

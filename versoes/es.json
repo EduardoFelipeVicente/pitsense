@@ -2,6 +2,16 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.58.0",
+   "d": "2026-12-27",
+   "n": [
+    "Nuevo elemento en el menú: PRÁCTICA. Las dos pantallas funcionan sin abrir el juego.",
+    "PEDALES: sigue la línea con el freno y recibe una nota de 0 a 100, con el lugar donde fallaste. Son cuatro ejercicios, en tres niveles: frenada completa, acertar la fuerza, soltar poco a poco, y freno y acelerador.",
+    "PEDALES guarda tus últimas notas y la mejor del día. El siguiente intento empieza con el propio pedal.",
+    "MI VOLANTE: pulsa cada botón y pisa cada pedal para ver que todo responde. Un botón gastado, que manda dos clics a la vez, aparece en rojo."
+   ]
+  },
+  {
    "v": "0.57.0",
    "d": "2026-12-27",
    "n": [
