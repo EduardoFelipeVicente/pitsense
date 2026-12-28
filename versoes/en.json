@@ -2,6 +2,18 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.70.0",
+   "d": "2026-12-28",
+   "n": [
+    "Voice: you can ask a question in the middle of a confirmation. The engineer answers, then asks you to confirm again.",
+    "Voice: when you ask to undo, he tells you if the last change came from the team, which he does not undo.",
+    "The temperature ranges you choose in the Tyres and brakes overlay now also apply on the phone and the pit wall.",
+    "The layout that loads when the game opens now comes along when you move your settings to another PC.",
+    "The free trial counts the right days even if the PC clock is wrong.",
+    "The license screen no longer opens twice."
+   ]
+  },
+  {
    "v": "0.69.0",
    "d": "2026-12-28",
    "n": [
@@ -1737,6 +1749,14 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.11.2",
+   "d": "2026-12-28",
+   "n": [
+    "Tyre and brake temperature colors follow the ranges you chose on the PC (with PitSense 0.70.0 on the PC).",
+    "AHEAD, BEHIND and DELTA show the same decimals as the PC: thousandths in practice and qualifying."
+   ]
+  },
   {
    "v": "0.11.1",
    "d": "2026-12-28",

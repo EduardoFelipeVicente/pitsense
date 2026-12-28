@@ -2,6 +2,18 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.70.0",
+   "d": "2026-12-28",
+   "n": [
+    "Voz: puedes hacer una pregunta en medio de una confirmación. El ingeniero responde y vuelve a pedir la confirmación.",
+    "Voz: al pedir deshacer, te avisa si el último cambio fue del equipo, que él no deshace.",
+    "Los rangos de temperatura que eliges en el overlay Neumáticos y frenos valen también en el celular y en el pit wall.",
+    "El layout que se carga al abrir el juego ahora también va contigo al llevar la configuración a otro PC.",
+    "La prueba gratis cuenta bien los días aunque el reloj del PC esté mal.",
+    "La pantalla de licencia ya no se abre dos veces."
+   ]
+  },
+  {
    "v": "0.69.0",
    "d": "2026-12-28",
    "n": [
@@ -1737,6 +1749,14 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.11.2",
+   "d": "2026-12-28",
+   "n": [
+    "Los colores de temperatura de neumáticos y frenos siguen los rangos que elegiste en el PC (con PitSense 0.70.0 en el PC).",
+    "DELANTE, DETRÁS y DELTA muestran los mismos decimales que el PC: milésimas en práctica y clasificación."
+   ]
+  },
   {
    "v": "0.11.1",
    "d": "2026-12-28",

@@ -1,20 +1,17 @@
 {
- "v": "0.11.1",
+ "v": "0.11.2",
  "n": {
   "pt": [
-   "O celular mostra os mesmos litros do plano de corrida e as cores de fábrica do PC.",
-   "Ao entrar com o código de ENVIAR, ele avisa que espera o piloto permitir.",
-   "O relógio volta a enviar os batimentos se o PitSense do PC for reaberto."
+   "As cores de temperatura de pneu e freio seguem as faixas que você escolheu no PC (com o PitSense 0.70.0 no PC).",
+   "À FRENTE, ATRÁS e DELTA mostram as mesmas casas decimais do PC: milésimos em treino e classificação."
   ],
   "en": [
-   "The phone shows the same litres as the race plan and the PC's default colors.",
-   "When you join with the SEND code, it tells you it is waiting for the driver to allow it.",
-   "The watch resumes sending your heart rate if PitSense on the PC is reopened."
+   "Tyre and brake temperature colors follow the ranges you chose on the PC (with PitSense 0.70.0 on the PC).",
+   "AHEAD, BEHIND and DELTA show the same decimals as the PC: thousandths in practice and qualifying."
   ],
   "es": [
-   "El celular muestra los mismos litros del plan de carrera y los colores de fábrica del PC.",
-   "Al entrar con el código de ENVIAR, avisa que espera el permiso del piloto.",
-   "El reloj vuelve a enviar los latidos si se reabre PitSense en el PC."
+   "Los colores de temperatura de neumáticos y frenos siguen los rangos que elegiste en el PC (con PitSense 0.70.0 en el PC).",
+   "DELANTE, DETRÁS y DELTA muestran los mismos decimales que el PC: milésimas en práctica y clasificación."
   ]
  }
 }
