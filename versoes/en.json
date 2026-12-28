@@ -2,6 +2,15 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.64.0",
+   "d": "2026-12-27",
+   "n": [
+    "You can now talk to your engineer in English: ask questions, request changes and describe how the car feels, all by voice.",
+    "The engineer answers voice questions in the language of the app.",
+    "Voice in Spanish comes in the next version."
+   ]
+  },
+  {
    "v": "0.63.0",
    "d": "2026-12-27",
    "n": [

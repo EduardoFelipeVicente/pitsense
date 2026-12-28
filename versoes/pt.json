@@ -2,6 +2,15 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.64.0",
+   "d": "2026-12-27",
+   "n": [
+    "Agora dá para falar com o engenheiro em inglês: com o app em inglês, faça perguntas, peça mudanças e conte como está o carro por voz.",
+    "O engenheiro responde às perguntas por voz no idioma do app.",
+    "A voz em espanhol vem na próxima versão."
+   ]
+  },
+  {
    "v": "0.63.0",
    "d": "2026-12-27",
    "n": [
