@@ -2,6 +2,15 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.60.1",
+   "d": "2026-12-27",
+   "n": [
+    "Endurance: el plan ahora asegura el combustible de la última vuelta, la que sigue abierta cuando el tiempo llega a cero, y avisa cuando no alcanza.",
+    "Reproductor y análisis: solo tu mejor vuelta de verdad se llama MEJOR. Cuando la comparación es con otra vuelta, aparece REFERENCIA.",
+    "PREPARAR: un tipo de carrera renombrado conserva su descripción y su icono."
+   ]
+  },
+  {
    "v": "0.60.0",
    "d": "2026-12-27",
    "n": [

@@ -2,6 +2,15 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.60.1",
+   "d": "2026-12-27",
+   "n": [
+    "Endurance: o plano agora garante o combustível da última volta, a que ainda está aberta quando o tempo zera, e avisa quando não dá.",
+    "Reprodutor e análise: só a sua melhor volta de verdade é chamada de MELHOR. Quando a comparação é com outra volta, aparece REFERÊNCIA.",
+    "PREPARAR: um tipo de corrida renomeado mantém a descrição e o ícone dele."
+   ]
+  },
+  {
    "v": "0.60.0",
    "d": "2026-12-27",
    "n": [

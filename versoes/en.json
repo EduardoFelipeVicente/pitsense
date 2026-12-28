@@ -2,6 +2,15 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.60.1",
+   "d": "2026-12-27",
+   "n": [
+    "Endurance: the plan now makes sure there is fuel for the last lap, the one still running when time is up, and warns you when there is not.",
+    "Player and analysis: only your real best lap is called BEST. When the comparison is with another lap, it says REFERENCE.",
+    "PREPARE: a renamed race type keeps its description and icon."
+   ]
+  },
+  {
    "v": "0.60.0",
    "d": "2026-12-27",
    "n": [

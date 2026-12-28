@@ -1,7 +1,7 @@
 /* ---------- textos: _(texto entre aspas) marca o que o installer/site-i18n.mjs traduz nas páginas en/ e es/ ---------- */
 const _=s=>s,f=(s,n)=>s.replace("{n}",n),LANG=document.documentElement.lang.slice(0,2);
 /* ---------- páginas: endereço de cada assunto (o gerador escreve) ---------- */
-const URLS=/*URLS*/{"inicio":"./","overlays":"overlays/","virtual":"engenheiro-virtual/","equipe":"equipe/","estrategia":"estrategia/","analise":"analise/","celular":"celular/","baixar":"baixar/","versoes":"novidades/","privacidade":"privacidade/","termos":"termos/"}/*FIM*/,PART={real:"equipe",pitwall:"equipe",cards:"equipe",historico:"analise",voltas:"analise",faq:"baixar",testadores:"baixar",precos:"baixar",mais:"inicio",corrida:"inicio",experimente:"overlays"};
+const URLS=/*URLS*/{"inicio":"./","overlays":"overlays/","virtual":"engenheiro-virtual/","equipe":"equipe/","estrategia":"estrategia/","analise":"analise/","celular":"celular/","fov":"campo-de-visao/","baixar":"baixar/","versoes":"novidades/","privacidade":"privacidade/","termos":"termos/"}/*FIM*/,PART={real:"equipe",pitwall:"equipe",cards:"equipe",historico:"analise",voltas:"analise",faq:"baixar",testadores:"baixar",precos:"baixar",mais:"inicio",corrida:"inicio",experimente:"overlays"};
 const at=(go,to)=>PART[go]?URLS[PART[go]]+"#"+go:URLS[go]+(to?"#"+to:"");
 /* ---------- overlays (nomes e descrições do app) ---------- */
 const OV_CATS=[["pos",_("Posições")],["tempo",_("Tempos")],["carro",_("Carro")],["trafego",_("Tráfego")],["pista",_("Pista")],["eng",_("Engenheiro e piloto")],["pc",_("Computador")]];
@@ -172,7 +172,33 @@ function procurar(index,text){
     out.push([item[5]?sum/2:sum,n,item])});
   return out.sort((a,b)=>b[0]-a[0]||a[1]-b[1]).map(x=>x[2]);
 }
+/* campo de visão: a conta, o desenho e o resultado; o gerador já escreve o exemplo na página. Medidas em cm, ângulos em graus.
+   Limites do que a pessoa digita. O 21:9 dos monitores é, na medida, 43:18 (3440 x 1440). */
+const FOV_LIM={pol:[15,100],dist:[30,200],ang:[0,90]},FOV_FMT={"16:9":16/9,"21:9":43/18,"32:9":32/9,"16:10":1.6},FOV_EX={n:3,pol:27,fmt:"16:9",dist:65,ang:55};
+const fovNum=t=>/^[+-]?(\d+([.,]\d*)?|[.,]\d+)$/.test(t=String(t).trim())?+t.replace(",","."):NaN; // vírgula ou ponto
+const fovLim=(k,v)=>Math.min(FOV_LIM[k][1],Math.max(FOV_LIM[k][0],v));
+function fovCalc({n,pol,fmt,dist,ang}){
+  const r=FOV_FMT[fmt],h=pol*2.54/Math.hypot(1,r),w=h*r,deg=x=>x*180/Math.PI,a=ang*Math.PI/180;
+  const x=w/2+w*Math.cos(a),y=dist-w*Math.sin(a); // canto de fora da tela do lado, com os olhos em 0,0
+  const hor=2*deg(Math.atan(w/2/dist));
+  return{n,w,h,x,y,dist,ang,ver:2*deg(Math.atan(h/2/dist)),hor,tot:n===3?2*deg(Math.atan2(x,y)):hor};
+}
+const fovTx=(v,c=1)=>new Intl.NumberFormat(document.documentElement.lang,{minimumFractionDigits:c,maximumFractionDigits:c}).format(v);
+function fovSvg(c){
+  const three=c.n===3,mx=three?Math.max(c.x,c.w/2):c.w/2,low=three?Math.min(0,c.y):0,k=Math.min(3.4,364/(2*mx),226/(c.dist-low)),top=(260-(c.dist-low)*k)/2;
+  const p=(x,y)=>`${(200+x*k).toFixed(1)} ${(top+(c.dist-y)*k).toFixed(1)}`,pts=[[-c.w/2,c.dist],[c.w/2,c.dist]];
+  if(three){pts.unshift([-c.x,c.y]);pts.push([c.x,c.y])}
+  const eye=p(0,0).split(" ");
+  return `<svg viewBox="0 0 400 260" role="img" aria-label="${three?_("Vista de cima: três telas em volta dos seus olhos"):_("Vista de cima: uma tela na frente dos seus olhos")}"><path d="${pts.map(q=>`M${p(0,0)}L${p(...q)}`).join("")}" fill="none" stroke="#3DC2FF" stroke-width="1.5" stroke-dasharray="5 5"/><path d="M${pts.map(q=>p(...q)).join("L")}" fill="none" stroke="#FF6A1A" stroke-width="7" stroke-linejoin="round"/><circle cx="${eye[0]}" cy="${eye[1]}" r="9" fill="#F2F4F7"/></svg>`;
+}
+function fovHtml(c){
+  const three=c.n===3,row=(a,b)=>`<dt>${a}</dt><dd>${b}</dd>`;
+  return `<p class="cap">${_("Campo de visão vertical")}</p><p class="big">${fovTx(c.ver,0)}°</p><p>${three?_("É o FOV para digitar no ACC sem o modo de tela tripla. Com esse modo ligado, o ACC faz a conta: digite nele a largura e o ângulo abaixo."):_("É o FOV para digitar no ACC.")}</p>`
+   +(c.ver<10||c.ver>90?`<p>${_("Pelos guias da comunidade, o ajuste do jogo vai de 10° a 90°. Use o mais perto que ele deixar.")}</p>`:"")
+   +`<dl>${row(_("Conta exata"),fovTx(c.ver)+"°")}${row(three?_("Horizontal, só a tela do meio"):_("Horizontal"),fovTx(c.hor)+"°")}${three?row(_("Horizontal, total das três telas"),fovTx(c.tot)+"°")+row(_("Largura de cada tela"),fovTx(c.w*10,0)+" mm")+row(_("Ângulo dos lados"),fovTx(c.ang,c.ang%1?1:0)+"°"):""}</dl>`;
+}
 const OUT=(ver,setup)=>({
+ fovDes:fovSvg(fovCalc(FOV_EX)),fovRes:fovHtml(fovCalc(FOV_EX)),
  facts:[[OV.length,_("overlays")],[PW.length,_("cards de pit wall")],["7",_("vozes")],["3",_("idiomas")]].map(f=>`<div><b>${f[0]}</b><span>${f[1]}</span></div>`).join(""),
  pillars:PIL.map(p=>`<a class="card link" href="${at(p[0])}">${shotHtml("inicio-"+p[0],p[1],"fit",SZ.thumb)}<h3>${p[1]}</h3><p>${p[2]}</p><span class="go">${_("Ver →")}</span></a>`).join(""),
  story:STORY.map((s,i)=>`<div class="st${i?"":" on"}" id="momento-${i+1}"><button type="button" aria-expanded="${!i}"><span>${s[0]}</span><b>${s[1]}</b></button><div class="pn"><p>${s[2]}</p>${s[4]?sayHtml(...s[4]):""}${s[5]?`<a class="go" href="${at(s[5])}">${f(_("Ver em {n} →"),NAMES[s[5]])}</a>`:""}${shotHtml(s[3],s[1])}</div></div>`).join(""),
@@ -298,6 +324,25 @@ if($("#verList")){let kind="pc",all=false,data=null;const more=$("#verMore"),box
  box.addEventListener("click",e=>{const a=e.target.closest(".vlink");if(!a||e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();
   const done=()=>{a.textContent=_("Link copiado");a.classList.add("ok");clearTimeout(a.t);a.t=setTimeout(()=>{a.textContent=_("Copiar link");a.classList.remove("ok")},2000)},fail=()=>{location.href=a.href};
   navigator.clipboard?navigator.clipboard.writeText(a.href).then(done,fail):fail()})}
+
+/* campo de visão: refaz a conta a cada tecla. Fora do limite, usa o limite e avisa; sem número, fica o último valor bom. */
+if($("#fovBox")){const box=$("#fovBox"),F={pol:$("#fovPol"),dist:$("#fovDist"),ang:$("#fovAng")},ok={...FOV_EX};let wait=0;
+ const say=(e,t)=>{if(e.textContent!==t)e.textContent=t};
+ const run=(fix,first)=>{const n=+box.querySelector("[name=fovN]:checked").value,notes=[];
+  $("#fovAngRow").hidden=n===1;
+  for(const k in F){const el=F[k],v=fovNum(el.value),name=el.labels[0].textContent,lim=FOV_LIM[k];if(k==="ang"&&n===1)continue;
+   if(!isNaN(v))ok[k]=fovLim(k,v);
+   const bad=isNaN(v)||ok[k]!==v;el.setAttribute("aria-invalid",bad);
+   if(bad)notes.push(name+": "+(isNaN(v)?_("digite um número."):f(f(_("aceita de {n} a {n}."),lim[0]),lim[1]))+" "+f(_("A conta usou {n}."),fovTx(ok[k],ok[k]%1?1:0)));
+   if(fix&&bad){el.value=fovTx(ok[k],ok[k]%1?1:0);el.setAttribute("aria-invalid",false)}}
+  const c=fovCalc({...ok,n,fmt:$("#fovFmt").value});
+  $("#fovDes").innerHTML=fovSvg(c);$("#fovRes").innerHTML=fovHtml(c);
+  // Leitor de tela e avisos: só quando a pessoa para de digitar. Ao abrir a página, nada é lido.
+  clearTimeout(wait);wait=setTimeout(()=>{say($("#fovMsg"),notes.join(" "));if(!first)say($("#fovSay"),_("Campo de visão vertical")+": "+fovTx(c.ver,0)+"°")},fix?0:700)};
+ box.addEventListener("input",()=>run(false));
+ // Ao sair do campo, o valor fora do limite vira o limite.
+ box.addEventListener("change",e=>{if(e.target.matches("[type=text]"))run(true)});
+ run(true,true)} // o navegador pode ter guardado outros valores
 
 /* vídeo: a página só tem o botão; o arquivo é baixado no clique, e toca com som */
 {const F=$("#film"),v=F?.querySelector("video"),b=F?.querySelector(".play");

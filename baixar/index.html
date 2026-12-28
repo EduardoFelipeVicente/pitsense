@@ -25,7 +25,7 @@
 <link rel="alternate" hreflang="es" href="https://eduardofelipevicente.github.io/pitsense/es/descargar/">
 <link rel="alternate" hreflang="x-default" href="https://eduardofelipevicente.github.io/pitsense/baixar/">
 <link rel="preload" as="image" href="img/w/baixar-licenca.webp" imagesrcset="img/w/baixar-licenca-m.webp 800w, img/w/baixar-licenca.webp 1120w" imagesizes="(max-width:980px) 92vw, 620px" fetchpriority="high">
-<link rel="stylesheet" href="css/site.css?v=81cf2c06">
+<link rel="stylesheet" href="css/site.css?v=90b5ec3e">
 </head>
 <body>
 
@@ -47,6 +47,7 @@
     <a href="estrategia/">Estratégia<small>Plano e endurance</small></a>
     <a href="analise/">Análise<small>Onde está o seu tempo</small></a>
     <a href="celular/">Celular<small>Bolso e pulso</small></a>
+    <a href="campo-de-visao/">Campo de visão (FOV)<small>Calculadora para o ACC</small></a>
     <a href="baixar/" aria-current="page">Baixar e preços<small>14 dias grátis e licença</small></a>
     <a href="baixar/#faq">Dúvidas<small>Perguntas frequentes</small></a>
     <a href="novidades/">Novidades<small>Cada versão, com a data</small></a>
@@ -62,7 +63,7 @@
       <h1>Teste antes. <em>Ative pela nuvem.</em></h1>
       <p class="lead">Instale e use grátis por 14 dias, com tudo liberado. A contagem só começa na sua primeira sessão no ACC, então dá tempo de ajustar tudo com calma e explorar. Quando quiser, peça a licença pelo próprio app: ela chega e ativa sozinha.</p>
       <div class="btns"><a class="btn pri" id="dl" href="https://github.com/EduardoFelipeVicente/PitSense-Download/releases/latest/download/PitSense-Setup.exe" rel="noopener">Baixar para Windows</a></div>
-      <p class="under dlinfo">Versão 0.60.0 · 27 de dez. de 2026 · cerca de 118 MB. Depois de instalado, o PitSense se atualiza sozinho. <a href="novidades/">O que mudou</a></p>
+      <p class="under dlinfo">Versão 0.60.1 · 27 de dez. de 2026 · cerca de 118 MB. Depois de instalado, o PitSense se atualiza sozinho. <a href="novidades/">O que mudou</a></p>
       <details class="warn" id="aviso"><summary>O Windows vai avisar: é normal</summary>
         <p>O instalador ainda não tem assinatura digital, e por isso o navegador e o Windows perguntam antes de abrir. Se você baixou por este site, siga os três passos.</p>
         <ol>
@@ -70,7 +71,7 @@
           <li><span class="scr blue"><b>O Windows protegeu o computador</b><u>Mais informações</u><i>Não executar</i></span><span>Na tela azul, clique em <b>Mais informações</b>.</span></li>
           <li><span class="scr blue"><b>O Windows protegeu o computador</b><i class="on">Executar assim mesmo</i><i>Não executar</i></span><span>Clique em <b>Executar assim mesmo</b>.</span></li>
         </ol>
-        <p class="sha">Para quem quiser conferir o arquivo (SHA-256): <code>b7a163b1ccaf2abde15dc2f63fd0f8c3c8b3fac92c9a125656daedd8763af42e</code></p>
+        <p class="sha">Para quem quiser conferir o arquivo (SHA-256): <code>4776c1789ac635c3696531add4e044d1efe6cf6e80141eb983694fef7355788d</code></p>
       </details>
       <p style="color:var(--mut);font-size:13px;margin-top:14px">Windows 10 ou 11 · Assetto Corsa Competizione · Português, English, Español</p>
     </div>
@@ -124,7 +125,7 @@
       <details id="posso-guardar-as-minhas-corridas-na-nuvem"><summary>Posso guardar as minhas corridas na nuvem?</summary><p>Sim. Em Configurações › Instalação, você escolhe a pasta das gravações e dos outros arquivos. Se ela for do OneDrive, do Google Drive ou do Dropbox, o programa deles faz a cópia. A mesma tela mostra quanto o PitSense ocupa e deixa apagar o que você não quer mais.</p></details>
       <h3>Na pista</h3>
       <details id="os-overlays-nao-aparecem-por-cima-do-jogo-o-que"><summary>Os overlays não aparecem por cima do jogo. O que faço?</summary><p>No ACC, use janela sem bordas. Em tela cheia exclusiva, o Windows não mostra outra janela por cima do jogo.</p></details>
-      <details id="funciona-com-triple-screen-e-4k"><summary>Funciona com triple screen e 4K?</summary><p>Sim. Há layouts prontos para 1 tela Full HD, 3 telas e 4K.</p></details>
+      <details id="funciona-com-triple-screen-e-4k"><summary>Funciona com triple screen e 4K?</summary><p>Sim. Há layouts prontos para 1 tela Full HD, 3 telas e 4K. Para acertar o FOV do ACC na sua tela, use a <a href="campo-de-visao/" style="color:var(--acc)">calculadora de campo de visão</a>.</p></details>
       <details id="como-o-pitsense-acerta-o-mfd-sozinho"><summary>Como o PitSense acerta o MFD sozinho?</summary><p>O MFD é a tela de box do ACC. O PitSense usa as mesmas teclas que você usaria e confere o resultado nos dados do jogo.</p></details>
       <details id="funciona-com-stream-deck"><summary>Funciona com Stream Deck?</summary><p>Sim. Em Celular › Botões › Stream Deck, o PitSense instala um plugin para o Stream Deck da Elgato. Cada tecla faz uma ação dos botões do celular, como box, macros e mensagens do rádio.</p></details>
       <details id="da-para-testar-sem-abrir-o-acc"><summary>Dá para testar sem abrir o ACC?</summary><p>Sim. O modo demonstração simula uma corrida, e uma captura do ACC toca de novo uma sessão gravada como se o jogo estivesse ao vivo.</p></details>
@@ -151,7 +152,7 @@
 <footer><div class="wrap">
   <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">O engenheiro de corrida completo para o ACC.</p><p style="margin-top:10px">Programa independente, sem ligação com a Kunos Simulazioni ou com o Assetto Corsa Competizione.</p></div>
   <div><h4>Na corrida</h4><a href="overlays/">Overlays</a><a href="engenheiro-virtual/">Engenheiro virtual</a><a href="equipe/#real">Engenheiro real</a><a href="equipe/#pitwall">Pit wall</a><a href="celular/">Celular</a></div>
-  <div><h4>Antes e depois</h4><a href="estrategia/">Estratégia</a><a href="analise/">Análise</a><a href="analise/#historico">Histórico</a><a href="./#mais">E mais</a></div>
+  <div><h4>Antes e depois</h4><a href="estrategia/">Estratégia</a><a href="analise/">Análise</a><a href="analise/#historico">Histórico</a><a href="campo-de-visao/">Campo de visão (FOV)</a><a href="./#mais">E mais</a></div>
   <div><h4>Começar</h4><a href="baixar/">Baixar</a><a href="baixar/#precos">Preços e licença</a><a href="baixar/#faq">Dúvidas</a><a href="novidades/">Novidades</a><a href="privacidade/">Privacidade</a><a href="termos/">Termos de uso</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contato</a><button class="copy" type="button" data-copy="vicente.eduardofelipe@outlook.com">Copiar e-mail</button></div>
 </div></footer>
 
@@ -174,6 +175,6 @@
 </div></dialog>
 <dialog class="zoom" id="zoom" aria-label="Tela ampliada"><img alt=""><button class="x" type="button" aria-label="Fechar">✕</button></dialog>
 
-<script src="js/site.pt.js?v=7565584a"></script>
+<script src="js/site.pt.js?v=39efe99f"></script>
 </body>
 </html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!-- Gerado por installer/site-i18n.mjs a partir de pagina.html: não edite aqui. -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<base href="../">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B0E13">
+<link rel="icon" type="image/png" href="favicon.png">
+<title>Calculadora de campo de visão (FOV) para o ACC · PitSense</title>
+<meta name="description" content="Calcule o FOV do Assetto Corsa Competizione para 1 ou 3 monitores: diga o tamanho, o formato e a distância dos olhos, e veja o valor para colocar no jogo.">
+<link rel="canonical" href="https://eduardofelipevicente.github.io/pitsense/campo-de-visao/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PitSense">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://eduardofelipevicente.github.io/pitsense/campo-de-visao/">
+<meta property="og:title" content="Calculadora de campo de visão (FOV) para o ACC">
+<meta property="og:description" content="Calcule o FOV do Assetto Corsa Competizione para 1 ou 3 monitores: diga o tamanho, o formato e a distância dos olhos, e veja o valor para colocar no jogo.">
+<meta property="og:image" content="https://eduardofelipevicente.github.io/pitsense/img/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="pt-BR" href="https://eduardofelipevicente.github.io/pitsense/campo-de-visao/">
+<link rel="alternate" hreflang="en" href="https://eduardofelipevicente.github.io/pitsense/en/fov-calculator/">
+<link rel="alternate" hreflang="es" href="https://eduardofelipevicente.github.io/pitsense/es/campo-de-vision/">
+<link rel="alternate" hreflang="x-default" href="https://eduardofelipevicente.github.io/pitsense/campo-de-visao/">
+<link rel="stylesheet" href="css/site.css?v=90b5ec3e">
+</head>
+<body>
+
+<header>
+  <div class="wrap top">
+    <a class="logo" href="./">PIT<b>SENSE</b></a>
+    <div class="sp"></div>
+    <a class="ask" href="baixar/#faq">Dúvidas</a>
+    <nav class="langs" aria-label="Idioma"><a href="campo-de-visao/" hreflang="pt-BR" data-lang="pt" aria-current="true">PT</a><a href="en/fov-calculator/" hreflang="en" data-lang="en">EN</a><a href="es/campo-de-vision/" hreflang="es" data-lang="es">ES</a></nav>
+    <a class="btn pri dl-top" href="baixar/">Baixar<span> e preços</span></a>
+  </div>
+  <div class="wrap tabrow" id="tabrow"><nav class="tabs" id="tabs" aria-label="Páginas"><a href="./">Início</a><a href="overlays/">Overlays</a><a href="engenheiro-virtual/">Engenheiro virtual</a><a href="equipe/">Equipe</a><a href="estrategia/">Estratégia</a><a href="analise/">Análise</a><a href="celular/">Celular</a></nav><button class="sbtn" id="buscaBtn" type="button" aria-label="Buscar no site"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><span>Buscar</span></button><button class="mbtn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button></div>
+  <div class="mpanel" id="menu"><nav class="wrap" aria-label="Menu completo">
+    <button class="mfind" id="menuBusca" type="button"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><span>Buscar uma função</span></button>
+    <a href="./">Início<small>O que é o PitSense</small></a>
+    <a href="overlays/">Overlays<small>Janelas por cima do jogo</small></a>
+    <a href="engenheiro-virtual/">Engenheiro virtual<small>Ele fala, você pilota</small></a>
+    <a href="equipe/">Equipe<small>Engenheiro real e pit wall</small></a>
+    <a href="estrategia/">Estratégia<small>Plano e endurance</small></a>
+    <a href="analise/">Análise<small>Onde está o seu tempo</small></a>
+    <a href="celular/">Celular<small>Bolso e pulso</small></a>
+    <a href="campo-de-visao/" aria-current="page">Campo de visão (FOV)<small>Calculadora para o ACC</small></a>
+    <a href="baixar/">Baixar e preços<small>14 dias grátis e licença</small></a>
+    <a href="baixar/#faq">Dúvidas<small>Perguntas frequentes</small></a>
+    <a href="novidades/">Novidades<small>Cada versão, com a data</small></a>
+    <a href="privacidade/">Privacidade<small>O que fica no PC e o que sai dele</small></a>
+    <a href="termos/">Termos de uso<small>Licença e programa independente</small></a>
+  </nav></div>
+</header>
+
+<main class="page" id="fov">
+  <div class="head"><div class="wrap">
+    <span class="tag">Calculadora</span>
+    <h1>Campo de visão <em>(FOV)</em> para o ACC</h1>
+    <p class="lead" style="margin-bottom:34px">Diga o tamanho da tela e a distância dos seus olhos, e veja o valor para colocar no Assetto Corsa Competizione. A conta é feita aqui no navegador: nada do que você digita sai dele.</p>
+    <div class="fov" id="fovBox">
+      <div>
+        <div class="row" role="radiogroup" aria-labelledby="fovNl"><span id="fovNl">Monitores</span><div class="pick"><label><input type="radio" name="fovN" value="1"><span>1</span></label><label><input type="radio" name="fovN" value="3" checked><span>3</span></label></div></div>
+        <div class="row"><label for="fovPol">Tamanho de cada tela</label><div class="val"><input type="text" inputmode="decimal" autocomplete="off" maxlength="8" id="fovPol" value="27" aria-describedby="fovPolU fovMsg"><span id="fovPolU">pol.</span></div></div>
+        <div class="row"><label for="fovFmt">Formato</label><select id="fovFmt"><option selected>16:9</option><option>21:9</option><option>32:9</option><option>16:10</option></select></div>
+        <div class="row"><label for="fovDist">Distância dos olhos</label><div class="val"><input type="text" inputmode="decimal" autocomplete="off" maxlength="8" id="fovDist" value="65" aria-describedby="fovDistU fovMsg"><span id="fovDistU">cm</span></div></div>
+        <div class="row" id="fovAngRow"><label for="fovAng">Ângulo das telas dos lados</label><div class="val"><input type="text" inputmode="decimal" autocomplete="off" maxlength="8" id="fovAng" value="55" aria-describedby="fovMsg"><span>°</span></div></div>
+        <p class="fovmsg" id="fovMsg" role="status"></p>
+        <noscript><p class="fovmsg">Para trocar os valores, ligue o JavaScript. O resultado ao lado vale para as medidas deste exemplo.</p></noscript>
+      </div>
+      <div id="fovDes"><svg viewBox="0 0 400 260" role="img" aria-label="Vista de cima: três telas em volta dos seus olhos"><path d="M200.0 222.2L18.0 176.7M200.0 222.2L115.2 37.8M200.0 222.2L284.8 37.8M200.0 222.2L382.0 176.7" fill="none" stroke="#3DC2FF" stroke-width="1.5" stroke-dasharray="5 5"/><path d="M18.0 176.7L115.2 37.8L284.8 37.8L382.0 176.7" fill="none" stroke="#FF6A1A" stroke-width="7" stroke-linejoin="round"/><circle cx="200.0" cy="222.2" r="9" fill="#F2F4F7"/></svg></div>
+      <div class="fovres" id="fovRes"><p class="cap">Campo de visão vertical</p><p class="big">29°</p><p>É o FOV para digitar no ACC sem o modo de tela tripla. Com esse modo ligado, o ACC faz a conta: digite nele a largura e o ângulo abaixo.</p><dl><dt>Conta exata</dt><dd>29,0°</dd><dt>Horizontal, só a tela do meio</dt><dd>49,4°</dd><dt>Horizontal, total das três telas</dt><dd>151,9°</dd><dt>Largura de cada tela</dt><dd>598 mm</dd><dt>Ângulo dos lados</dt><dd>55°</dd></dl></div>
+      <p class="sr" id="fovSay" role="status"></p>
+    </div>
+    <p class="labnote">Conta para tela plana. O total com três telas não soma as bordas. No ângulo, 0° é a tela do lado em linha reta com a do meio.</p>
+  </div></div>
+  <section class="alt"><div class="wrap">
+    <h2 id="como-usar">Como <em>usar</em></h2>
+    <div class="grid2">
+      <div id="o-que-e-o-campo-de-visao" class="card"><h3>O que é o campo de visão</h3><p>É o ângulo do mundo do jogo que aparece na tela. Quando ele é igual ao ângulo que a tela ocupa na sua frente, carros, curvas e distâncias aparecem no tamanho real. O ACC usa o ângulo vertical, de cima a baixo da tela, e não o horizontal.</p></div>
+      <div id="como-medir-a-distancia" class="card"><h3>Como medir a distância</h3><p>Sente na posição de pilotar e meça em linha reta, em centímetros, dos seus olhos até o centro da tela do meio. O tamanho em polegadas é a diagonal da tela, sem a moldura.</p></div>
+      <div id="onde-mudar-no-acc" class="card"><h3>Onde mudar no ACC</h3><p>Dentro da pista, pause o jogo, abra “View Settings” (os ajustes de visão) e mude o FOV. Em VR não precisa: o jogo acerta sozinho.</p></div>
+      <div id="com-tres-telas" class="card"><h3>Com três telas</h3><p>O ACC tem um modo de tela tripla, que se liga nas opções de vídeo. Com ele ligado, o ajuste de FOV fica travado: o jogo faz a conta com a largura da tela, a borda e o ângulo dos lados que você coloca em “View Settings”. Meça a parte visível da tela e a borda com uma trena.</p></div>
+      <div id="por-que-estranha-no-comeco" class="card"><h3>Por que estranha no começo</h3><p>O valor certo costuma ser menor que o de costume. Tudo parece mais perto e mais lento, e você vê menos para os lados. Em troca, fica mais fácil julgar a distância da freada e o ponto da curva. Dê algumas voltas para acostumar ou baixe aos poucos.</p></div>
+      <div id="e-os-carros-do-lado" class="card"><h3>E os carros do lado?</h3><p>Com menos visão lateral, o overlay Radar mostra quem está em volta, e o spotter avisa por voz. Veja os <a href="overlays/" style="color:var(--acc)">overlays</a> e o <a href="engenheiro-virtual/" style="color:var(--acc)">engenheiro virtual</a>.</p></div>
+    </div>
+  </div></section>
+</main>
+
+<div class="wrap" style="padding:44px 28px 70px" id="nextWrap"><a class="next" href="baixar/"><div><span>A seguir</span><h3>Baixar e preços <small>— 14 dias grátis e licença</small></h3></div><div class="arr">→</div></a></div>
+
+<footer><div class="wrap">
+  <div><div class="logo">PIT<b>SENSE</b></div><p style="margin-top:10px">O engenheiro de corrida completo para o ACC.</p><p style="margin-top:10px">Programa independente, sem ligação com a Kunos Simulazioni ou com o Assetto Corsa Competizione.</p></div>
+  <div><h4>Na corrida</h4><a href="overlays/">Overlays</a><a href="engenheiro-virtual/">Engenheiro virtual</a><a href="equipe/#real">Engenheiro real</a><a href="equipe/#pitwall">Pit wall</a><a href="celular/">Celular</a></div>
+  <div><h4>Antes e depois</h4><a href="estrategia/">Estratégia</a><a href="analise/">Análise</a><a href="analise/#historico">Histórico</a><a href="campo-de-visao/">Campo de visão (FOV)</a><a href="./#mais">E mais</a></div>
+  <div><h4>Começar</h4><a href="baixar/">Baixar</a><a href="baixar/#precos">Preços e licença</a><a href="baixar/#faq">Dúvidas</a><a href="novidades/">Novidades</a><a href="privacidade/">Privacidade</a><a href="termos/">Termos de uso</a><a href="mailto:vicente.eduardofelipe@outlook.com">Contato</a><button class="copy" type="button" data-copy="vicente.eduardofelipe@outlook.com">Copiar e-mail</button></div>
+</div></footer>
+
+<dialog class="modal" id="modal" aria-labelledby="mName"><div class="box">
+  <div id="mShot"></div>
+  <div class="tx">
+    <button class="x" id="mClose" type="button" aria-label="Fechar">×</button>
+    <span class="tag" id="mCat"></span>
+    <h2 id="mName" style="font-size:32px"></h2>
+    <p id="mDesc"></p>
+    <ul class="pts" id="mPts"></ul>
+    <div class="nav2"><button id="mPrev" type="button">← Anterior</button><button id="mNext" type="button">Próximo →</button></div>
+  </div>
+</div></dialog>
+<dialog class="modal busca" id="busca" aria-label="Buscar no site"><div class="sbox">
+  <div class="sfield"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="M13 13l5 5"/></svg><input id="bCampo" type="search" role="combobox" aria-expanded="false" aria-controls="bLista" aria-autocomplete="list" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="80" enterkeyhint="go" placeholder="O que você procura?" aria-label="O que você procura?"><button id="bFechar" type="button" aria-label="Fechar">×</button></div>
+  <p class="smsg" id="bAviso" role="status"></p>
+  <div class="slist" id="bLista" role="listbox" aria-label="Resultados"></div>
+  <div class="chips" id="bIdeias"><button type="button">combustível</button><button type="button">box</button><button type="button">chuva</button><button type="button">spotter</button><button type="button">celular</button><button type="button">licença</button></div>
+</div></dialog>
+<dialog class="zoom" id="zoom" aria-label="Tela ampliada"><img alt=""><button class="x" type="button" aria-label="Fechar">✕</button></dialog>
+
+<script src="js/site.pt.js?v=39efe99f"></script>
+</body>
+</html>
