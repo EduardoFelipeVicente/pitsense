@@ -2,6 +2,15 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.67.0",
+   "d": "2026-12-28",
+   "n": [
+    "Novos pedidos por voz: \"Desfaz\", \"Gasolina pra mais uma volta\", \"Troca os freios, pastilha dois na frente\" e \"Avisa a equipe que vou parar na próxima volta\".",
+    "\"Desfaz\" devolve o valor de antes por até 2 minutos: TC, ABS, balanço de freio, combustível e pressões.",
+    "A troca de freios por voz precisa da CLASSIFICAÇÃO do ACC ligada. Confira a pastilha na tela do box."
+   ]
+  },
+  {
    "v": "0.66.0",
    "d": "2026-12-28",
    "n": [

@@ -2,6 +2,15 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.67.0",
+   "d": "2026-12-28",
+   "n": [
+    "New voice requests: \"Undo\", \"Fuel for one more lap\", \"Change the brakes, pad two at the front\" and \"Tell the team I'm pitting next lap\".",
+    "\"Undo\" brings back the previous value for up to 2 minutes: TC, ABS, brake bias, fuel and pressures.",
+    "Changing brakes by voice needs the ACC STANDINGS turned on. Check the pad on the pit screen."
+   ]
+  },
+  {
    "v": "0.66.0",
    "d": "2026-12-28",
    "n": [

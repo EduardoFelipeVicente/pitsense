@@ -2,6 +2,15 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.67.0",
+   "d": "2026-12-28",
+   "n": [
+    "Nuevos pedidos por voz: \"Deshaz\", \"Gasolina para una vuelta más\", \"Cambia los frenos, pastilla dos delante\" y \"Avisa al equipo que voy a parar en la próxima vuelta\".",
+    "\"Deshaz\" devuelve el valor anterior durante 2 minutos: TC, ABS, reparto de frenada, combustible y presiones.",
+    "Cambiar los frenos por voz necesita la CLASIFICACIÓN de ACC activada. Revisa la pastilla en la pantalla de boxes."
+   ]
+  },
+  {
    "v": "0.66.0",
    "d": "2026-12-28",
    "n": [
