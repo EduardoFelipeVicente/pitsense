@@ -2,6 +2,15 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.61.0",
+   "d": "2026-12-27",
+   "n": [
+    "Seguir a un piloto ahora es gratis: sin licencia, o después de la prueba, elige SOLO RECIBIR, GRATIS en la pantalla de licencia y mira su pit wall, con radio y mensajes.",
+    "Solo quien corre necesita licencia. En este modo, las pantallas del piloto muestran un candado en el menú.",
+    "Cuando actives una licencia, PitSense se vuelve a abrir con todo desbloqueado."
+   ]
+  },
+  {
    "v": "0.60.1",
    "d": "2026-12-27",
    "n": [

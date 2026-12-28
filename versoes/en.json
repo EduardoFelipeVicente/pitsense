@@ -2,6 +2,15 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.61.0",
+   "d": "2026-12-27",
+   "n": [
+    "Following a driver is now free: with no license, or after the trial, choose RECEIVE ONLY, FREE on the license screen and see their pit wall, with radio and messages.",
+    "Only the driver needs a license. In this mode, the driver's screens show a padlock in the menu.",
+    "When you activate a license, PitSense reopens with everything unlocked."
+   ]
+  },
+  {
    "v": "0.60.1",
    "d": "2026-12-27",
    "n": [

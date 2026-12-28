@@ -2,6 +2,15 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.61.0",
+   "d": "2026-12-27",
+   "n": [
+    "Acompanhar um piloto agora é grátis: sem licença, ou depois do teste, escolha SÓ RECEBER, GRÁTIS na tela de licença e veja o pit wall dele, com rádio e mensagens.",
+    "Só quem corre precisa de licença. Nesse modo, as telas do piloto ficam com um cadeado no menu.",
+    "Quando você ativar uma licença, o PitSense reabre com tudo liberado."
+   ]
+  },
+  {
    "v": "0.60.1",
    "d": "2026-12-27",
    "n": [
