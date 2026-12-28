@@ -2,6 +2,15 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.63.0",
+   "d": "2026-12-27",
+   "n": [
+    "Preparado para as três telas novas do celular: Minhas corridas, Próxima parada e Recados. Atualize também o app do celular para a 0.11.0.",
+    "Pit wall: os recados do piloto aparecem na conversa da equipe.",
+    "Fotos do tour refeitas, com o menu novo."
+   ]
+  },
+  {
    "v": "0.62.0",
    "d": "2026-12-27",
    "n": [

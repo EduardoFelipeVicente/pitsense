@@ -2,6 +2,15 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.63.0",
+   "d": "2026-12-27",
+   "n": [
+    "Listo para las tres pantallas nuevas del celular: Mis carreras, Próxima parada y Mensajes. Actualiza también la app del celular a la 0.11.0.",
+    "Pit wall: los mensajes del piloto aparecen en la conversación del equipo.",
+    "Fotos del tour rehechas, con el menú nuevo."
+   ]
+  },
+  {
    "v": "0.62.0",
    "d": "2026-12-27",
    "n": [
