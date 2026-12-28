@@ -1,29 +1,23 @@
 {
- "v": "0.10.3",
+ "v": "0.11.0",
  "n": {
   "pt": [
-   "DASHBOARD: o mini-radar mostra os carros do lado certo mesmo quando você roda, ÚLT. SETOR mostra só o tempo do setor, e DANOS usa os segundos de conserto, como no PC.",
-   "A marcha fica no meio do painel ao vivo, no maior tamanho que cabe.",
-   "PAREAR: aceita o IP do jeito que o PC mostra, e um toque fora não cancela mais o pareamento no meio.",
-   "A tela não apaga mais sozinha depois de parear de novo, e o pit wall volta onde estava depois de uma queda.",
-   "Rádio: o botão do volante avisa quando o microfone não abriu, e a linha cheia tem aviso próprio.",
-   "Letra grande do Android: textos e botões cabem nas telas pequenas."
+   "Tela nova: Minhas corridas. As últimas 20, com posição, melhor volta e onde você perdeu mais, até com o PC desligado.",
+   "Tela nova: Próxima parada. Janela, combustível, pneus e o botão MARCAR NO BOX.",
+   "Tela nova: Recados. A conversa com a equipe em um toque.",
+   "As três ficam no alto da aba PIT WALL e precisam do PitSense 0.63.0 ou mais novo no PC."
   ],
   "en": [
-   "DASHBOARD: the mini radar shows cars on the right side even when you spin, LAST SECTOR shows only the sector time, and DAMAGE uses repair seconds, as on the PC.",
-   "The gear sits in the middle of the live dash, as large as it can be.",
-   "PAIR: accepts the IP just as the PC shows it, and a tap outside no longer cancels pairing halfway.",
-   "The screen no longer turns off by itself after pairing again, and the pit wall returns to where it was after a drop.",
-   "Radio: the wheel button tells you when the microphone did not open, and a full line has its own message.",
-   "Large Android text: texts and buttons fit on small screens."
+   "New screen: My races. The last 20, with position, best lap and where you lost most, even with the PC off.",
+   "New screen: Next stop. Window, fuel, tyres and the SET THE PIT STOP button.",
+   "New screen: Messages. One-tap talk with your team.",
+   "All three are at the top of the PIT WALL tab and need PitSense 0.63.0 or newer on the PC."
   ],
   "es": [
-   "DASHBOARD: el mini radar muestra los autos del lado correcto aunque hagas un trompo, ÚLT. SECTOR muestra solo el tiempo del sector, y DAÑOS usa los segundos de reparación, como en el PC.",
-   "La marcha queda en el centro del panel en vivo, lo más grande posible.",
-   "EMPAREJAR: acepta la IP tal como la muestra el PC, y un toque afuera ya no cancela el emparejamiento a la mitad.",
-   "La pantalla ya no se apaga sola después de emparejar de nuevo, y el pit wall vuelve a donde estaba después de un corte.",
-   "Radio: el botón del volante avisa cuando el micrófono no se abrió, y la línea llena tiene su propio aviso.",
-   "Letra grande de Android: los textos y botones caben en pantallas pequeñas."
+   "Pantalla nueva: Mis carreras. Las últimas 20, con posición, mejor vuelta y dónde perdiste más, incluso con el PC apagado.",
+   "Pantalla nueva: Próxima parada. Ventana, combustible, neumáticos y el botón MARCAR EN EL BOX.",
+   "Pantalla nueva: Mensajes. La conversación con el equipo en un toque.",
+   "Las tres están arriba en la pestaña PIT WALL y necesitan PitSense 0.63.0 o más nuevo en el PC."
   ]
  }
 }

@@ -1677,6 +1677,16 @@
  ],
  "cel": [
   {
+   "v": "0.11.0",
+   "d": "2026-12-27",
+   "n": [
+    "Pantalla nueva: Mis carreras. Las últimas 20, con posición, mejor vuelta y dónde perdiste más, incluso con el PC apagado.",
+    "Pantalla nueva: Próxima parada. Ventana, combustible, neumáticos y el botón MARCAR EN EL BOX.",
+    "Pantalla nueva: Mensajes. La conversación con el equipo en un toque.",
+    "Las tres están arriba en la pestaña PIT WALL y necesitan PitSense 0.63.0 o más nuevo en el PC."
+   ]
+  },
+  {
    "v": "0.10.3",
    "d": "2026-12-27",
    "n": [

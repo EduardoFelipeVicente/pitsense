@@ -1677,6 +1677,16 @@
  ],
  "cel": [
   {
+   "v": "0.11.0",
+   "d": "2026-12-27",
+   "n": [
+    "New screen: My races. The last 20, with position, best lap and where you lost most, even with the PC off.",
+    "New screen: Next stop. Window, fuel, tyres and the SET THE PIT STOP button.",
+    "New screen: Messages. One-tap talk with your team.",
+    "All three are at the top of the PIT WALL tab and need PitSense 0.63.0 or newer on the PC."
+   ]
+  },
+  {
    "v": "0.10.3",
    "d": "2026-12-27",
    "n": [

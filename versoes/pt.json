@@ -1678,6 +1678,16 @@
  ],
  "cel": [
   {
+   "v": "0.11.0",
+   "d": "2026-12-27",
+   "n": [
+    "Tela nova: Minhas corridas. As últimas 20, com posição, melhor volta e onde você perdeu mais, até com o PC desligado.",
+    "Tela nova: Próxima parada. Janela, combustível, pneus e o botão MARCAR NO BOX.",
+    "Tela nova: Recados. A conversa com a equipe em um toque.",
+    "As três ficam no alto da aba PIT WALL e precisam do PitSense 0.63.0 ou mais novo no PC."
+   ]
+  },
+  {
    "v": "0.10.3",
    "d": "2026-12-27",
    "n": [
