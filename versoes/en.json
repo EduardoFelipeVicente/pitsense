@@ -2,6 +2,17 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.72.1",
+   "d": "2026-12-28",
+   "n": [
+    "The spotter stays quiet until the green flag: no more \"left\" and \"right\" on the formation lap.",
+    "Before the start, ACC's red flag now shows as \"Waiting for the start\" instead of an interrupted session.",
+    "The engineer gives tyre wear as a percentage, the same number as the tyres overlay: 0 is a new tyre, 100 is the limit.",
+    "Goals now tell you that they count only in free practice and hotlap, not in a race.",
+    "The driver and engineer profiles show the same name: the one you set in PitSense."
+   ]
+  },
+  {
    "v": "0.72.0",
    "d": "2026-12-28",
    "n": [

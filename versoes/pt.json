@@ -2,6 +2,17 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.72.1",
+   "d": "2026-12-28",
+   "n": [
+    "O observador fica calado até a bandeira verde: nada de \"esquerda\" e \"direita\" na volta de apresentação.",
+    "Antes da largada, a bandeira vermelha do ACC agora aparece como \"Aguardando a largada\", e não como sessão interrompida.",
+    "O engenheiro fala o desgaste dos pneus em percentual, o mesmo número do overlay de pneus: 0 é pneu novo, 100 é o limite.",
+    "As metas agora avisam que contam só no treino livre e na volta rápida, não na corrida.",
+    "Os perfis de piloto e de engenheiro mostram o mesmo nome: o que você colocou no PitSense."
+   ]
+  },
+  {
    "v": "0.72.0",
    "d": "2026-12-28",
    "n": [

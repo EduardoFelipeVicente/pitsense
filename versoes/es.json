@@ -2,6 +2,17 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.72.1",
+   "d": "2026-12-28",
+   "n": [
+    "El observador se queda callado hasta la bandera verde: nada de \"izquierda\" y \"derecha\" en la vuelta de formación.",
+    "Antes de la salida, la bandera roja de ACC ahora aparece como \"Esperando la salida\", y no como sesión interrumpida.",
+    "El ingeniero dice el desgaste de los neumáticos en porcentaje, el mismo número del overlay de neumáticos: 0 es un neumático nuevo, 100 es el límite.",
+    "Las metas ahora avisan que cuentan solo en práctica libre y vuelta rápida, no en carrera.",
+    "Los perfiles de piloto y de ingeniero muestran el mismo nombre: el que pusiste en PitSense."
+   ]
+  },
+  {
    "v": "0.72.0",
    "d": "2026-12-28",
    "n": [
