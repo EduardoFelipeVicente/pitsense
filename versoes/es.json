@@ -2,6 +2,16 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.73.0",
+   "d": "2026-12-28",
+   "n": [
+    "Cinco metas nuevas en PRÁCTICA › METAS: ritmo medio, consistencia, presión de los neumáticos, desgaste de los neumáticos y sin bloquear ruedas. PitSense sugiere el número a partir de tus vueltas, o eliges el tuyo.",
+    "Vueltas sin corte, consistencia, presión y sin bloquear ruedas valen en cualquier pista y coche. Ritmo medio y desgaste valen en la pista y el coche elegidos.",
+    "Ritmo medio y desgaste usan las últimas 5 vueltas que cuentan. El ritmo también aparece en km/h.",
+    "El desgaste estimado de cada vuelta ahora queda guardado en el historial. La sugerencia de esa meta aparece después de algunas vueltas nuevas."
+   ]
+  },
+  {
    "v": "0.72.1",
    "d": "2026-12-28",
    "n": [

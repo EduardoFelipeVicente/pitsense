@@ -2,6 +2,16 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.73.0",
+   "d": "2026-12-28",
+   "n": [
+    "Cinco metas novas em TREINO › METAS: ritmo médio, consistência, pressão dos pneus, desgaste dos pneus e sem travar roda. O PitSense sugere o número a partir das suas voltas, ou você escolhe o seu.",
+    "Voltas sem corte, consistência, pressão e sem travar roda valem em qualquer pista e carro. Ritmo médio e desgaste valem na pista e no carro escolhidos.",
+    "Ritmo médio e desgaste usam as últimas 5 voltas que contam. O ritmo aparece também em km/h.",
+    "O desgaste estimado de cada volta agora fica guardado no histórico. A sugestão dessa meta aparece depois de algumas voltas novas."
+   ]
+  },
+  {
    "v": "0.72.1",
    "d": "2026-12-28",
    "n": [

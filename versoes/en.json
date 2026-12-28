@@ -2,6 +2,16 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.73.0",
+   "d": "2026-12-28",
+   "n": [
+    "Five new goals in PRACTICE › GOALS: average pace, consistency, tyre pressure, tyre wear and no wheel lock-ups. PitSense suggests the number from your laps, or you choose your own.",
+    "Laps without a cut, consistency, pressure and no wheel lock-ups count on any track and car. Average pace and wear count on the chosen track and car.",
+    "Average pace and wear use the last 5 laps that count. Pace is also shown in km/h.",
+    "The estimated wear of each lap is now kept in the history. The suggestion for that goal shows up after a few new laps."
+   ]
+  },
+  {
    "v": "0.72.1",
    "d": "2026-12-28",
    "n": [
