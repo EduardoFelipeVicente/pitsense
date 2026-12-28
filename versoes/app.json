@@ -1,23 +1,20 @@
 {
- "v": "0.11.0",
+ "v": "0.11.1",
  "n": {
   "pt": [
-   "Tela nova: Minhas corridas. As últimas 20, com posição, melhor volta e onde você perdeu mais, até com o PC desligado.",
-   "Tela nova: Próxima parada. Janela, combustível, pneus e o botão MARCAR NO BOX.",
-   "Tela nova: Recados. A conversa com a equipe em um toque.",
-   "As três ficam no alto da aba PIT WALL e precisam do PitSense 0.63.0 ou mais novo no PC."
+   "O celular mostra os mesmos litros do plano de corrida e as cores de fábrica do PC.",
+   "Ao entrar com o código de ENVIAR, ele avisa que espera o piloto permitir.",
+   "O relógio volta a enviar os batimentos se o PitSense do PC for reaberto."
   ],
   "en": [
-   "New screen: My races. The last 20, with position, best lap and where you lost most, even with the PC off.",
-   "New screen: Next stop. Window, fuel, tyres and the SET THE PIT STOP button.",
-   "New screen: Messages. One-tap talk with your team.",
-   "All three are at the top of the PIT WALL tab and need PitSense 0.63.0 or newer on the PC."
+   "The phone shows the same litres as the race plan and the PC's default colors.",
+   "When you join with the SEND code, it tells you it is waiting for the driver to allow it.",
+   "The watch resumes sending your heart rate if PitSense on the PC is reopened."
   ],
   "es": [
-   "Pantalla nueva: Mis carreras. Las últimas 20, con posición, mejor vuelta y dónde perdiste más, incluso con el PC apagado.",
-   "Pantalla nueva: Próxima parada. Ventana, combustible, neumáticos y el botón MARCAR EN EL BOX.",
-   "Pantalla nueva: Mensajes. La conversación con el equipo en un toque.",
-   "Las tres están arriba en la pestaña PIT WALL y necesitan PitSense 0.63.0 o más nuevo en el PC."
+   "El celular muestra los mismos litros del plan de carrera y los colores de fábrica del PC.",
+   "Al entrar con el código de ENVIAR, avisa que espera el permiso del piloto.",
+   "El reloj vuelve a enviar los latidos si se reabre PitSense en el PC."
   ]
  }
 }

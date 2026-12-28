@@ -1727,6 +1727,15 @@
  ],
  "cel": [
   {
+   "v": "0.11.1",
+   "d": "2026-12-28",
+   "n": [
+    "El celular muestra los mismos litros del plan de carrera y los colores de fábrica del PC.",
+    "Al entrar con el código de ENVIAR, avisa que espera el permiso del piloto.",
+    "El reloj vuelve a enviar los latidos si se reabre PitSense en el PC."
+   ]
+  },
+  {
    "v": "0.11.0",
    "d": "2026-12-27",
    "n": [

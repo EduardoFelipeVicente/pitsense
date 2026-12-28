@@ -1727,6 +1727,15 @@
  ],
  "cel": [
   {
+   "v": "0.11.1",
+   "d": "2026-12-28",
+   "n": [
+    "The phone shows the same litres as the race plan and the PC's default colors.",
+    "When you join with the SEND code, it tells you it is waiting for the driver to allow it.",
+    "The watch resumes sending your heart rate if PitSense on the PC is reopened."
+   ]
+  },
+  {
    "v": "0.11.0",
    "d": "2026-12-27",
    "n": [
