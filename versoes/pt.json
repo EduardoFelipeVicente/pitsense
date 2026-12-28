@@ -2,6 +2,15 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.70.1",
+   "d": "2026-12-28",
+   "n": [
+    "A faixa de pressão que você escolhe no overlay Pneus e freios (com a automática desligada) vale também no celular e no pit wall.",
+    "O Pneus e freios simples e o Painel avançado agora usam as cores das faixas que você escolheu.",
+    "Saíram do Pneus e freios as temperaturas interna, meio e externa, que o ACC não informa e apareciam sem dado."
+   ]
+  },
+  {
    "v": "0.70.0",
    "d": "2026-12-28",
    "n": [

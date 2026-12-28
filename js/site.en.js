@@ -22,7 +22,7 @@ const OV=[
  ["gforce","carro",_("G circle"),_("G force under braking, cornering and acceleration, with trail, peak and the tyres that slip."),[_("Trail of the last seconds"),_("Peak in each direction")]],
  ["brakegrip","carro",_("Brakes and traction"),_("The 4 wheels with brake pressure, red when locking and yellow when spinning, with ABS, TC and the lap count."),[_("Locking wheel in red"),_("Spinning wheel in yellow"),_("How many times per lap")]],
  ["balance","carro",_("Car balance"),_("Live understeer/oversteer meter, lap average and balance in each corner."),[_("Live meter"),_("Per-corner table for your setup")]],
- ["tyres","carro",_("Tyres and brakes"),_("The car widget: pressure, tyre and brake temperatures and pad and disc wear on all four wheels."),[_("Inner, middle and outer temperature"),_("Current and suggested cold pressure"),_("Wear in % and per hour")]],
+ ["tyres","carro",_("Tyres and brakes"),_("The car widget: pressure, tyre and brake temperatures and pad and disc wear on all four wheels."),[_("Tyre and brake temperature, with the range you choose"),_("Current and suggested cold pressure"),_("Wear in % and per hour")]],
  ["tyressimple","carro",_("Simple tyres and brakes"),_("Four wheels with tyre and brake temperature: blue cold, green on target, red hot."),[_("Just colors: cold, on target, hot")],1],
  ["damage","carro",_("Damage"),_("A drawing of the car with the damaged parts in color and how long the repair takes at the stop."),[_("Bodywork and suspension, wheel by wheel"),_("Seconds of repair")]],
  ["fuel","carro",_("Fuel"),_("Average consumption, what's left and how much to refuel."),[_("Laps left in the tank"),_("How much to add at the next stop")]],

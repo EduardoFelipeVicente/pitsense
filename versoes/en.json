@@ -2,6 +2,15 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.70.1",
+   "d": "2026-12-28",
+   "n": [
+    "The pressure range you choose in the Tyres and brakes overlay (with automatic turned off) now also applies on the phone and the pit wall.",
+    "Simple tyres and brakes and the Advanced dash now use the colors of the ranges you chose.",
+    "The inner, middle and outer temperatures are gone from Tyres and brakes: ACC does not report them, so they showed no data."
+   ]
+  },
+  {
    "v": "0.70.0",
    "d": "2026-12-28",
    "n": [

@@ -22,7 +22,7 @@ const OV=[
  ["gforce","carro",_("Círculo de G"),_("Força G na freada, na curva e na aceleração, com rastro, máximo e os pneus que escorregam."),[_("Rastro dos últimos segundos"),_("Máximo de cada direção")]],
  ["brakegrip","carro",_("Freio e tração"),_("As 4 rodas com a pressão de freio, vermelhas quando travam e amarelas quando patinam, com ABS, TC e a contagem da volta."),[_("Roda travando em vermelho"),_("Roda patinando em amarelo"),_("Quantas vezes na volta")]],
  ["balance","carro",_("Equilíbrio do carro"),_("Medidor de sub e sobre-esterço ao vivo, média da volta e equilíbrio em cada curva."),[_("Medidor ao vivo"),_("Tabela por curva para o acerto")]],
- ["tyres","carro",_("Pneus e freios"),_("O carrinho: pressão, temperatura dos pneus e dos freios e desgaste de pastilha e disco nas quatro rodas."),[_("Temperatura interna, meio e externa"),_("Pressão atual e fria sugerida"),_("Desgaste em % e por hora")]],
+ ["tyres","carro",_("Pneus e freios"),_("O carrinho: pressão, temperatura dos pneus e dos freios e desgaste de pastilha e disco nas quatro rodas."),[_("Temperatura do pneu e do freio, com a faixa que você escolher"),_("Pressão atual e fria sugerida"),_("Desgaste em % e por hora")]],
  ["tyressimple","carro",_("Pneus e freios simples"),_("Quatro rodas com a temperatura do pneu e do freio: azul frio, verde no ponto, vermelho quente."),[_("Só cores: frio, no ponto, quente")],1],
  ["damage","carro",_("Danos"),_("O desenho do carro com as partes batidas em cor e quanto tempo leva o conserto na parada."),[_("Carroceria e suspensão, roda por roda"),_("Segundos de conserto")]],
  ["fuel","carro",_("Combustível"),_("Consumo médio, quanto falta e quanto abastecer."),[_("Voltas que ainda dá"),_("Quanto abastecer na próxima parada")]],
