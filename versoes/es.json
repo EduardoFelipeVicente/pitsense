@@ -2,6 +2,18 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.71.0",
+   "d": "2026-12-28",
+   "n": [
+    "Animación al abrir PitSense: las luces de salida se encienden una a una, se ponen verdes y el coche arranca, mientras el programa carga. Puedes desactivar la animación, o solo el sonido, en CONFIGURACIÓN › APLICACIÓN.",
+    "¿Un trompo o una salida de pista? El ingeniero te dice cuándo puedes volver: espera, casi o libre. En la vuelta de salida de la clasificación, te ayuda a empezar la vuelta con espacio delante. Las opciones están en INGENIERO VIRTUAL › AVISOS.",
+    "Metas en PRÁCTICA: elige hasta tres, sugeridas por tus vueltas o creadas por ti. El ingeniero te acompaña, el nuevo overlay Objetivos muestra el progreso y al final ves si lo lograste.",
+    "Di \"anota: frena antes del cartel\" con el botón de preguntar y el ingeniero te lo recuerda antes de esa curva en las próximas vueltas.",
+    "En PREPARAR, la nueva FICHA DE LA PISTA reúne mejor vuelta, ritmo, consumo, presiones, setup y las curvas donde más tiempo pierdes.",
+    "Nuevo PERFIL: tus carreras, victorias, podios, distancia, pista y coche favoritos e índices de choques y trompos, sumando las grabaciones que ya tienes. Los ingenieros también tienen el suyo, que cuenta desde esta versión. Se puede guardar como imagen."
+   ]
+  },
+  {
    "v": "0.70.1",
    "d": "2026-12-28",
    "n": [

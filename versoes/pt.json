@@ -2,6 +2,18 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.71.0",
+   "d": "2026-12-28",
+   "n": [
+    "Animação ao abrir o PitSense: as luzes de largada acendem uma a uma, ficam verdes e o carro liga, enquanto o programa carrega. Dá para desligar a animação, ou só o som, em CONFIGURAÇÕES › APLICATIVO.",
+    "Rodou ou saiu da pista? O engenheiro diz quando dá para voltar: espera, quase ou livre. Na volta de saída da classificação, ele ajuda você a abrir a volta com espaço na frente. As opções ficam em ENGENHEIRO VIRTUAL › AVISOS.",
+    "Metas no TREINO: escolha até três, sugeridas pelas suas voltas ou criadas por você. O engenheiro acompanha, o novo overlay Objetivos mostra o progresso, e no fim você vê se conseguiu.",
+    "Diga \"anota: freia antes da placa\" pelo botão de perguntar e o engenheiro lembra você antes daquela curva nas próximas voltas.",
+    "Em PREPARAR, a nova FICHA DA PISTA junta melhor volta, ritmo, consumo, pressão, setup e as curvas onde você mais perde tempo.",
+    "Novo PERFIL: suas corridas, vitórias, pódios, distância, pista e carro favoritos e índices de batidas e rodadas, já somando as gravações que você tem. Engenheiros também têm o seu, contando a partir desta versão. Dá para salvar como imagem."
+   ]
+  },
+  {
    "v": "0.70.1",
    "d": "2026-12-28",
    "n": [

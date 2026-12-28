@@ -84,6 +84,8 @@
         <p class="lead">O spotter fala na hora, sem esperar a fila das outras mensagens.</p>
         <ul class="pts">
           <li><b>"Esquerda!"</b>, <b>"Direita!"</b>, <b>"Três lado a lado."</b> e <b>"Esquerda liberada."</b>: frases curtas.</li>
+          <li><b>Rodou ou saiu da pista?</b> Ele olha quem vem chegando e diz quando dá para voltar: espera, quase ou livre.</li>
+          <li><b>Na classificação</b>, ajuda você a abrir a volta com espaço na frente.</li>
           <li>Funciona junto com os overlays Radar e Ponto cego.</li>
         </ul>
         <div class="quote"><button class="play" type="button" data-voz="pt-spotter" aria-label="Ouvir">▶</button><span>“Esquerda! Esquerda liberada.”</span></div>
@@ -99,6 +101,7 @@
           <li><b>Até 3 dicas em cada sessão</b>, uma por curva.</li>
           <li><b>Treino de uma curva:</b> escolha a curva no relatório, ou a pior por um botão, e ouça a cada volta se melhorou.</li>
           <li><b>Notas de pista:</b> escreva um lembrete num ponto da volta, e ele fala um pouco antes, só no treino.</li>
+          <li><b>Metas:</b> escolha até três para a sessão, e ele diz como você está indo.</li>
           <li><b>Freada antes ou depois</b> da sua volta de referência.</li>
           <li><b>Bipe agudo</b> no ponto de freada da referência.</li>
           <li><b>Bipe grave</b> 1 segundo antes, para tirar o pé e economizar (lift and coast).</li>
@@ -130,6 +133,7 @@
           <li><b>Peça:</b> “TC 4”, “Coloca 20 litros”, “Coloca o jogo três”, “Gasolina pra mais uma volta”. O que é do box só muda depois do seu “confirmo”.</li>
           <li><b>Mudou de ideia?</b> Diga “Desfaz” em até 2 minutos. E “Avisa a equipe que vou parar” manda o recado para o pit wall.</li>
           <li><b>Conte como o carro está:</b> “Está saindo de frente na entrada”. Ele oferece uma mudança pequena no freio, no TC ou no ABS e anota tudo para a garagem.</li>
+          <li><b>Anote uma curva:</b> diga “Anota: freia antes da placa” e ele lembra você antes dela nas próximas voltas.</li>
           <li><b>Sem internet:</b> a sua voz não sai do PC e não é gravada.</li>
           <li><b>Em português, inglês e espanhol</b>, no idioma do app. O reconhecedor é baixado à parte (488 MB) e usa perto de 800 MB de memória na pista.</li>
         </ul>
@@ -194,7 +198,7 @@
 </div></dialog>
 <dialog class="zoom" id="zoom" aria-label="Tela ampliada"><img alt=""><button class="x" type="button" aria-label="Fechar">✕</button></dialog>
 
-<script src="js/site.pt.js?v=8cb49d33"></script>
+<script src="js/site.pt.js?v=06995669"></script>
 <script>(()=>{const k="pitsense-nao-contar",c=new URLSearchParams(location.search).get("contar");let off=false;try{if(c==="nao")localStorage.setItem(k,"1");if(c==="sim")localStorage.removeItem(k);off=localStorage.getItem(k)==="1"}catch(e){}if(c==="nao"||c==="sim")alert(off?"Pronto: as visitas deste navegador não entram na contagem.":c==="sim"?"Pronto: as visitas deste navegador voltaram a contar.":"Este navegador não deixou guardar a escolha: as visitas continuam contando.");if(off||location.hostname!=="eduardofelipevicente.github.io")return;const s=document.createElement("script");s.type="module";s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",'{"token": "0632d81440d1420e81bef049f263f848", "spa": false}');document.body.append(s)})()</script>
 </body>
 </html>

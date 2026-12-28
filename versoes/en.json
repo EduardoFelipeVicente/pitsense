@@ -2,6 +2,18 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.71.0",
+   "d": "2026-12-28",
+   "n": [
+    "Opening animation: the start lights come on one by one, turn green and the car starts, while PitSense loads. Turn off the animation, or just the sound, in SETTINGS › APP.",
+    "Spun or went off? The engineer tells you when you can rejoin: wait, nearly or clear. On the qualifying out lap, he helps you start your lap with a gap ahead. The options are in VIRTUAL ENGINEER › ALERTS.",
+    "Goals in PRACTICE: choose up to three, suggested by your laps or created by you. The engineer follows along, the new Goals overlay shows your progress, and at the end you see whether you made it.",
+    "Say \"note: brake before the board\" with the ask button and the engineer reminds you before that corner on the next laps.",
+    "In PREPARE, the new TRACK SHEET brings together your best lap, pace, fuel use, pressures, setup and the corners where you lose the most time.",
+    "New PROFILE: your races, wins, podiums, distance, favourite track and car, and crash and spin rates, including the recordings you already have. Engineers get one too, counting from this version on. You can save it as an image."
+   ]
+  },
+  {
    "v": "0.70.1",
    "d": "2026-12-28",
    "n": [
