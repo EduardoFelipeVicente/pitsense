@@ -2,6 +2,14 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.65.0",
+   "d": "2026-12-27",
+   "n": [
+    "Agora dá para falar com o engenheiro em espanhol também: com o app em espanhol, faça perguntas, peça mudanças e conte como está o carro por voz.",
+    "O engenheiro separa melhor a sua resposta quando há duas perguntas em aberto ao mesmo tempo."
+   ]
+  },
+  {
    "v": "0.64.0",
    "d": "2026-12-27",
    "n": [
