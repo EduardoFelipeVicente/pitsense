@@ -178,5 +178,6 @@
 <dialog class="zoom" id="zoom" aria-label="Pantalla ampliada"><img alt=""><button class="x" type="button" aria-label="Cerrar">✕</button></dialog>
 
 <script src="js/site.es.js?v=911aa32c"></script>
+<script>(()=>{const k="pitsense-nao-contar",c=new URLSearchParams(location.search).get("contar");let off=false;try{if(c==="nao")localStorage.setItem(k,"1");if(c==="sim")localStorage.removeItem(k);off=localStorage.getItem(k)==="1"}catch(e){}if(c==="nao"||c==="sim")alert(off?"Pronto: as visitas deste navegador não entram na contagem.":c==="sim"?"Pronto: as visitas deste navegador voltaram a contar.":"Este navegador não deixou guardar a escolha: as visitas continuam contando.");if(off||location.hostname!=="eduardofelipevicente.github.io")return;const s=document.createElement("script");s.type="module";s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",'{"token": "0632d81440d1420e81bef049f263f848", "spa": false}');document.body.append(s)})()</script>
 </body>
 </html>

@@ -100,6 +100,7 @@
       <div id="e-o-endereco-de-internet-ip" class="card"><h3>E o endereço de internet (IP)?</h3><p>O PitSense não coleta o seu IP nem a sua localização. Só a ligação direta, se você ligar, mostra o seu IP a alguém: o PC do outro lado. Como em qualquer site, o servidor que recebe uma conexão enxerga o endereço de onde ela vem, porque é assim que a internet entrega a resposta. Quem faz o PitSense não recebe esse endereço, e o programa não guarda.</p></div>
     </div>
     <!-- Liga junto com a contagem de visitas: "visitas" em installer/site-opcoes.json. -->
+    <div class="card" id="visitas" style="margin-top:20px"><h3>Visitas a este site</h3><p>Este site conta as visitas de cada página, sem cookies e sem saber quem você é. Quem conta é o Cloudflare Web Analytics, um serviço gratuito. Ele mostra só totais: páginas vistas, país, site de onde a pessoa veio, navegador, sistema, tipo de aparelho e tempo para abrir a página.</p><p>Como em qualquer site, o Cloudflare enxerga o endereço de internet (IP) da conexão; nós não o recebemos. O que você escreve na busca não sai da página. O programa PitSense, o app de celular e a página do pit wall ficam fora dessa contagem.</p></div>
   </div></section>
   <!-- O mesmo texto está no app, em AJUSTES › Uso de dados (settings_screen.dart): mudar os dois juntos. -->
   <section class="alt"><div class="wrap">
@@ -160,5 +161,6 @@
 <dialog class="zoom" id="zoom" aria-label="Tela ampliada"><img alt=""><button class="x" type="button" aria-label="Fechar">✕</button></dialog>
 
 <script src="js/site.pt.js?v=8cb49d33"></script>
+<script>(()=>{const k="pitsense-nao-contar",c=new URLSearchParams(location.search).get("contar");let off=false;try{if(c==="nao")localStorage.setItem(k,"1");if(c==="sim")localStorage.removeItem(k);off=localStorage.getItem(k)==="1"}catch(e){}if(c==="nao"||c==="sim")alert(off?"Pronto: as visitas deste navegador não entram na contagem.":c==="sim"?"Pronto: as visitas deste navegador voltaram a contar.":"Este navegador não deixou guardar a escolha: as visitas continuam contando.");if(off||location.hostname!=="eduardofelipevicente.github.io")return;const s=document.createElement("script");s.type="module";s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",'{"token": "0632d81440d1420e81bef049f263f848", "spa": false}');document.body.append(s)})()</script>
 </body>
 </html>
