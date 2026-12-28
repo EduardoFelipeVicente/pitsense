@@ -2,6 +2,15 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.66.0",
+   "d": "2026-12-28",
+   "n": [
+    "Tyre sets: ENDURANCE shows how many laps each set has and suggests which one to use at the next stop.",
+    "Choose the set on screen or say \"put on set three\", and PitSense marks it for the stop.",
+    "Voice questions: when it doesn't get an order, the answer comes in the language of the app."
+   ]
+  },
+  {
    "v": "0.65.0",
    "d": "2026-12-27",
    "n": [

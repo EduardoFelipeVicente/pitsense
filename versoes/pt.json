@@ -2,6 +2,15 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.66.0",
+   "d": "2026-12-28",
+   "n": [
+    "Jogo de pneus: o ENDURANCE mostra quantas voltas cada jogo já tem e sugere qual usar na próxima parada.",
+    "Escolha o jogo na tela ou diga \"coloca o jogo três\", e o PitSense marca no box.",
+    "Perguntas por voz: quando ele não entende um pedido, a resposta sai no idioma do app."
+   ]
+  },
+  {
    "v": "0.65.0",
    "d": "2026-12-27",
    "n": [
