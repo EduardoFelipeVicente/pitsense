@@ -2,6 +2,15 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.62.0",
+   "d": "2026-12-27",
+   "n": [
+    "Novo: contagem para a freada. O engenheiro diz “três, dois, um, freia” no ponto da sua volta de referência, nas curvas que você escolher. Ligue em ENGENHEIRO VIRTUAL › VOLTA DE REFERÊNCIA.",
+    "Novo: resumo falado da volta, com o tempo, a diferença para a sua melhor e a curva onde você mais perdeu. Ligue em ENGENHEIRO VIRTUAL › RESUMOS.",
+    "Letras pequenas? Em CONFIGURAÇÕES › APLICATIVO, escolha o TAMANHO DA INTERFACE: 100%, 115% ou 130%. Os overlays não mudam."
+   ]
+  },
+  {
    "v": "0.61.0",
    "d": "2026-12-27",
    "n": [

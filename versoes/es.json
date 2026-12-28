@@ -2,6 +2,15 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.62.0",
+   "d": "2026-12-27",
+   "n": [
+    "Nuevo: cuenta atrás para la frenada. El ingeniero dice “tres, dos, uno, frena” en el punto de tu vuelta de referencia, en las curvas que elijas. Actívala en INGENIERO VIRTUAL › VUELTA DE REFERENCIA.",
+    "Nuevo: resumen hablado de la vuelta, con el tiempo, la diferencia con tu mejor vuelta y la curva donde más perdiste. Actívalo en INGENIERO VIRTUAL › RESÚMENES.",
+    "¿Letra pequeña? En CONFIGURACIÓN › APLICACIÓN, elige el TAMAÑO DE LA INTERFAZ: 100%, 115% o 130%. Los overlays no cambian."
+   ]
+  },
+  {
    "v": "0.61.0",
    "d": "2026-12-27",
    "n": [

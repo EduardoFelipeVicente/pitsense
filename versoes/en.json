@@ -2,6 +2,15 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.62.0",
+   "d": "2026-12-27",
+   "n": [
+    "New: braking countdown. The engineer says “three, two, one, brake” at your reference lap's braking point, at the corners you choose. Turn it on in VIRTUAL ENGINEER › REFERENCE LAP.",
+    "New: spoken lap summary, with your time, the gap to your best and the corner where you lost most. Turn it on in VIRTUAL ENGINEER › SUMMARIES.",
+    "Text too small? In SETTINGS › APP, choose the INTERFACE SIZE: 100%, 115% or 130%. The overlays do not change."
+   ]
+  },
+  {
    "v": "0.61.0",
    "d": "2026-12-27",
    "n": [
