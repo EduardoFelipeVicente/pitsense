@@ -2,6 +2,17 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.69.0",
+   "d": "2026-12-28",
+   "n": [
+    "New STRATEGY screen, under PREPARE: race type, stops, drivers, rules and briefing in one place. It replaces ENDURANCE and the old PREPARE.",
+    "One click on 20 MIN, 6 H or another type fills in the race, and anything you change is kept in that type. MY RACE lets you create your own.",
+    "For short races, the screen shows only the essentials.",
+    "What is missing before you race shows in one line at the top: FIX sorts it out, SEE ALL shows each item.",
+    "If the active plan does not match the ACC race, the screen offers to use the one from the game. Your plans and race types are still there."
+   ]
+  },
+  {
    "v": "0.68.0",
    "d": "2026-12-28",
    "n": [

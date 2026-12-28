@@ -2,6 +2,17 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.69.0",
+   "d": "2026-12-28",
+   "n": [
+    "Nueva pantalla ESTRATEGIA, en PREPARAR: tipo de carrera, paradas, pilotos, reglas y briefing en un solo lugar. Reemplaza a ENDURANCE y al antiguo PREPARAR.",
+    "Un clic en 20 MIN, 6 H u otro tipo ya rellena la carrera, y lo que cambies queda guardado en ese tipo. En MI CARRERA creas la tuya.",
+    "En carreras cortas, la pantalla muestra solo lo esencial.",
+    "Lo que falta para correr aparece en una línea arriba: RESOLVER lo arregla, VER TODO muestra cada punto.",
+    "Si el plan activo no coincide con la carrera de ACC, la pantalla ofrece usar la del juego. Tus planes y tipos de carrera siguen ahí."
+   ]
+  },
+  {
    "v": "0.68.0",
    "d": "2026-12-28",
    "n": [

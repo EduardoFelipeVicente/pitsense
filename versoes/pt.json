@@ -2,6 +2,17 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.69.0",
+   "d": "2026-12-28",
+   "n": [
+    "Nova tela ESTRATÉGIA, em PREPARAR: tipo de corrida, paradas, pilotos, regras e briefing num lugar só. Ela substitui o ENDURANCE e o antigo PREPARAR.",
+    "Um clique em 20 MIN, 6 H ou outro tipo já preenche a corrida, e o que você mudar fica guardado naquele tipo. Em MINHA CORRIDA você cria o seu.",
+    "Em corrida curta, a tela mostra só o essencial.",
+    "O que falta para correr aparece em uma linha no topo: RESOLVER arruma, VER TUDO mostra cada item.",
+    "Se o plano ligado não bate com a corrida do ACC, a tela oferece usar a do jogo. Seus planos e tipos de corrida continuam lá."
+   ]
+  },
+  {
    "v": "0.68.0",
    "d": "2026-12-28",
    "n": [
