@@ -2,6 +2,19 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.60.0",
+   "d": "2026-12-27",
+   "n": [
+    "Nobody gets in without your permission: when another PC uses your code, you see a request and choose to let it in always, only this time, or not at all.",
+    "You choose what each person can do: talk on the radio, send messages and pit plans, control the car.",
+    "On track the request shows over the game and you answer from the wheel. The engineer tells you too, and you can answer by voice (in Portuguese only).",
+    "Send: list of who has access, with nickname, permissions, revoke and block. A revoked person leaves at once and their PC forgets your code.",
+    "Receive: list of your drivers, with nicknames and who is sharing right now. If you work for several drivers, switch with one click.",
+    "Paired phones and invites still get in directly. Anyone on an older version needs your permission every time.",
+    "Voice orders (Portuguese only): when the engineer asks you to confirm and doesn't understand the answer, it asks again instead of losing the order."
+   ]
+  },
+  {
    "v": "0.59.4",
    "d": "2026-12-27",
    "n": [

@@ -167,6 +167,17 @@
         img.src = `${url}/favicon.png?${Date.now()}`;
       });
 
+      // Quem é este aparelho para o piloto. Guardado aqui: o endereço da internet muda a cada dia e lá não daria para lembrar.
+      function device() {
+        const made = [...crypto.getRandomValues(new Uint8Array(16))].map((b) => b.toString(16).padStart(2, '0')).join('');
+        try {
+          const saved = localStorage.getItem('pitsense-device');
+          if (saved) return saved;
+          localStorage.setItem('pitsense-device', made);
+        } catch { /* sem onde guardar */ }
+        return made;
+      }
+
       async function enter() {
         const typed = $('code').value.trim();
         hide('anyway', true); $('go').textContent = t.go;
@@ -196,7 +207,7 @@
           else if ($('keep').checked) localStorage.setItem('pitsense-relay', JSON.stringify({ id: c.id, pass, tv: $('tv').checked }));
           else localStorage.removeItem('pitsense-relay');
           if (!invited) localStorage.removeItem('racepro-relay'); // já passou para o nome novo
-          const to = `${info.url}/entrar.html#p=${encodeURIComponent(pass)}${$('tv').checked ? '&go=tv' : ''}`;
+          const to = `${info.url}/entrar.html#p=${encodeURIComponent(pass)}${$('tv').checked ? '&go=tv' : ''}&d=${device()}`;
           if (await alive(info.url)) { location.href = to; return; }
           say(t.off, true); $('go').textContent = t.retry;
           hide('anyway', false); $('anyway').onclick = () => { location.href = to; };

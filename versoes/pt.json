@@ -2,6 +2,19 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.60.0",
+   "d": "2026-12-27",
+   "n": [
+    "Agora ninguém entra sem você permitir: quando outro PC usa o seu código, aparece um pedido e você escolhe se ele entra sempre, só desta vez, ou não entra.",
+    "Você escolhe o que cada um pode fazer: falar no rádio, mandar mensagens e plano de box, comandar o carro.",
+    "Na pista o pedido aparece por cima do jogo e você responde pelo volante. O engenheiro também avisa, e dá para responder por voz: \"aceitar conexão\" ou \"recusar conexão\".",
+    "Enviar: lista de quem tem acesso, com apelido, permissões, revogar e bloquear. Quem é revogado sai na hora e o PC dele esquece o seu código.",
+    "Receber: lista dos seus pilotos, com apelido e aviso de quem está compartilhando agora. Quem trabalha para vários pilotos troca com um clique.",
+    "Celulares já pareados e convites continuam entrando direto. Quem usa uma versão antiga precisa da sua permissão a cada vez.",
+    "Pedidos por voz: quando o engenheiro pergunta se confirma e não entende a resposta, ele pergunta de novo em vez de perder o pedido. \"Confirmo\" e \"cancela\" são as palavras mais seguras."
+   ]
+  },
+  {
    "v": "0.59.4",
    "d": "2026-12-27",
    "n": [
