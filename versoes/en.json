@@ -2,6 +2,17 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.72.0",
+   "d": "2026-12-28",
+   "n": [
+    "Today's pressure: in MY SETUPS, PitSense makes a copy of your setup with the right cold pressure for the current weather, based on your laps at that track. The original is never changed.",
+    "Line against your best lap: in REPORT, ANALYSIS and PLAYER, both lines are shown corner by corner, with the difference in meters at entry, middle and exit.",
+    "ACC's sound can go down while the engineer or the team speaks, and comes back by itself. It is off by default: turn it on in VIRTUAL ENGINEER › VOICE AND SOUND.",
+    "Your corner notes can be spoken only when needed: if you arrive too fast, if you made a mistake on the previous lap or on a wet track. By voice: \"note at turn 1: brake before the board, only if I arrive fast\".",
+    "The Goals overlay description in English and Spanish now shows the correct menu name."
+   ]
+  },
+  {
    "v": "0.71.0",
    "d": "2026-12-28",
    "n": [

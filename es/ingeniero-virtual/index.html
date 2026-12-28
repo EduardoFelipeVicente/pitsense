@@ -133,7 +133,7 @@
           <li><b>Pide:</b> TC a 4, pon 20 litros, pon el juego tres, gasolina para una vuelta más. Lo del box solo cambia después de que confirmes.</li>
           <li><b>¿Cambiaste de idea?</b> Di “Deshaz” en menos de 2 minutos. Y “Avisa al equipo que voy a parar” manda el mensaje al pit wall.</li>
           <li><b>Cuéntale cómo va el coche:</b> “Subvira en la entrada”. Te ofrece un cambio pequeño en el freno, el TC o el ABS y lo anota todo para el garaje.</li>
-          <li><b>Anota una curva:</b> di “Anota: frena antes del cartel” y te lo recuerda antes de esa curva en las próximas vueltas.</li>
+          <li><b>Anota una curva:</b> di “Anota: frena antes del cartel” y te lo recuerda antes de ella en las próximas vueltas. Termina con “solo si llego rápido” y solo habla cuando hace falta.</li>
           <li><b>Sin internet:</b> tu voz no sale del PC y no se graba.</li>
           <li><b>En español, portugués e inglés</b>, en el idioma de la app. El reconocedor se descarga aparte (488 MB) y usa cerca de 800 MB de memoria en pista.</li>
         </ul>
@@ -148,6 +148,7 @@
         <ul class="pts">
           <li><b>Alex y Dora:</b> voces más naturales en portugués, se descargan aparte (344 MB).</li>
           <li><b>Efecto de radio</b>, volumen hasta 300 % y velocidad del habla.</li>
+          <li><b>Juego más bajo al hablar:</b> el sonido de ACC puede bajar mientras habla el ingeniero y volver solo.</li>
           <li><b>Pocos, normal o muchos</b> mensajes, y frases cortas antes de la frenada.</li>
           <li><b>Botones del volante</b> para confirmar, rechazar, pedir resumen y silenciar.</li>
           <li><b>Botón PREGUNTAR:</b> un solo botón para varias respuestas, en el orden que elijas.</li>
@@ -198,7 +199,7 @@
 </div></dialog>
 <dialog class="zoom" id="zoom" aria-label="Pantalla ampliada"><img alt=""><button class="x" type="button" aria-label="Cerrar">✕</button></dialog>
 
-<script src="js/site.es.js?v=61d166f6"></script>
+<script src="js/site.es.js?v=78d9ee47"></script>
 <script>(()=>{const k="pitsense-nao-contar",c=new URLSearchParams(location.search).get("contar");let off=false;try{if(c==="nao")localStorage.setItem(k,"1");if(c==="sim")localStorage.removeItem(k);off=localStorage.getItem(k)==="1"}catch(e){}if(c==="nao"||c==="sim")alert(off?"Pronto: as visitas deste navegador não entram na contagem.":c==="sim"?"Pronto: as visitas deste navegador voltaram a contar.":"Este navegador não deixou guardar a escolha: as visitas continuam contando.");if(off||location.hostname!=="eduardofelipevicente.github.io")return;const s=document.createElement("script");s.type="module";s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",'{"token": "0632d81440d1420e81bef049f263f848", "spa": false}');document.body.append(s)})()</script>
 </body>
 </html>

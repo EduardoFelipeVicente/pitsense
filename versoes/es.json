@@ -2,6 +2,17 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.72.0",
+   "d": "2026-12-28",
+   "n": [
+    "Presión del día: en MIS SETUPS, PitSense crea una copia de tu setup con la presión en frío correcta para el clima de ahora, a partir de tus vueltas en esa pista. El original nunca se modifica.",
+    "Trazada contra tu mejor vuelta: en INFORME, ANÁLISIS y REPRODUCTOR, las dos líneas aparecen curva por curva, con la diferencia en metros en la entrada, el medio y la salida.",
+    "El sonido de ACC puede bajar mientras habla el ingeniero o el equipo, y vuelve solo. Viene desactivado: actívalo en INGENIERO VIRTUAL › VOZ Y SONIDO.",
+    "Tus notas de curva pueden decirse solo cuando hace falta: si llegas demasiado rápido, si fallaste en la vuelta anterior o con pista mojada. Por voz: \"anota en la curva 1: frena antes del cartel, solo si llego rápido\".",
+    "La descripción del overlay Objetivos en inglés y español ahora muestra el nombre correcto del menú."
+   ]
+  },
+  {
    "v": "0.71.0",
    "d": "2026-12-28",
    "n": [
