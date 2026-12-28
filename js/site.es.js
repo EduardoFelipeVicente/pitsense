@@ -157,7 +157,7 @@ const SKIP_TEXT="a o e as os um uma de da do das dos no na nos nas em para por c
 const words=s=>String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().split(/[^a-z0-9]+/).filter(Boolean).map(w=>w.length<4?w:w.replace(/(c|s|z)oes$/,"$1ao").replace(LANG==="en"?/ies$/:/$^/,"y").replace(/s$/,""));
 const SKIP=new Set(words(SKIP_TEXT)); // passa pela mesma conta das palavras escritas: "does" vira "doe"
 // Quanto uma palavra escrita combina com as palavras de um texto: igual 1, começo 0.8, plural diferente 0.7. Sinônimo curto só vale igual.
-const fits=(q,list,syn)=>{let best=0;for(const w of list){if(w===q)return 1;if(syn&&q.length<4)continue;if(w.startsWith(q))best=.8;else if(!best&&q.length>4&&w.length>3&&q.length-w.length<3&&q.startsWith(w))best=.7}return best};
+const fits=(q,list,syn)=>{let best=0;for(const w of list){if(w===q)return 1;if(syn&&q.length<4)continue;if(w.startsWith(q))best=.8;else if(!best&&q.length>4&&w.length>3&&q.length-w.length<2&&q.startsWith(w))best=.7}return best};
 function procurar(index,text){
   const all=words(text).filter(w=>w!=="pitsense"),some=all.filter(w=>!SKIP.has(w)),query=some.length?some:all;
   if(!query.length||query.join("").length<2)return[];
@@ -168,7 +168,7 @@ function procurar(index,text){
     for(let k=0;k<query.length;k++){let best=0;
       index.w[n].forEach((list,part)=>{const v=[100,30,10][part];best=Math.max(best,v*fits(query[k],list));for(const w of same[k])best=Math.max(best,v*.6*fits(w,list,true))});
       if(!best)return;sum+=best}
-    if(index.w[n][0].join(" ").startsWith(query.join(" ")))sum+=40;
+    const name=index.w[n][0].join(" ");if(name.startsWith(all.join(" ")))sum+=50;else if(name.startsWith(query.join(" ")))sum+=40; // "minhas corridas" vale mais com o "minhas"
     out.push([item[5]?sum/2:sum,n,item])});
   return out.sort((a,b)=>b[0]-a[0]||a[1]-b[1]).map(x=>x[2]);
 }

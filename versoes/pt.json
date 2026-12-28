@@ -2,6 +2,21 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.68.0",
+   "d": "2026-12-28",
+   "n": [
+    "Modo engenheiro: em CONFIGURAÇÕES › APLICATIVO, escolha ENGENHEIRO e o menu mostra só o que ele usa. PILOTO traz tudo de volta. Sem licença, o app já abre com esse menu.",
+    "Em PREPARAR, a nova tela CAMPO DE VISÃO calcula o FOV certo para o seu monitor, com 1 ou 3 telas, e mostra o que colocar no ACC.",
+    "O engenheiro não chama mais ao box quando o combustível chega ao fim, mesmo justo. Voz, botões, overlays, pit wall e celular dizem os mesmos litros e a mesma parada do plano de endurance. Depois de uma batida, ele diz o conserto do carro inteiro.",
+    "Pedidos por voz mais seguros: dá para juntar pneus, freios e combustível na mesma frase, e se uma parte não for entendida ele pede para repetir. \"Não desfaz\" e \"se eu colocar 40 litros…\" não mudam mais nada.",
+    "Pneus usados no treino ou na classificação chegam à corrida com o desgaste certo. O plano de endurance segue as regras da corrida e a sua margem de combustível, e o briefing diz as mesmas voltas.",
+    "Pressão e temperatura dos freios seguem a mesma regra no engenheiro, no relatório, no guia de acertos e no reprodutor. Tempo no box, delta e melhor volta estão mais exatos.",
+    "Em corrida com mais de uma classe, os painéis, o RELATIVO e o BOX mostram a posição na classe. Os layouts prontos se ajustam a telas 16:10, 4:3 e a três monitores de larguras diferentes.",
+    "Bloquear um aparelho derruba na hora tudo o que ele tinha aberto. Batimentos do relógio enviados com o código da sessão precisam da sua permissão. O resumo do Discord sai na sua bandeirada.",
+    "Desinstalar tira só o programa: seus arquivos ficam. Se um botão do volante já tinha outro uso, o PitSense avisa qual ficou sem botão."
+   ]
+  },
+  {
    "v": "0.67.0",
    "d": "2026-12-28",
    "n": [

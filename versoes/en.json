@@ -2,6 +2,21 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.68.0",
+   "d": "2026-12-28",
+   "n": [
+    "Engineer mode: in SETTINGS › APP, choose ENGINEER and the menu shows only what an engineer uses. DRIVER brings everything back. Without a license, the app already opens with this menu.",
+    "In PREPARE, the new FIELD OF VIEW screen works out the right FOV for your monitor, with 1 or 3 screens, and shows what to enter in ACC.",
+    "The engineer no longer calls you in when your fuel reaches the finish, even if it is tight. Voice, buttons, overlays, pit wall and phone give the same litres and the same stop as the endurance plan. After a crash, he tells you the repair time for the whole car.",
+    "Safer voice orders: you can ask for tyres, brakes and fuel in one sentence, and if any part is not understood he asks you to repeat. \"Don't undo\" and \"if I add 40 litres…\" no longer change anything.",
+    "Tyres used in practice or qualifying now start the race with the right wear. The endurance plan follows the race rules and your fuel margin, and the briefing gives the same laps.",
+    "Tyre pressure and brake temperature follow the same rule in the engineer, the report, the setup guide and the player. Pit time, delta and best lap are more accurate.",
+    "In multiclass races, the dashes, RELATIVE and PIT show your class position. The ready-made layouts fit 16:10 and 4:3 screens and three monitors of different widths.",
+    "Blocking a device instantly drops everything it had open. Watch heart rate sent with the session code needs your permission. The Discord summary comes at your own chequered flag.",
+    "Uninstalling removes only the program: your files stay. If a wheel button already had another use, PitSense tells you which one lost it."
+   ]
+  },
+  {
    "v": "0.67.0",
    "d": "2026-12-28",
    "n": [
