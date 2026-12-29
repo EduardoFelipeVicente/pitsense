@@ -2,6 +2,15 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.74.0",
+   "d": "2026-12-29",
+   "n": [
+    "The 14-day free trial now has its own name: TRIAL licence. The first opening explains the trial and when it starts counting.",
+    "During the trial, PitSense records the PC code, the start and end of the trial, the version and the last day of use. Name and contact only if you choose to write them.",
+    "Without internet, the trial works just the same."
+   ]
+  },
+  {
    "v": "0.73.0",
    "d": "2026-12-28",
    "n": [

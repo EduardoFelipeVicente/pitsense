@@ -2,6 +2,15 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.74.0",
+   "d": "2026-12-29",
+   "n": [
+    "O teste grátis de 14 dias agora tem o seu próprio nome: licença TRIAL. A primeira abertura explica o teste e quando ele começa a contar.",
+    "Ao testar, o PitSense registra o código do PC, o começo e o fim do teste, a versão e o último dia de uso. Nome e contato só se você quiser escrever.",
+    "Sem internet, o teste funciona do mesmo jeito."
+   ]
+  },
+  {
    "v": "0.73.0",
    "d": "2026-12-28",
    "n": [
