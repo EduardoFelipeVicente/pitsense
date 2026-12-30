@@ -2,6 +2,18 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.75.0",
+   "d": "2026-12-30",
+   "n": [
+    "Fale com o engenheiro sobre o PC: FPS, temperaturas, memória e se está esquentando. Por voz você também muda o som do computador, controla a música e tira print.",
+    "Comandos do app por voz: mostrar ou esconder overlays, trocar de layout, procurar atualização, saber se está gravando e como estão as metas.",
+    "Mais perguntas de pista: seu recorde, quanto falta para ele, voltas guardadas, travadas de roda e batimento.",
+    "Mude o jeito do engenheiro falando: volume, velocidade, quantidade e tamanho das mensagens, avisos, humor e resumos. \"Desfaz\" volta atrás.",
+    "Ele entende mais jeitos de falar. Na dúvida, pergunta \"Você quer…?\" e só faz depois do seu \"confirmo\".",
+    "Tela nova ENGENHEIRO VIRTUAL › EXEMPLOS: o que dá para falar, com busca, separado em informações, carro, app e PC."
+   ]
+  },
+  {
    "v": "0.74.0",
    "d": "2026-12-29",
    "n": [

@@ -2,6 +2,18 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.75.0",
+   "d": "2026-12-30",
+   "n": [
+    "Talk to the engineer about the PC: FPS, temperatures, memory and whether it is running hot. By voice you can also change the computer sound, control the music and take a screenshot.",
+    "App commands by voice: show or hide overlays, switch layouts, check for updates, ask if it is recording and how your goals are going.",
+    "More track questions: your record, how far you are from it, saved laps, wheel lock-ups and heart rate.",
+    "Change how the engineer talks by speaking: volume, speed, number and length of messages, alerts, mood and summaries. \"Undo\" takes it back.",
+    "It understands more ways of speaking. When in doubt, it asks \"Do you want to…?\" and only acts after you confirm.",
+    "New screen VIRTUAL ENGINEER › EXAMPLES: what you can say, with search, split into information, car, app and PC."
+   ]
+  },
+  {
    "v": "0.74.0",
    "d": "2026-12-29",
    "n": [

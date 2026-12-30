@@ -2,6 +2,18 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.75.0",
+   "d": "2026-12-30",
+   "n": [
+    "Habla con el ingeniero sobre el PC: FPS, temperaturas, memoria y si se está calentando. Por voz también cambias el sonido del ordenador, controlas la música y haces una captura.",
+    "Comandos de la app por voz: mostrar u ocultar overlays, cambiar de layout, buscar actualizaciones, saber si está grabando y cómo van las metas.",
+    "Más preguntas de pista: tu récord, cuánto te falta para él, vueltas guardadas, bloqueos de rueda y pulso.",
+    "Cambia la forma de hablar del ingeniero con la voz: volumen, velocidad, cantidad y tamaño de los mensajes, avisos, humor y resúmenes. \"Deshacer\" vuelve atrás.",
+    "Entiende más formas de hablar. En la duda, pregunta \"¿Quieres…?\" y solo actúa después de que confirmes.",
+    "Pantalla nueva INGENIERO VIRTUAL › EJEMPLOS: lo que puedes decir, con búsqueda, separado en información, coche, app y PC."
+   ]
+  },
+  {
    "v": "0.74.0",
    "d": "2026-12-29",
    "n": [
