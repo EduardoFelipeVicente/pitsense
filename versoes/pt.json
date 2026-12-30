@@ -2,6 +2,16 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.76.0",
+   "d": "2026-12-30",
+   "n": [
+    "Ao abrir, o PitSense procura versão nova. Se houver, mostra o que mudou e pergunta: ATUALIZAR AGORA ou AGORA NÃO.",
+    "A pergunta não aparece durante a sessão do ACC nem durante o Tour. Se você disser que não, ela volta na próxima vez que abrir o app.",
+    "Para não ser perguntado, desligue \"Procurar atualizações sozinho\" em CONFIGURAÇÕES › ATUALIZAÇÃO.",
+    "A tela EXEMPLOS agora mostra as colunas alinhadas em todos os idiomas."
+   ]
+  },
+  {
    "v": "0.75.0",
    "d": "2026-12-30",
    "n": [

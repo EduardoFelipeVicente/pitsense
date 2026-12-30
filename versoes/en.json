@@ -2,6 +2,16 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.76.0",
+   "d": "2026-12-30",
+   "n": [
+    "On opening, PitSense looks for a new version. If there is one, it shows what changed and asks: UPDATE NOW or NOT NOW.",
+    "The question does not show during an ACC session or the Tour. If you say no, it comes back the next time you open the app.",
+    "If you don't want to be asked, turn off the automatic update check in SETTINGS › UPDATE.",
+    "The EXAMPLES screen now shows aligned columns in every language."
+   ]
+  },
+  {
    "v": "0.75.0",
    "d": "2026-12-30",
    "n": [
