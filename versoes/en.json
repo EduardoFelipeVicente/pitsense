@@ -2,6 +2,14 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.76.1",
+   "d": "2026-12-31",
+   "n": [
+    "Fixed: on a PC that never had PitSense, the installation stopped with a \"could not install\" message. It happened in versions 0.68.0 to 0.76.0.",
+    "If you already have PitSense installed, you were not affected: nothing changes for you."
+   ]
+  },
+  {
    "v": "0.76.0",
    "d": "2026-12-30",
    "n": [

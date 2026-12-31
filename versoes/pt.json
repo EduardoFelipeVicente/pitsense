@@ -2,6 +2,14 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.76.1",
+   "d": "2026-12-31",
+   "n": [
+    "Corrigido: em um PC que nunca teve o PitSense, a instalação parava com a mensagem \"NÃO FOI POSSÍVEL INSTALAR\". Acontecia nas versões 0.68.0 a 0.76.0.",
+    "Quem já tem o PitSense instalado não era afetado: nada muda no seu uso."
+   ]
+  },
+  {
    "v": "0.76.0",
    "d": "2026-12-30",
    "n": [
