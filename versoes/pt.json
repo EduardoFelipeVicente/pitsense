@@ -2,6 +2,16 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.80.0",
+   "d": "2026-12-31",
+   "n": [
+    "Comande a transmissão pelo celular ou tablet Android: a aba STREAMER troca de câmera e de carro, liga e desliga cada overlay e ajusta o narrador. Precisa do app do celular 0.12.0.",
+    "A trava continua: enquanto você dirige, a câmera não troca, nem pelo celular.",
+    "Corridas em que você só assistiu ou transmitiu, sem dirigir, não ficam mais em GRAVAÇÕES.",
+    "Dá para calar o narrador por 1 ou 5 minutos pelo celular. Ele volta sozinho."
+   ]
+  },
+  {
    "v": "0.79.0",
    "d": "2026-12-31",
    "n": [
@@ -1876,6 +1886,16 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.12.0",
+   "d": "2026-12-31",
+   "n": [
+    "Aba nova, STREAMER, para comandar a transmissão que roda no PC: câmera, carro na tela, narrador e overlays. Precisa do PitSense 0.80.0 no PC.",
+    "No tablet, ou com o celular deitado, aparece tudo junto na mesma tela.",
+    "A aba aparece quando o modo streamer liga no PC. Para ter sempre: AJUSTES › Mostrar sempre a aba STREAMER.",
+    "Enquanto você dirige, os botões de câmera ficam apagados."
+   ]
+  },
   {
    "v": "0.11.2",
    "d": "2026-12-28",

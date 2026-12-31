@@ -2,6 +2,16 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.80.0",
+   "d": "2026-12-31",
+   "n": [
+    "Controla la transmisión desde tu celular o tablet Android: la pestaña STREAMER cambia de cámara y de coche, activa y desactiva cada overlay y ajusta el narrador. Necesita la app del celular 0.12.0.",
+    "El bloqueo sigue: mientras conduces, la cámara no cambia, ni siquiera desde el celular.",
+    "Las carreras que solo miraste o transmitiste, sin conducir, ya no quedan en GRABACIONES.",
+    "Puedes callar al narrador durante 1 o 5 minutos desde el celular. Vuelve solo."
+   ]
+  },
+  {
    "v": "0.79.0",
    "d": "2026-12-31",
    "n": [
@@ -1875,6 +1885,16 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.12.0",
+   "d": "2026-12-31",
+   "n": [
+    "Pestaña nueva, STREAMER, para controlar la transmisión que corre en el PC: cámara, coche en pantalla, narrador y overlays. Necesita PitSense 0.80.0 en el PC.",
+    "En la tablet, o con el celular acostado, aparece todo junto en la misma pantalla.",
+    "La pestaña aparece cuando el modo streamer se activa en el PC. Para tenerla siempre: AJUSTES › Mostrar siempre la pestaña STREAMER.",
+    "Mientras conduces, los botones de cámara quedan apagados."
+   ]
+  },
   {
    "v": "0.11.2",
    "d": "2026-12-28",

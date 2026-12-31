@@ -2,6 +2,16 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.80.0",
+   "d": "2026-12-31",
+   "n": [
+    "Control the stream from your Android phone or tablet: the STREAMER tab switches camera and car, turns each overlay on and off and adjusts the commentator. It needs phone app 0.12.0.",
+    "The lock is still there: while you drive, the camera does not switch, not even from the phone.",
+    "Races you only watched or streamed, without driving, no longer stay in RECORDINGS.",
+    "You can mute the commentator for 1 or 5 minutes from the phone. It comes back by itself."
+   ]
+  },
+  {
    "v": "0.79.0",
    "d": "2026-12-31",
    "n": [
@@ -1875,6 +1885,16 @@
   }
  ],
  "cel": [
+  {
+   "v": "0.12.0",
+   "d": "2026-12-31",
+   "n": [
+    "New STREAMER tab to control the stream running on the PC: camera, car on screen, commentator and overlays. It needs PitSense 0.80.0 on the PC.",
+    "On a tablet, or with the phone sideways, everything shows on the same screen.",
+    "The tab shows up when streamer mode turns on on the PC. To always have it: SETTINGS › Always show the STREAMER tab.",
+    "While you drive, the camera buttons are greyed out."
+   ]
+  },
   {
    "v": "0.11.2",
    "d": "2026-12-28",
