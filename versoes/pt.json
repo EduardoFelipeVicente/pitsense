@@ -2,6 +2,19 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.79.0",
+   "d": "2026-12-31",
+   "n": [
+    "Menu novo, STREAMER, para quem transmite ou organiza corridas. Ainda é uma Preview Beta: foi testado com o próprio carro parado e a câmera de TV, não no modo espectador.",
+    "Narrador: uma voz conta a corrida e a classificação, com ultrapassagens, disputas, batidas, boxes, punições, melhores voltas e chegada. Você escolhe a voz, o humor e o quanto ele fala.",
+    "Câmeras automáticas: procuram batidas, ultrapassagens prestes a acontecer e disputas, na ordem que você escolher. Também dá para escolher carro e câmera por botão.",
+    "Dez overlays só para a transmissão, com classificação, carro na tela, disputa, sessão com janela de box, mapa, setores e consistência.",
+    "Modo STREAMER: uma chave liga tudo, mostra os overlays da transmissão e esconde as telas do jogo. Desligue o modo para voltar a pilotar com as suas telas.",
+    "O texto \"Powered by PitSense\" vem ligado, mas não é obrigatório: desligue em STREAMER › OVERLAYS.",
+    "Nomes de pilotos em outros alfabetos, como o russo, ficaram mais fáceis para a voz falar."
+   ]
+  },
+  {
    "v": "0.78.0",
    "d": "2026-12-31",
    "n": [

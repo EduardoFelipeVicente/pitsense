@@ -2,6 +2,19 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.79.0",
+   "d": "2026-12-31",
+   "n": [
+    "New STREAMER menu, for people who stream or organise races. It is still a Preview Beta: tested with my own car parked and the TV camera, not in spectator mode.",
+    "Commentator: a voice calls the race and qualifying, with overtakes, battles, crashes, pit stops, penalties, fastest laps and the finish. You choose the voice, the mood and how much it talks.",
+    "Automatic cameras: they look for crashes, overtakes about to happen and battles, in the order you choose. You can also pick a car and camera with a button.",
+    "Ten overlays just for the stream, with standings, car on screen, battle, session with pit window, map, sectors and consistency.",
+    "STREAMER mode: one switch turns it all on, shows the stream overlays and hides the game's screens. Turn the mode off to drive with your own screens again.",
+    "The \"Powered by PitSense\" text is on by default, but it is not mandatory: turn it off in STREAMER › OVERLAYS.",
+    "Driver names in other alphabets, such as Russian, are now easier for the voice to say."
+   ]
+  },
+  {
    "v": "0.78.0",
    "d": "2026-12-31",
    "n": [
