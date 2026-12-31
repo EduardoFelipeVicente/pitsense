@@ -2,6 +2,16 @@
  "lang": "es",
  "pc": [
   {
+   "v": "0.80.1",
+   "d": "2026-12-31",
+   "n": [
+    "Mejor tamaño automático en los overlays de la transmisión: una parte oculta ya no deja un hueco, y las que quedan se reparten el espacio y crecen.",
+    "El overlay de sesión ya no tiene líneas entre las partes y, en una caja alta, usa dos filas con letras más grandes.",
+    "Clasificación de la transmisión: el fondo termina en el último coche, y el nombre del piloto usa el ancho que sobra.",
+    "Sectores de la transmisión: el tiempo parado en boxes ya no cuenta en el sector (aparecían sectores de 5 minutos)."
+   ]
+  },
+  {
    "v": "0.80.0",
    "d": "2026-12-31",
    "n": [

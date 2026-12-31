@@ -2,6 +2,16 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.80.1",
+   "d": "2026-12-31",
+   "n": [
+    "Better automatic sizing in the stream overlays: a hidden part no longer leaves a gap, and the remaining ones share the space and grow.",
+    "The session overlay no longer has lines between its parts and, in a tall box, uses two rows with bigger text.",
+    "Stream standings: the background ends at the last car, and the driver name uses the spare width.",
+    "Stream sectors: time spent standing in the pits no longer counts in a sector (5-minute sectors used to appear)."
+   ]
+  },
+  {
    "v": "0.80.0",
    "d": "2026-12-31",
    "n": [
