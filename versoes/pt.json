@@ -2,6 +2,16 @@
  "lang": "pt",
  "pc": [
   {
+   "v": "0.77.0",
+   "d": "2026-12-31",
+   "n": [
+    "Escolha o idioma do engenheiro em ENGENHEIRO VIRTUAL › VOZ E SOM: igual ao app, português, inglês ou espanhol. As falas e as mensagens seguem a escolha; os menus continuam no idioma do app.",
+    "As vozes Alex e Dora agora também falam espanhol. Quem já baixou não precisa baixar de novo.",
+    "Cada voz mostra os idiomas que fala, e as do idioma escolhido aparecem primeiro.",
+    "Estratégia: a barra de consumo por volta vai até 20 litros e a de tempo de volta até 15 minutos, para pistas longas como Nordschleife."
+   ]
+  },
+  {
    "v": "0.76.1",
    "d": "2026-12-31",
    "n": [

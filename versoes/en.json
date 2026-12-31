@@ -2,6 +2,16 @@
  "lang": "en",
  "pc": [
   {
+   "v": "0.77.0",
+   "d": "2026-12-31",
+   "n": [
+    "Choose the engineer's language in VIRTUAL ENGINEER › VOICE AND SOUND: same as the app, Portuguese, English or Spanish. What it says and writes follows your choice; the menus stay in the app language.",
+    "The Alex and Dora voices now also speak Spanish. If you already downloaded them, there is nothing to download again.",
+    "Each voice shows the languages it speaks, and the ones for the chosen language come first.",
+    "Strategy: the fuel per lap slider now goes up to 20 litres and the lap time slider up to 15 minutes, for long tracks such as the Nordschleife."
+   ]
+  },
+  {
    "v": "0.76.1",
    "d": "2026-12-31",
    "n": [
