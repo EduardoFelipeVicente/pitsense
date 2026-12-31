@@ -473,4 +473,34 @@ footer a{display:block;margin:6px 0;cursor:pointer}footer a:hover{color:var(--tx
   .tl i{padding:9px 0;text-align:center;font-size:12px}.tl i span{display:none}
   .finding{padding:20px}.finding dl{grid-template-columns:1fr;gap:2px}.finding dd{margin-bottom:10px}
 }
+/* COMO USAR: a lista e os guias, na mesma página. O endereço (#guia) escolhe o que aparece. */
+.guide{display:none;padding:44px 0 64px;scroll-margin-top:200px}.guide:target{display:block}
+#como:has(.guide:target) .glist{display:none}
+.gset{scroll-margin-top:24px}.gset+.gset{margin-top:52px}.gset[hidden],.g[hidden],.gbusca[hidden]{display:none}
+.gbusca{display:flex;align-items:center;gap:12px;max-width:560px;height:54px;border:1px solid var(--line);border-radius:10px;background:var(--card);padding:0 18px;margin-top:26px}
+.gbusca:focus-within{border-color:var(--acc)}.gbusca svg{width:20px;height:20px;fill:none;stroke:var(--acc);stroke-width:2;flex:none}
+.gbusca input{flex:1;min-width:0;height:100%;background:none;border:0;outline:0;color:var(--txt);font:inherit;font-size:16px}
+.gnada{color:var(--mut)}
+.gh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:20px}.gh h2{font-size:28px;margin:0}.gh span{color:var(--mut)}
+.gl{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.g{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;color:inherit}.g:hover{border-color:var(--acc)}
+.g .shot{aspect-ratio:2/1;border:0;border-radius:0;box-shadow:none;border-bottom:1px solid var(--line)}.g .shot .bar{display:none}.g .shot img,.g .shot.fit img{height:100%;padding:0;object-fit:cover;object-position:top left}
+/* foto do app inteiro: a miniatura mostra o miolo da tela, sem o menu */
+.g .shot[data-r="1.600"] img{position:absolute;width:168%;height:auto;max-width:none;left:-29%;top:-13%}.g img[data-img="passo-instalar"]{top:-62%!important}
+.gt{padding:14px 16px 16px}.gt h3{font-size:17px;margin:0}.gt p{color:var(--mut);font-size:14px;line-height:1.4;margin:4px 0 0}
+.gvol{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;margin-bottom:20px}.gvol a{color:var(--mut);padding:6px 0}.gvol a:hover{color:var(--acc)}
+.guide h2{font-size:44px;line-height:1.1;margin:0 0 10px}
+.onde{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:20px 0 0;font-size:14px;font-weight:600;color:var(--mut)}
+.onde b{border:1px solid var(--acc);color:var(--txt);border-radius:6px;padding:6px 12px;letter-spacing:.6px}
+.gpg{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:start;margin-top:34px}.gpg .shot{aspect-ratio:16/10}
+.gpg ol{list-style:none;counter-reset:g;margin:0;padding:0}
+.gpg li{counter-increment:g;position:relative;padding:0 0 24px 56px;color:var(--soft)}
+.gpg li::before{content:counter(g);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--acc);color:#0B0E13;font-weight:700;font-size:18px;line-height:36px;text-align:center}
+.gpg li:not(:last-child)::after{content:"";position:absolute;left:17px;top:42px;bottom:6px;width:2px;background:var(--line)}
+.gpg li b{display:block;color:var(--txt);font-size:19px;line-height:1.35;padding-top:5px}
+.gcx{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:20px 24px;margin-top:22px}.gcx h3{font-size:18px;margin:0 0 8px}.gcx p{color:var(--soft);margin:6px 0 0}.gcx b{color:var(--txt)}
+.gprox{display:flex;justify-content:space-between;gap:16px;margin-top:34px;border-top:1px solid var(--line);padding-top:16px;font-weight:600}.gprox a{color:var(--soft);padding:8px 0}.gprox a:hover{color:var(--acc)}.gprox .ant::before{content:"← "}.gprox .seg{text-align:right}.gprox .seg::after{content:" →"}
+@media(max-width:1000px){.gl{grid-template-columns:1fr 1fr}.gpg{gap:32px}.guide h2{font-size:36px}}
+@media(max-width:760px){.gl{grid-template-columns:1fr;gap:10px}.g{display:flex;align-items:stretch}.g .shot{width:104px;flex:none;aspect-ratio:auto!important;min-height:80px;border-bottom:0}.g .shot[data-r="1.600"] img{width:230%;left:-42%}.gt{padding:10px 14px}.gt h3{font-size:16px}.gpg{grid-template-columns:1fr;margin-top:26px}.guide{padding:26px 0 44px}.guide h2{font-size:30px}.gset+.gset{margin-top:36px}}
+/* fim COMO USAR */
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.st .pn .shot{animation:none}}
